@@ -47,27 +47,16 @@
             font-style: italic;
         }
 
-        .stat-callout {
-            margin: 0 0 24px 0;
-            padding: 4px 0;
-        }
-
-        .stat-callout .big-number {
+        .opening-hook {
             font-family: 'Merriweather', serif;
-            font-size: 3rem;
-            font-weight: 900;
-            color: #1B3A57;
-            line-height: 1;
-        }
-
-        .stat-callout .context {
-            font-size: 1.1rem;
-            color: #2A2A2A;
-            margin-left: 4px;
-        }
-
-        .stat-callout .context strong {
+            font-size: 1.3rem;
+            font-style: italic;
             color: #1A1A1A;
+            line-height: 1.5;
+            margin: 0 0 40px 0;
+            padding: 24px 28px;
+            background: #EAEAEA;
+            border-left: 4px solid #1B3A57;
         }
 
         .impact-entry {
@@ -271,28 +260,27 @@
 
         <div class="title-block">
             <h1>The Great Scrubbing</h1>
-            <p class="subtitle">How DEI language disappeared from corporate America</p>
+            <p class="subtitle">What corporate America says about DEI, and what it actually tells regulators</p>
         </div>
 
         <img src="people-crossing-busy-street-new-york-city.jpg" class="hero-photo" alt="People crossing a busy street in New York City">
         <p class="photo-caption">Photo via Magnific (Premium license)</p>
 
-        <div class="stat-callout" style="margin-bottom: 40px;">
-            <span class="big-number">8.8%</span><span class="context"> of S&P 500 companies still mentioned "diversity, equity, and inclusion" in the 2026 filing year — down from <strong>46.2%</strong> two years earlier.</span>
-        </div>
+        <p class="opening-hook">
+            Apple and Costco were publicly named in 2025 as DEI "defenders." Their own
+            SEC filings tell a different story: both quietly dropped the language on
+            the same timeline as companies with no public commitment at all.
+        </p>
 
         <section id="aims">
             <p>
-                In 2025, companies across the US quietly began removing references to
-                diversity, equity, and inclusion from their SEC filings — the one
-                channel where misstatement carries real legal exposure. This project
-                asks a specific question: did the exact language companies used
-                measurably change after the 2024 election and the Trump
-                administration's anti-DEI executive orders, and if so, how fast and
-                how far? Using EDGAR's full-text search system, I track how often
-                specific terms appear in 10-K filings before and after this shift.
+                In 2025, companies quietly began removing DEI references from their
+                public communications. This project asks a sharper question: did
+                companies' public messaging about DEI match what they told regulators
+                in their SEC filings — the one channel where misstatement carries real
+                legal exposure? Using EDGAR's full-text search system, I track this gap
+                across the S&P 500, by sector, by state, and by named company.
             </p>
-
         </section>
 
         <div class="definition-box">
@@ -313,14 +301,13 @@
             <div class="info-box">
                 <h2>The Data</h2>
                 <p>
-                    This project draws on live, public data: SEC's EDGAR full-text
-                    search API, a public S&P 500 constituent/CIK/sector dataset, and the
-                    BLS API. Data was extracted on [DATE]. "Year" means filing year, not
-                    fiscal year — most December-year-end companies file in Q1 the
-                    following year, so 2026 is provisional. The current S&P 500 list was
-                    applied retrospectively, excluding companies that have since left
-                    the index, which may understate the true retreat. A "No" may also
-                    mean no filing was available, not a genuine absence of DEI language.
+                    This project draws on live, public data: SEC's EDGAR API, a public
+                    S&P 500/CIK/sector dataset, and the BLS API. Data was extracted on
+                    [DATE]. "Year" means filing year, not fiscal year — most
+                    December-year-end companies file in Q1 the following year, so 2026
+                    is provisional. The current S&P 500 list was applied retrospectively,
+                    which may understate the true retreat. A "No" may also mean no
+                    filing was available, not a genuine absence of DEI language.
                 </p>
             </div>
         </section>
@@ -329,8 +316,50 @@
 
             <div class="chart-block">
                 <p>
-                    Roughly half of S&P 500 companies mentioned DEI language through
-                    2024; by 2026, fewer than 1 in 10 did.
+                    Here's that gap in its clearest form. Fifteen named companies,
+                    sorted by when they dropped the language — Tesla moved first, in
+                    2023; most of corporate America followed by 2026. Target looks like
+                    the exception.
+                </p>
+                <figure id="chartLocation4"></figure>
+                <details>
+                    <summary>Notes for replication</summary>
+                    <p>Companies drawn from a Harvard Law governance report and news coverage of rollbacks.</p>
+                </details>
+            </div>
+
+            <div class="chart-block">
+                <div class="pull-quote">
+                    "We modified and concluded certain of our initiatives related to diversity,
+                    equity, and inclusion, which resulted in adverse reactions..."
+                    <cite>— Target Corporation, 2025 Form 10-K, risk factors section</cite>
+                </div>
+                <p>
+                    Even Target isn't describing ongoing initiatives anymore — the
+                    phrase now explains lawsuits over its own rollback.
+                </p>
+            </div>
+
+            <div class="chart-block">
+                <p>
+                    Check any S&P 500 company yourself — does its own record match
+                    what it says publicly?
+                </p>
+                <p style="font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">
+                    Look Up Any S&P 500 Company
+                </p>
+                <figure id="chartLocationLookup"></figure>
+                <details>
+                    <summary>Notes for replication</summary>
+                    <p>Same dataset and method as above, shown per company against the overall S&P 500 trend.</p>
+                </details>
+            </div>
+
+            <div class="chart-block">
+                <p>
+                    This same gap shows up at scale. Roughly half of all 500 companies
+                    mentioned DEI language through 2024; by 2026, fewer than 1 in 10
+                    did.
                 </p>
                 <figure id="chartLocation1"></figure>
                 <details>
@@ -341,22 +370,9 @@
 
             <div class="chart-block">
                 <p>
-                    Search any S&P 500 company for its own year-by-year record.
-                </p>
-                <p style="font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">
-                    Look Up Any S&P 500 Company
-                </p>
-                <figure id="chartLocationLookup"></figure>
-                <details>
-                    <summary>Notes for replication</summary>
-                    <p>Same dataset and method as above, shown per company.</p>
-                </details>
-            </div>
-
-            <div class="chart-block">
-                <p>
-                    Every sector retreated unevenly — Real Estate nearly abandoned the
-                    language; Communication Services held on longest.
+                    The disconnect wasn't evenly distributed either — Real Estate
+                    nearly abandoned the language; Communication Services held on
+                    longest.
                 </p>
                 <figure id="chartLocationSector"></figure>
                 <details>
@@ -379,39 +395,15 @@
 
             <div class="chart-block">
                 <p>
-                    ESG and climate-risk language declined too, but far more gently
-                    than DEI — DEI specifically was the target.
+                    This wasn't general caution about political language. ESG and
+                    climate-risk language declined far more gently — DEI specifically
+                    was the target.
                 </p>
                 <figure id="chartLocation3"></figure>
                 <details>
                     <summary>Notes for replication</summary>
                     <p>Each term normalized to its own historical peak, since raw volumes differ widely.</p>
                 </details>
-            </div>
-
-            <div class="chart-block">
-                <p>
-                    Fifteen named companies, sorted by when they dropped the language.
-                    Eight others tested showed no mentions in any year and were
-                    excluded as likely different wording.
-                </p>
-                <figure id="chartLocation4"></figure>
-                <details>
-                    <summary>Notes for replication</summary>
-                    <p>Companies drawn from a Harvard Law governance report and news coverage of rollbacks.</p>
-                </details>
-            </div>
-
-            <div class="chart-block">
-                <div class="pull-quote">
-                    "We modified and concluded certain of our initiatives related to diversity,
-                    equity, and inclusion, which resulted in adverse reactions..."
-                    <cite>— Target Corporation, 2025 Form 10-K, risk factors section</cite>
-                </div>
-                <p>
-                    Even Target isn't describing ongoing initiatives anymore — the
-                    phrase now explains lawsuits over its own rollback.
-                </p>
             </div>
 
             <div class="chart-block">
@@ -442,32 +434,26 @@
         <section id="conclusions">
             <h2>Conclusions</h2>
             <p>
-                Across the S&P 500, roughly half of companies used DEI language in
-                filings as recently as 2024. By the provisional 2026 filing year,
-                fewer than 1 in 10 still did.
+                What companies said in public didn't always match what they filed with
+                regulators. Apple and Costco were both named as DEI "defenders," yet
+                their 10-Ks dropped the language on the same timeline as companies
+                with no public commitment at all. That gap holds at scale: roughly
+                half of S&P 500 companies used DEI language as recently as 2024; by
+                2026, fewer than 1 in 10 still did.
             </p>
             <p>
-                More interesting: public messaging didn't always match formal
-                disclosure. Apple and Costco were both named as DEI "defenders" in
-                2025 coverage, yet their 10-Ks dropped the language on the same
-                timeline as companies with no public commitment at all.
-            </p>
-            <p>
-                The retreat wasn't even. Real Estate collapsed almost completely;
+                The retreat wasn't even — Real Estate collapsed almost completely;
                 Communication Services held on twice as long. Target is the apparent
-                exception — but its filings now mostly describe lawsuits over its own
-                rollback, not ongoing initiatives.
-            </p>
-            <p>
-                Black unemployment rose sharply while the national rate stayed flat —
-                a correlation, not proven causation, but worth tracking given the
-                administration's "economy first" framing.
+                exception, but its filings now mostly describe lawsuits over its own
+                rollback, not ongoing initiatives. And Black unemployment rose sharply
+                as DEI language collapsed, while the national rate stayed flat — a
+                correlation, not proven causation, but worth tracking.
             </p>
             <p>
                 This project has real limits: full-text search detects words, not
                 intent, and the S&P 500 list was applied retrospectively. Still, the
-                retreat was faster and more institutionally reinforced than a
-                single-actor narrative suggests.
+                core finding holds: what corporate America says and what it discloses
+                are not the same thing.
             </p>
         </section>
 
@@ -539,12 +525,12 @@
         if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
     }
 
-    embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart_sp500_overview.vl.json");
+    embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart4.vl.json");
     embedChart('#chartLocationLookup', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart_lookup.vl.json");
+    embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart_sp500_overview.vl.json");
     embedChart('#chartLocationSector', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart_sector.vl.json");
     embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart2.vl.json");
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart3.vl.json");
-    embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart4.vl.json");
     embedChart('#chartLocationUnemployment', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/project_chart_unemployment.vl.json");
 </script>
 
