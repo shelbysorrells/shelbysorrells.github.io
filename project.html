@@ -70,6 +70,20 @@
             color: #1A1A1A;
         }
 
+        .impact-entry {
+            border-left: 3px solid #1B3A57;
+            padding: 4px 0 4px 20px;
+            margin-bottom: 24px;
+        }
+
+        .impact-company {
+            font-family: 'Merriweather', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #1A1A1A;
+            margin-bottom: 6px;
+        }
+
         * {
             box-sizing: border-box;
         }
@@ -263,18 +277,8 @@
         <img src="people-crossing-busy-street-new-york-city.jpg" class="hero-photo" alt="People crossing a busy street in New York City">
         <p class="photo-caption">Photo via Magnific (Premium license)</p>
 
-        <div class="definition-box">
-            <div class="term">DEI</div>
-            <div class="part-of-speech">noun — "diversity, equity, and inclusion"</div>
-            <p class="definition-text">
-                A conceptual framework that promotes the fair treatment and full
-                participation of all people, particularly in workplaces, including
-                groups that have historically faced underrepresentation or
-                discrimination based on background, identity, or disability.
-            </p>
-            <p class="citation">
-                Source: Dictionary.com.
-            </p>
+        <div class="stat-callout" style="margin-bottom: 40px;">
+            <span class="big-number">8.8%</span><span class="context"> of S&P 500 companies still mentioned "diversity, equity, and inclusion" in their SEC filings as of the 2026 filing year — down from <strong>46.2%</strong> just two years earlier.</span>
         </div>
 
         <section id="aims">
@@ -301,7 +305,53 @@
                 pressure has reached into formal corporate governance, not just public
                 messaging.
             </p>
+
+            <div class="info-box">
+                <h2>What This Project Measures — And What It Doesn't</h2>
+                <p>
+                    This project tracks a specific, narrow thing: whether a particular
+                    phrase appears in a legal document. That is not the same as whether a
+                    company actually changed its behavior. The table below makes that
+                    distinction explicit.
+                </p>
+                <table style="width: 100%; border-collapse: collapse; margin-top: 16px;">
+                    <tr style="border-bottom: 1px solid #CCCCCC;">
+                        <th style="text-align: left; padding: 8px 12px 8px 0; font-family: 'Merriweather', serif;">What this project measures</th>
+                        <th style="text-align: left; padding: 8px 0; font-family: 'Merriweather', serif;">What it tells you and what it doesn't</th>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #DDDDDD;">
+                        <td style="padding: 10px 12px 10px 0;">DEI-related language in SEC filings</td>
+                        <td style="padding: 10px 0;">A measurable, legally consequential disclosure choice. This is what every chart on this page actually shows.</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #DDDDDD;">
+                        <td style="padding: 10px 12px 10px 0;">Whether a company's DEI programs changed</td>
+                        <td style="padding: 10px 0;">Not measured here. A company could drop the phrase while keeping its programs intact, or keep the phrase while gutting the programs behind it.</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #DDDDDD;">
+                        <td style="padding: 10px 12px 10px 0;">Employment or workforce outcomes</td>
+                        <td style="padding: 10px 0;">Not measured by the SEC data directly. The separate unemployment-by-race analysis later in this project is a distinct, complementary dataset — correlated in timing, not causally linked.</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 10px 12px 10px 0;">Why any individual company made this choice</td>
+                        <td style="padding: 10px 0;">Not measured. Legal risk, political pressure, genuine policy change, and simple wording preferences can all produce the same observable result: the phrase disappearing.</td>
+                    </tr>
+                </table>
+            </div>
         </section>
+
+        <div class="definition-box">
+            <div class="term">DEI</div>
+            <div class="part-of-speech">noun — "diversity, equity, and inclusion"</div>
+            <p class="definition-text">
+                A conceptual framework that promotes the fair treatment and full
+                participation of all people, particularly in workplaces, including
+                groups that have historically faced underrepresentation or
+                discrimination based on background, identity, or disability.
+            </p>
+            <p class="citation">
+                Source: Dictionary.com.
+            </p>
+        </div>
 
         <section id="data">
             <div class="info-box">
@@ -326,6 +376,15 @@
                     actually in the index — which may modestly understate the true scope of
                     the retreat, since some excluded companies may have also dropped the
                     language.
+                </p>
+                <p>
+                    One further limitation: a company showing "No" for a given filing year
+                    could mean its 10-K genuinely didn't mention DEI-related language, or it
+                    could mean no 10-K was available for that company in that filing year at
+                    all (due to filing delays, fiscal year timing, or other administrative
+                    reasons). This analysis cannot distinguish between those two cases, since
+                    it checks only whether a specific phrase appears in whatever filings exist
+                    for a company-year, not whether a filing exists in the first place.
                 </p>
                 <p>
                     The core source is the SEC's EDGAR full-text search system
@@ -663,6 +722,57 @@
                 economically uneven than a simple "Trump made them do it" narrative
                 suggests.
             </p>
+        </section>
+
+        <section id="policy">
+            <h2>Policy Implications</h2>
+            <p>
+                Three specific implications follow directly from what this data shows,
+                without reaching beyond it.
+            </p>
+
+            <div class="impact-entry">
+                <div class="impact-company">Disclosure oversight</div>
+                <p>
+                    Companies' public statements about their DEI commitments did not
+                    always match what they told regulators. Apple and Costco were both
+                    publicly described as holding firm on DEI, yet their own 10-Ks
+                    quietly dropped the language on roughly the same timeline as
+                    companies that made no public commitment at all. Whatever one
+                    thinks of DEI policy itself, a gap this clean between public
+                    messaging and legal disclosure is a real transparency concern, and
+                    one a narrow, viewpoint-neutral disclosure-consistency rule could
+                    address directly.
+                </p>
+            </div>
+
+            <div class="impact-entry">
+                <div class="impact-company">Governance and investment risk</div>
+                <p>
+                    This retreat was not the product of one administration acting
+                    alone. A federal appeals court, applying an unrelated legal theory,
+                    struck down Nasdaq's board diversity rule within weeks of the
+                    inauguration, and board diversity disclosures collapsed just as
+                    sharply as DEI language itself. Two institutions, moving
+                    independently, arrived at the same outcome. That pattern reads as a
+                    structural shift in corporate risk tolerance rather than a
+                    temporary reaction to a single election, which matters for anyone
+                    assessing long-term governance risk.
+                </p>
+            </div>
+
+            <div class="impact-entry">
+                <div class="impact-company">Labor market monitoring</div>
+                <p>
+                    The same administration driving this retreat has framed the
+                    economy as a central priority. Over the same period, Black
+                    unemployment rose sharply while the national rate and white
+                    unemployment barely moved. That is not proof of a causal link, but
+                    it is a clear enough divergence to track going forward — a
+                    concrete, checkable test of whether this shift carries a real labor
+                    cost for one specific part of the workforce.
+                </p>
+            </div>
         </section>
 
     </main>
