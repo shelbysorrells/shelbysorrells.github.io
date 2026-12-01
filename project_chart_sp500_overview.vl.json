@@ -45,6 +45,24 @@
       "encoding": {
         "text": {"field": "pct_mentioning", "type": "quantitative", "format": ".1f"}
       }
+    },
+    {
+      "data": {"values": [{"x": "2025", "y1": 0, "y2": 60}]},
+      "mark": {"type": "rule", "color": "#9A3B00", "strokeDash": [4, 3], "strokeWidth": 1.5},
+      "encoding": {
+        "x": {"field": "x", "type": "ordinal"},
+        "y": {"field": "y1", "type": "quantitative"},
+        "y2": {"field": "y2"}
+      }
+    },
+    {
+      "data": {"values": [{"x": "2025", "y": 56, "label": "2024 election; 2025 executive orders"}]},
+      "mark": {"type": "text", "align": "left", "dx": 8, "fontSize": 11, "fontStyle": "italic", "color": "#9A3B00"},
+      "encoding": {
+        "x": {"field": "x", "type": "ordinal"},
+        "y": {"field": "y", "type": "quantitative"},
+        "text": {"field": "label", "type": "nominal"}
+      }
     }
   ],
   "config": {
