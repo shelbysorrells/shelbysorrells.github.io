@@ -47,7 +47,7 @@
       }
     },
     {
-      "data": {"values": [{"x": "2025", "y1": 0, "y2": 60}]},
+      "data": {"values": [{"x": "2025", "y1": 0, "y2": 52}]},
       "mark": {"type": "rule", "color": "#9A3B00", "strokeDash": [4, 3], "strokeWidth": 1.5},
       "encoding": {
         "x": {"field": "x", "type": "ordinal"},
