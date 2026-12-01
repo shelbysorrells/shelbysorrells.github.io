@@ -278,65 +278,21 @@
         <p class="photo-caption">Photo via Magnific (Premium license)</p>
 
         <div class="stat-callout" style="margin-bottom: 40px;">
-            <span class="big-number">8.8%</span><span class="context"> of S&P 500 companies still mentioned "diversity, equity, and inclusion" in their SEC filings as of the 2026 filing year — down from <strong>46.2%</strong> just two years earlier.</span>
+            <span class="big-number">8.8%</span><span class="context"> of S&P 500 companies still mentioned "diversity, equity, and inclusion" in the 2026 filing year — down from <strong>46.2%</strong> two years earlier.</span>
         </div>
 
         <section id="aims">
             <p>
                 In 2025, companies across the US quietly began removing references to
-                diversity, equity, and inclusion from their public communications — but
-                how much of that retreat actually reached the one place companies can't
-                easily spin: their legally mandated disclosures to investors? This project
-                asks a specific, countable question: did the exact language companies use
-                in SEC filings measurably change after the 2024 US election and the Trump
-                administration's subsequent anti-DEI executive orders, and if so, how fast
-                and how far?
-            </p>
-            <p>
-                Using the SEC's EDGAR full-text search system — which indexes the complete
-                text of every public filing since 2001 — I track how often specific terms
-                ("diversity, equity, and inclusion," "ESG," "climate risk") appear in annual
-                10-K filings, before and after this political shift.
-            </p>
-            <p>
-                This matters because SEC filings are the one corporate communication channel
-                where companies face real legal exposure for misstatement, making any
-                detectable shift in language a meaningful signal of how deeply political
-                pressure has reached into formal corporate governance, not just public
-                messaging.
+                diversity, equity, and inclusion from their SEC filings — the one
+                channel where misstatement carries real legal exposure. This project
+                asks a specific question: did the exact language companies used
+                measurably change after the 2024 election and the Trump
+                administration's anti-DEI executive orders, and if so, how fast and
+                how far? Using EDGAR's full-text search system, I track how often
+                specific terms appear in 10-K filings before and after this shift.
             </p>
 
-            <div class="info-box">
-                <h2>What This Project Measures</h2>
-                <p>
-                    This project tracks a specific, narrow thing: whether a particular
-                    phrase appears in a legal document. That is not the same as whether a
-                    company actually changed its behavior. The table below makes that
-                    distinction explicit.
-                </p>
-                <table style="width: 100%; border-collapse: collapse; margin-top: 16px;">
-                    <tr style="border-bottom: 1px solid #CCCCCC;">
-                        <th style="text-align: left; padding: 8px 12px 8px 0; font-family: 'Merriweather', serif;">What this project measures</th>
-                        <th style="text-align: left; padding: 8px 0; font-family: 'Merriweather', serif;">What it tells you — and what it doesn't</th>
-                    </tr>
-                    <tr style="border-bottom: 1px solid #DDDDDD;">
-                        <td style="padding: 10px 12px 10px 0;">DEI-related language in SEC filings</td>
-                        <td style="padding: 10px 0;">A measurable, legally consequential disclosure choice. This is what every chart on this page actually shows.</td>
-                    </tr>
-                    <tr style="border-bottom: 1px solid #DDDDDD;">
-                        <td style="padding: 10px 12px 10px 0;">Whether a company's DEI programs changed</td>
-                        <td style="padding: 10px 0;">Not measured here. A company could drop the phrase while keeping its programs intact, or keep the phrase while gutting the programs behind it.</td>
-                    </tr>
-                    <tr style="border-bottom: 1px solid #DDDDDD;">
-                        <td style="padding: 10px 12px 10px 0;">Employment or workforce outcomes</td>
-                        <td style="padding: 10px 0;">Not measured by the SEC data directly. The separate unemployment-by-race analysis later in this project is a distinct, complementary dataset — correlated in timing, not causally linked.</td>
-                    </tr>
-                    <tr>
-                        <td style="padding: 10px 12px 10px 0;">Why any individual company made this choice</td>
-                        <td style="padding: 10px 0;">Not measured. Legal risk, political pressure, genuine policy change, and simple wording preferences can all produce the same observable result: the phrase disappearing.</td>
-                    </tr>
-                </table>
-            </div>
         </section>
 
         <div class="definition-box">
@@ -357,64 +313,14 @@
             <div class="info-box">
                 <h2>The Data</h2>
                 <p>
-                    This project draws entirely on live, publicly accessible government and
-                    open-source data — no proprietary datasets or paid APIs were used.
-                </p>
-                <p>
-                    A note on dates: every "year" referenced on this page means the
-                    <strong>filing year</strong> — the calendar year a 10-K was submitted to the
-                    SEC — not necessarily the fiscal year it describes. Most companies with a
-                    December fiscal year-end file their 10-K in the first quarter of the
-                    following year, so "2026" largely reflects fiscal year 2025 results for
-                    those companies.
-                </p>
-                <p>
-                    This analysis also uses the <em>current</em> S&P 500 constituent list
-                    applied retrospectively to earlier years. Companies that have since left
-                    the index (through acquisition, delisting, or index rebalancing) are
-                    excluded from every year of this analysis, including years when they were
-                    actually in the index — which may modestly understate the true scope of
-                    the retreat, since some excluded companies may have also dropped the
-                    language.
-                </p>
-                <p>
-                    One further limitation: a company showing "No" for a given filing year
-                    could mean its 10-K genuinely didn't mention DEI-related language, or it
-                    could mean no 10-K was available for that company in that filing year at
-                    all (due to filing delays, fiscal year timing, or other administrative
-                    reasons). This analysis cannot distinguish between those two cases, since
-                    it checks only whether a specific phrase appears in whatever filings exist
-                    for a company-year, not whether a filing exists in the first place.
-                </p>
-                <p>
-                    The core source is the SEC's EDGAR full-text search system
-                    (efts.sec.gov), which indexes the complete text of every public company
-                    filing since 2001. I queried this system directly for specific phrases
-                    ("diversity, equity, and inclusion," "DEI," "ESG," "climate risk") across
-                    different filing types (10-K annual reports and DEF 14A proxy
-                    statements), date ranges, and company- or state-level filters, using the
-                    API's <code>locationCodes</code>, <code>ciks</code>, and date-range
-                    parameters to isolate the data each chart needed.
-                </p>
-                <p>
-                    Because this API blocks direct requests from a browser (a security
-                    measure called CORS), data for every chart on this page was collected
-                    using Python scripts run in Google Colab, which queried the API
-                    directly, saved the results as small static files, and uploaded those
-                    files to this site's GitHub repository. Every chart reads from one of
-                    these static files rather than querying SEC's servers live each time a
-                    visitor loads the page — a deliberate tradeoff that keeps the page fast
-                    and reliable, at the cost of the data not auto-updating after the date
-                    it was collected.
-                </p>
-                <p>
-                    Three supporting public datasets round out the picture: a full list of
-                    S&P 500 companies, their SEC filer identifiers (CIKs), and their GICS
-                    sector classifications, pulled from a public, open-license dataset
-                    maintained on GitHub (datasets/s-and-p-500-companies); SEC's bulk
-                    company-to-exchange mapping file, used to identify which stock exchange
-                    each company is listed on; and the Bureau of Labor Statistics' public
-                    API, used to pull monthly unemployment rates by race and nationally.
+                    This project draws on live, public data: SEC's EDGAR full-text
+                    search API, a public S&P 500 constituent/CIK/sector dataset, and the
+                    BLS API. Data was extracted on [DATE]. "Year" means filing year, not
+                    fiscal year — most December-year-end companies file in Q1 the
+                    following year, so 2026 is provisional. The current S&P 500 list was
+                    applied retrospectively, excluding companies that have since left
+                    the index, which may understate the true retreat. A "No" may also
+                    mean no filing was available, not a genuine absence of DEI language.
                 </p>
             </div>
         </section>
@@ -423,147 +329,76 @@
 
             <div class="chart-block">
                 <p>
-                    Across the full S&P 500, roughly half of companies' 10-Ks mentioned
-                    "diversity, equity, and inclusion" or "DEI" in every filing year from 2022
-                    through 2024. By the 2026 filing year, fewer than 1 in 10 still did.
+                    Roughly half of S&P 500 companies mentioned DEI language through
+                    2024; by 2026, fewer than 1 in 10 did.
                 </p>
                 <figure id="chartLocation1"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        Covers all 500 companies currently in the S&P 500 index, each queried
-                        individually by CIK via the EDGAR full-text search API, checking each
-                        full calendar filing year for either the phrase "diversity, equity, and
-                        inclusion" or the initialism "DEI." The S&P 500 company list and CIK
-                        numbers come from a public, open-license dataset maintained on GitHub
-                        (datasets/s-and-p-500-companies), cross-referenced with SEC's own CIK
-                        records.
-                    </p>
+                    <p>EDGAR full-text search, queried by CIK for all 500 current S&P 500 constituents.</p>
                 </details>
             </div>
 
             <div class="chart-block">
                 <p>
-                    Curious about a specific company? Search any S&P 500 company below to see
-                    its own year-by-year record.
+                    Search any S&P 500 company for its own year-by-year record.
                 </p>
                 <p style="font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">
                     Look Up Any S&P 500 Company
                 </p>
-                <p style="font-size: 0.9rem; color: #5A5A5A; margin-top: 0; margin-bottom: 20px;">
-                    Did this company's 10-K mention "diversity, equity, and inclusion" or "DEI" that filing year?
-                </p>
                 <figure id="chartLocationLookup"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        Same dataset and method as above, shown per company. A company showing
-                        "No" in every filing year may never have used DEI-related language —
-                        or may simply have used different wording throughout (e.g. "inclusion
-                        and diversity" rather than "diversity, equity, and inclusion"), which
-                        this method cannot distinguish.
-                    </p>
+                    <p>Same dataset and method as above, shown per company.</p>
                 </details>
             </div>
 
             <div class="chart-block">
-                <div class="stat-callout">
-                    <span class="big-number">53.3%→3.3%</span><span class="context"> — Real Estate's near-total collapse in DEI language, the steepest of any sector.</span>
-                </div>
                 <p>
-                    Every sector retreated, but not equally, comparing the 2022 and 2026
-                    filing years. Real Estate collapsed almost completely (53.3% to 3.3%),
-                    while Communication Services held on the longest — still at 21.1% in the
-                    2026 filing year, roughly double the rate of every other sector.
+                    Every sector retreated unevenly — Real Estate nearly abandoned the
+                    language; Communication Services held on longest.
                 </p>
                 <figure id="chartLocationSector"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        GICS sector classifications for all 500 companies come from the same
-                        public S&P 500 dataset used elsewhere in this project
-                        (datasets/s-and-p-500-companies on GitHub), joined to the DEI mention
-                        data by company name. Percentages reflect the share of each sector's
-                        companies whose 10-K mentioned "diversity, equity, and inclusion" or
-                        "DEI" that filing year.
-                    </p>
+                    <p>GICS sectors from the same S&P 500 dataset, joined to the DEI mention data by company.</p>
                 </details>
             </div>
 
             <div class="chart-block">
                 <p>
-                    The "% Change" view
-                    shows which states saw the sharpest collapse in DEI language, relative to
-                    their own starting point. The "Q1 2024" and "Q1 2026" (filing year) views
-                    show the underlying raw counts behind that calculation.
+                    The "% Change" view shows which states saw the sharpest collapse,
+                    relative to their own starting point.
                 </p>
                 <figure id="chartLocation2"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        State-level filing counts gathered via the SEC EDGAR full-text search
-                        API, querying each US state individually using the locationCodes
-                        parameter (filtering by principal business address) to get an exact
-                        count per state, rather than relying on the API's own aggregation
-                        feature, which caps out at roughly 30 states. Data was collected via a
-                        Python script run in Google Colab due to the same CORS restriction
-                        noted above. US state boundaries from the vega-datasets project; state
-                        FIPS codes manually mapped to postal abbreviations to join the two
-                        datasets.
-                    </p>
+                    <p>Queried per state via EDGAR's locationCodes parameter, not EDGAR's own capped aggregation.</p>
                 </details>
             </div>
 
             <div class="chart-block">
                 <p>
-                    ESG and climate-risk language declined too, but far more gently than DEI,
-                    suggesting companies weren't just growing cautious about political language
-                    in general. DEI specifically was the target.
+                    ESG and climate-risk language declined too, but far more gently
+                    than DEI — DEI specifically was the target.
                 </p>
                 <figure id="chartLocation3"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        Each term is shown as a percentage of its own historical peak (2023 for
-                        DEI and ESG; 2024 for Climate Risk, by filing year), since the three
-                        terms appear in very different numbers of filings to begin with —
-                        normalizing lets the shape of each term's rise and reversal be compared
-                        directly. Data gathered via the SEC EDGAR full-text search API, same
-                        method as the first chart.
-                    </p>
+                    <p>Each term normalized to its own historical peak, since raw volumes differ widely.</p>
                 </details>
             </div>
 
             <div class="chart-block">
                 <p>
-                    Fifteen named companies, each tracked individually in their own SEC filings,
-                    sorted by the filing year they dropped the language. Tesla moved first, in
-                    its 2023 filing year, even before the 2024 election. Most of corporate
-                    America followed between the 2024 and 2026 filing years. Target looks like
-                    the exception — but as the note below shows, even Target isn't describing
-                    ongoing DEI initiatives anymore.
+                    Fifteen named companies, sorted by when they dropped the language.
+                    Eight others tested showed no mentions in any year and were
+                    excluded as likely different wording.
                 </p>
                 <figure id="chartLocation4"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        23 companies were tested in total, drawn from a Harvard Law School
-                        corporate governance report on DEI disclosure and multiple news outlets
-                        (TechCrunch, Fortune, Axios) reporting on specific companies' DEI
-                        rollbacks. Eight (Microsoft, Intel, ExxonMobil, Lowe's, Boeing,
-                        UnitedHealth Group, Kroger, General Electric) showed zero mentions in
-                        every single filing year under either search term and were excluded
-                        from this chart, since this almost certainly reflects different
-                        company-specific wording rather than a genuine absence of DEI language —
-                        a limitation worth noting for any full-text search approach like this
-                        one.
-                    </p>
-                    <p>
-                        Each company's 10-K filings queried individually by CIK (SEC's company
-                        identifier) via the EDGAR full-text search API, checking each full
-                        calendar filing year for either the phrase "diversity, equity, and
-                        inclusion" or "DEI."
-                    </p>
+                    <p>Companies drawn from a Harvard Law governance report and news coverage of rollbacks.</p>
                 </details>
             </div>
 
@@ -574,34 +409,21 @@
                     <cite>— Target Corporation, 2025 Form 10-K, risk factors section</cite>
                 </div>
                 <p>
-                    Even Target — the <strong>one company</strong> that still shows up as "mentioning" DEI in
-                    the 2025 and 2026 filing years — isn't describing ongoing initiatives
-                    anymore. The phrase now appears in a different context: explaining the
-                    shareholder lawsuits and consumer boycotts that followed Target's own
-                    rollback.
+                    Even Target isn't describing ongoing initiatives anymore — the
+                    phrase now explains lawsuits over its own rollback.
                 </p>
             </div>
 
             <div class="chart-block">
                 <p>
-                    The administration driving this retreat has framed the economy as one of
-                    its top priorities. But in the months after corporate DEI language
-                    collapsed, the national unemployment rate stayed roughly flat — while
-                    unemployment specifically for Black workers rose sharply, widening a real
-                    economic gap at the same time words were disappearing from SEC filings.
+                    The administration frames the economy as a priority. Black
+                    unemployment rose sharply as DEI language collapsed; the national
+                    rate stayed flat.
                 </p>
                 <figure id="chartLocationUnemployment"></figure>
                 <details>
                     <summary>Notes for replication</summary>
-                    <p>
-                        Monthly, seasonally adjusted unemployment rate data from the Bureau of
-                        Labor Statistics' public API (api.bls.gov): series LNS14000000
-                        (national rate), LNS14000003 (White), and LNS14000006 (Black or
-                        African American), all from the Current Population Survey. This
-                        correlation does not establish that corporate DEI retreat caused the
-                        widening gap — unemployment rates are affected by many economic
-                        factors — but the timing is notable and worth further study.
-                    </p>
+                    <p>BLS Current Population Survey, series LNS14000000 (national), 003 (White), 006 (Black).</p>
                 </details>
             </div>
 
@@ -610,167 +432,72 @@
         <section id="tools">
             <h2>Tools</h2>
             <p>
-                Data collection was done in Python, run in Google Colab notebooks, since
-                SEC's EDGAR API blocks direct requests from a browser (a restriction
-                called CORS) — Colab's Python environment isn't subject to that
-                restriction. Each script used the <code>requests</code> library to query
-                the API directly, with a short retry loop (up to three attempts per
-                request) to handle the occasional server timeout, and saved results as
-                static JSON files for the site to read from later. For the two larger
-                company datasets, scripts also wrote periodic checkpoint files, so a
-                dropped connection partway through a long run (the full S&P 500 pull took
-                roughly 45 minutes) wouldn't mean losing everything already collected.
-            </p>
-            <p>
-                All charts were built in Vega-Lite, a JSON-based charting grammar, and
-                embedded directly into this page with vega-embed. Several charts use
-                Vega-Lite's interactive features beyond a static image: the state map
-                and the company lookup tool both use dropdown parameters that let a
-                reader switch what the chart displays without reloading the page, and
-                the multi-term comparison chart uses hover-based highlighting to
-                isolate one line at a time.
-            </p>
-            <p>
-                A few challenges came up along the way. SEC's aggregation
-                features (for breaking results down by state or industry) cap out at
-                the top 30 categories, so state-level data was instead collected by
-                querying each state individually. Company-level full-text search has a
-                real blind spot: a company using different wording than the exact
-                phrases searched for will show up as "no mentions" even if it has
-                active DEI-related language elsewhere — several companies tested
-                throughout this project (Microsoft, Intel, and others) fell into this
-                category and were excluded from charts where that would otherwise
-                mislead. And GitHub Pages, which hosts this site, caches published
-                pages for a period after each update, which occasionally made a
-                genuinely successful upload appear not to have taken effect until the
-                cache cleared.
+                Data was collected in Python via Google Colab, since EDGAR blocks
+                direct browser requests (CORS). Charts were built in Vega-Lite.
+                EDGAR's own aggregation caps at 30 categories, so state and industry
+                data were queried individually.
             </p>
         </section>
 
         <section id="conclusions">
             <h2>Conclusions</h2>
             <p>
-                Across the entire
-                S&P 500, roughly half of companies used DEI-related language in their
-                SEC filings as recently as the 2024 filing year. By the 2026 filing year,
-                fewer than 1 in 10 still did. That's not a gradual drift — it's a
-                collapse, and it happened to the largest, most scrutinized companies in
-                the US economy.
+                Across the S&P 500, roughly half of companies used DEI language in
+                filings as recently as 2024. By the provisional 2026 filing year,
+                fewer than 1 in 10 still did.
             </p>
             <p>
-                But the more interesting finding is that
-                what companies said in public didn't always match what they filed with
-                regulators. Apple and Costco were both specifically named in early-2025
-                news coverage as companies standing firm on DEI commitments. Their own
-                SEC filings tell a different story: both quietly dropped the exact
-                legal language around the same time as companies that made no public
-                commitment either way. The gap between corporate messaging and
-                corporate disclosure is a real story this data captures, not just the
-                headline retreat itself.
+                More interesting: public messaging didn't always match formal
+                disclosure. Apple and Costco were both named as DEI "defenders" in
+                2025 coverage, yet their 10-Ks dropped the language on the same
+                timeline as companies with no public commitment at all.
             </p>
             <p>
-                The retreat also wasn't driven by a single actor, which matters for how
-                durable it's likely to be. Trump's executive orders explain part of it
-                — but a federal appeals court, acting on an entirely unrelated legal
-                theory, independently struck down Nasdaq's board diversity rule within
-                weeks of the inauguration, and the collapse in board diversity
-                disclosures that followed was just as dramatic. Two unconnected
-                institutions converged on the same outcome through different
-                mechanisms, which suggests this shift reflects something closer to a
-                genuine change in corporate risk calculus than a reaction to any one
-                administration.
+                The retreat wasn't even. Real Estate collapsed almost completely;
+                Communication Services held on twice as long. Target is the apparent
+                exception — but its filings now mostly describe lawsuits over its own
+                rollback, not ongoing initiatives.
             </p>
             <p>
-                The retreat wasn't even, either. Real Estate companies all but
-                abandoned the language (53.3% to 3.3%), while Communication Services
-                held on considerably longer (21.1% still using it in the 2026 filing
-                year) — a gap too large, across sample sizes of dozens of companies per
-                sector, to be noise. And even the one apparent exception among named
-                companies complicates the obvious reading rather than confirming it:
-                Target still mentions "diversity, equity, and inclusion" in every filing
-                through the 2026 filing year — but not to describe ongoing initiatives.
-                The phrase now appears almost entirely in risk-factor language explaining
-                the shareholder lawsuits and consumer boycotts triggered by Target's own
-                rollback.
+                Black unemployment rose sharply while the national rate stayed flat —
+                a correlation, not proven causation, but worth tracking given the
+                administration's "economy first" framing.
             </p>
             <p>
-                This retreat also sits awkwardly next to the administration's own
-                stated priorities. The push against corporate DEI was framed alongside
-                a broader promise to put the economy and American workers first. But in
-                the months after that push took hold, the national unemployment rate
-                barely moved, while unemployment specifically for Black workers rose
-                sharply — widening a real economic gap at the same moment DEI language
-                was disappearing from corporate filings. This correlation doesn't prove
-                causation, but it does undercut any simple story where ending DEI
-                programs was straightforwardly good for the economy. For at least one
-                group, the opposite happened.
-            </p>
-            <p>
-                This project has real limits. Full-text search detects specific words,
-                not intent, so a company that renamed its program without changing
-                anything structural is indistinguishable here from one that eliminated
-                it outright. Several companies tested throughout this project never
-                used the exact phrases searched for at all, meaning the true scale of
-                retreat is likely understated, not overstated. The current S&P 500 list
-                was also applied retrospectively to earlier years, so companies that
-                have since left the index are excluded from every year analyzed. But
-                what the data does show clearly is that corporate America's retreat
-                from DEI language was faster, more institutionally reinforced, and more
-                economically uneven than a simple "Trump made them do it" narrative
-                suggests.
+                This project has real limits: full-text search detects words, not
+                intent, and the S&P 500 list was applied retrospectively. Still, the
+                retreat was faster and more institutionally reinforced than a
+                single-actor narrative suggests.
             </p>
         </section>
 
         <section id="policy">
-    <h2>Policy Implications</h2>
-    <p>
-        Three specific implications follow directly from what this data shows,
-        without reaching beyond it.
-    </p>
+            <h2>Policy Implications</h2>
 
-    <details>
-        <summary>Disclosure oversight</summary>
-        <p>
-            Companies' public statements about their DEI commitments did not
-            always match what they told regulators. Apple and Costco were both
-            publicly described as holding firm on DEI, yet their own 10-Ks
-            quietly dropped the language on roughly the same timeline as
-            companies that made no public commitment at all. Whatever one
-            thinks of DEI policy itself, a gap this clean between public
-            messaging and legal disclosure is a real transparency concern, and
-            one a narrow, viewpoint-neutral disclosure-consistency rule could
-            address directly.
-        </p>
-    </details>
+            <details>
+                <summary>Disclosure oversight</summary>
+                <p>
+                    The gap between public DEI commitments and actual filings suggests
+                    a real disclosure-consistency problem.
+                </p>
+            </details>
 
-    <details>
-        <summary>Governance and investment risk</summary>
-        <p>
-            This retreat was not the product of one administration acting
-            alone. A federal appeals court, applying an unrelated legal theory,
-            struck down Nasdaq's board diversity rule within weeks of the
-            inauguration, and board diversity disclosures collapsed just as
-            sharply as DEI language itself. Two institutions, moving
-            independently, arrived at the same outcome. That pattern reads as a
-            structural shift in corporate risk tolerance rather than a
-            temporary reaction to a single election, which matters for anyone
-            assessing long-term governance risk.
-        </p>
-    </details>
+            <details>
+                <summary>Governance risk</summary>
+                <p>
+                    Two independent institutions reinforced this retreat — a durable
+                    shift, not a one-election reaction.
+                </p>
+            </details>
 
-    <details>
-        <summary>Labor market monitoring</summary>
-        <p>
-            The same administration driving this retreat has framed the
-            economy as a central priority. Over the same period, Black
-            unemployment rose sharply while the national rate and white
-            unemployment barely moved. That is not proof of a causal link, but
-            it is a clear enough divergence to track going forward — a
-            concrete, checkable test of whether this shift carries a real labor
-            cost for one specific part of the workforce.
-        </p>
-    </details>
-</section>
+            <details>
+                <summary>Labor monitoring</summary>
+                <p>
+                    Black unemployment rose as DEI language collapsed — worth
+                    tracking, though not proof of causation.
+                </p>
+            </details>
+        </section>
 
     </main>
 
