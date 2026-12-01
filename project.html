@@ -311,23 +311,22 @@
                     open-source data — no proprietary datasets or paid APIs were used.
                 </p>
                 <p>
-    A note on dates: every "year" referenced on this page means the
-    <strong>filing year</strong> — the calendar year a 10-K was submitted to the
-    SEC — not necessarily the fiscal year it describes. Most companies with a
-    December fiscal year-end file their 10-K in the first quarter of the
-    following year, so "2026" largely reflects fiscal year 2025 results for
-    those companies. 
-   
-</p>
+                    A note on dates: every "year" referenced on this page means the
+                    <strong>filing year</strong> — the calendar year a 10-K was submitted to the
+                    SEC — not necessarily the fiscal year it describes. Most companies with a
+                    December fiscal year-end file their 10-K in the first quarter of the
+                    following year, so "2026" largely reflects fiscal year 2025 results for
+                    those companies.
+                </p>
                 <p>
-    This analysis also uses the <em>current</em> S&P 500 constituent list
-    applied retrospectively to earlier years. Companies that have since left
-    the index (through acquisition, delisting, or index rebalancing) are
-    excluded from every year of this analysis, including years when they were
-    actually in the index — which may modestly understate the true scope of
-    the retreat, since some excluded companies may have also dropped the
-    language.
-</p>
+                    This analysis also uses the <em>current</em> S&P 500 constituent list
+                    applied retrospectively to earlier years. Companies that have since left
+                    the index (through acquisition, delisting, or index rebalancing) are
+                    excluded from every year of this analysis, including years when they were
+                    actually in the index — which may modestly understate the true scope of
+                    the retreat, since some excluded companies may have also dropped the
+                    language.
+                </p>
                 <p>
                     The core source is the SEC's EDGAR full-text search system
                     (efts.sec.gov), which indexes the complete text of every public company
@@ -365,12 +364,12 @@
 
             <div class="chart-block">
                 <div class="stat-callout">
-                    <span class="big-number">8.8%</span><span class="context"> of S&P 500 companies mentioned DEI language in 2026 — down from <strong>46.2%</strong> in 2022.</span>
+                    <span class="big-number">8.8%</span><span class="context"> of S&P 500 companies mentioned DEI language in the 2026 filing year — down from <strong>46.2%</strong> in 2022.</span>
                 </div>
                 <p>
                     Across the full S&P 500, roughly half of companies' 10-Ks mentioned
-                    "diversity, equity, and inclusion" or "DEI" every year from 2022 through
-                    2024. By 2026, fewer than 1 in 10 still did.
+                    "diversity, equity, and inclusion" or "DEI" in every filing year from 2022
+                    through 2024. By the 2026 filing year, fewer than 1 in 10 still did.
                 </p>
                 <figure id="chartLocation1"></figure>
                 <details>
@@ -378,7 +377,7 @@
                     <p>
                         Covers all 500 companies currently in the S&P 500 index, each queried
                         individually by CIK via the EDGAR full-text search API, checking each
-                        full calendar year for either the phrase "diversity, equity, and
+                        full calendar filing year for either the phrase "diversity, equity, and
                         inclusion" or the initialism "DEI." The S&P 500 company list and CIK
                         numbers come from a public, open-license dataset maintained on GitHub
                         (datasets/s-and-p-500-companies), cross-referenced with SEC's own CIK
@@ -396,14 +395,14 @@
                     Look Up Any S&P 500 Company
                 </p>
                 <p style="font-size: 0.9rem; color: #5A5A5A; margin-top: 0; margin-bottom: 20px;">
-                    Did this company's 10-K mention "diversity, equity, and inclusion" or "DEI" that year?
+                    Did this company's 10-K mention "diversity, equity, and inclusion" or "DEI" that filing year?
                 </p>
                 <figure id="chartLocationLookup"></figure>
                 <details>
                     <summary>Notes for replication</summary>
                     <p>
                         Same dataset and method as above, shown per company. A company showing
-                        "No" in every year may never have used DEI-related language —
+                        "No" in every filing year may never have used DEI-related language —
                         or may simply have used different wording throughout (e.g. "inclusion
                         and diversity" rather than "diversity, equity, and inclusion"), which
                         this method cannot distinguish.
@@ -416,10 +415,10 @@
                     <span class="big-number">53.3%→3.3%</span><span class="context"> — Real Estate's near-total collapse in DEI language, the steepest of any sector.</span>
                 </div>
                 <p>
-                    Every sector retreated, but not equally. Real Estate collapsed almost
-                    completely (53.3% to 3.3%), while Communication Services held on the
-                    longest — still at 21.1% in 2026, roughly double the rate of every other
-                    sector.
+                    Every sector retreated, but not equally, comparing the 2022 and 2026
+                    filing years. Real Estate collapsed almost completely (53.3% to 3.3%),
+                    while Communication Services held on the longest — still at 21.1% in the
+                    2026 filing year, roughly double the rate of every other sector.
                 </p>
                 <figure id="chartLocationSector"></figure>
                 <details>
@@ -430,7 +429,7 @@
                         (datasets/s-and-p-500-companies on GitHub), joined to the DEI mention
                         data by company name. Percentages reflect the share of each sector's
                         companies whose 10-K mentioned "diversity, equity, and inclusion" or
-                        "DEI" that year.
+                        "DEI" that filing year.
                     </p>
                 </details>
             </div>
@@ -439,8 +438,8 @@
                 <p>
                     The "% Change" view
                     shows which states saw the sharpest collapse in DEI language, relative to
-                    their own starting point. The "Q1 2024" and "Q1 2026" views show the
-                    underlying raw counts behind that calculation.
+                    their own starting point. The "Q1 2024" and "Q1 2026" (filing year) views
+                    show the underlying raw counts behind that calculation.
                 </p>
                 <figure id="chartLocation2"></figure>
                 <details>
@@ -470,11 +469,11 @@
                     <summary>Notes for replication</summary>
                     <p>
                         Each term is shown as a percentage of its own historical peak (2023 for
-                        DEI and ESG; 2024 for Climate Risk), since the three terms appear in
-                        very different numbers of filings to begin with — normalizing lets the
-                        shape of each term's rise and reversal be compared directly. Data
-                        gathered via the SEC EDGAR full-text search API, same method as the
-                        first chart.
+                        DEI and ESG; 2024 for Climate Risk, by filing year), since the three
+                        terms appear in very different numbers of filings to begin with —
+                        normalizing lets the shape of each term's rise and reversal be compared
+                        directly. Data gathered via the SEC EDGAR full-text search API, same
+                        method as the first chart.
                     </p>
                 </details>
             </div>
@@ -482,10 +481,11 @@
             <div class="chart-block">
                 <p>
                     Fifteen named companies, each tracked individually in their own SEC filings,
-                    sorted by when they dropped the language. Tesla moved first, in 2023, even
-                    before the 2024 election. Most of corporate America followed between 2024
-                    and 2026. Target looks like the exception — but as the note below shows,
-                    even Target isn't describing ongoing DEI initiatives anymore.
+                    sorted by the filing year they dropped the language. Tesla moved first, in
+                    its 2023 filing year, even before the 2024 election. Most of corporate
+                    America followed between the 2024 and 2026 filing years. Target looks like
+                    the exception — but as the note below shows, even Target isn't describing
+                    ongoing DEI initiatives anymore.
                 </p>
                 <figure id="chartLocation4"></figure>
                 <details>
@@ -496,16 +496,17 @@
                         (TechCrunch, Fortune, Axios) reporting on specific companies' DEI
                         rollbacks. Eight (Microsoft, Intel, ExxonMobil, Lowe's, Boeing,
                         UnitedHealth Group, Kroger, General Electric) showed zero mentions in
-                        every single year under either search term and were excluded from this
-                        chart, since this almost certainly reflects different company-specific
-                        wording rather than a genuine absence of DEI language — a limitation
-                        worth noting for any full-text search approach like this one.
+                        every single filing year under either search term and were excluded
+                        from this chart, since this almost certainly reflects different
+                        company-specific wording rather than a genuine absence of DEI language —
+                        a limitation worth noting for any full-text search approach like this
+                        one.
                     </p>
                     <p>
                         Each company's 10-K filings queried individually by CIK (SEC's company
                         identifier) via the EDGAR full-text search API, checking each full
-                        calendar year for either the phrase "diversity, equity, and inclusion"
-                        or "DEI."
+                        calendar filing year for either the phrase "diversity, equity, and
+                        inclusion" or "DEI."
                     </p>
                 </details>
             </div>
@@ -518,9 +519,10 @@
                 </div>
                 <p>
                     Even Target — the <strong>one company</strong> that still shows up as "mentioning" DEI in
-                    2025 and 2026 — isn't describing ongoing initiatives anymore. The phrase
-                    now appears in a different context: explaining the shareholder
-                    lawsuits and consumer boycotts that followed Target's own rollback.
+                    the 2025 and 2026 filing years — isn't describing ongoing initiatives
+                    anymore. The phrase now appears in a different context: explaining the
+                    shareholder lawsuits and consumer boycotts that followed Target's own
+                    rollback.
                 </p>
             </div>
 
@@ -594,9 +596,10 @@
             <p>
                 Across the entire
                 S&P 500, roughly half of companies used DEI-related language in their
-                SEC filings as recently as 2024. By 2026, fewer than 1 in 10 still did.
-                That's not a gradual drift — it's a collapse, and it happened to the
-                largest, most scrutinized companies in the US economy.
+                SEC filings as recently as the 2024 filing year. By the 2026 filing year,
+                fewer than 1 in 10 still did. That's not a gradual drift — it's a
+                collapse, and it happened to the largest, most scrutinized companies in
+                the US economy.
             </p>
             <p>
                 But the more interesting finding is that
@@ -624,14 +627,15 @@
             <p>
                 The retreat wasn't even, either. Real Estate companies all but
                 abandoned the language (53.3% to 3.3%), while Communication Services
-                held on considerably longer (21.1% still using it in 2026) — a gap too
-                large, across sample sizes of dozens of companies per sector, to be
-                noise. And even the one apparent exception among named companies
-                complicates the obvious reading rather than confirming it: Target still
-                mentions "diversity, equity, and inclusion" in every filing through
-                2026 — but not to describe ongoing initiatives. The phrase now appears
-                almost entirely in risk-factor language explaining the shareholder
-                lawsuits and consumer boycotts triggered by Target's own rollback.
+                held on considerably longer (21.1% still using it in the 2026 filing
+                year) — a gap too large, across sample sizes of dozens of companies per
+                sector, to be noise. And even the one apparent exception among named
+                companies complicates the obvious reading rather than confirming it:
+                Target still mentions "diversity, equity, and inclusion" in every filing
+                through the 2026 filing year — but not to describe ongoing initiatives.
+                The phrase now appears almost entirely in risk-factor language explaining
+                the shareholder lawsuits and consumer boycotts triggered by Target's own
+                rollback.
             </p>
             <p>
                 This retreat also sits awkwardly next to the administration's own
@@ -651,10 +655,13 @@
                 anything structural is indistinguishable here from one that eliminated
                 it outright. Several companies tested throughout this project never
                 used the exact phrases searched for at all, meaning the true scale of
-                retreat is likely understated, not overstated. But what the data does
-                show clearly is that corporate America's retreat from DEI language was
-                faster, more institutionally reinforced, and more economically uneven
-                than a simple "Trump made them do it" narrative suggests.
+                retreat is likely understated, not overstated. The current S&P 500 list
+                was also applied retrospectively to earlier years, so companies that
+                have since left the index are excluded from every year analyzed. But
+                what the data does show clearly is that corporate America's retreat
+                from DEI language was faster, more institutionally reinforced, and more
+                economically uneven than a simple "Trump made them do it" narrative
+                suggests.
             </p>
         </section>
 
