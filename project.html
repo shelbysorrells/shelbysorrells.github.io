@@ -260,26 +260,26 @@
 
         <div class="title-block">
             <h1>The Great Scrubbing</h1>
-            <p class="subtitle">What corporate America says about DEI, and what it actually tells regulators</p>
+            <p class="subtitle">What corporate America says about DEI — and what it actually tells regulators</p>
         </div>
 
         <img src="people-crossing-busy-street-new-york-city.jpg" class="hero-photo" alt="People crossing a busy street in New York City">
         <p class="photo-caption">Photo via Magnific (Premium license)</p>
 
         <p class="opening-hook">
-            Apple and Costco were publicly named in 2025 as DEI "defenders." Their own
-            SEC filings tell a different story: both quietly dropped the language on
-            the same timeline as companies with no public commitment at all.
+            Apple and Costco were publicly named as DEI "defenders." Their own SEC
+            filings tell a different story: both quietly dropped the language on the
+            same timeline as companies with no public commitment at all.
         </p>
 
         <section id="aims">
             <p>
-                In 2025, companies quietly began removing DEI references from their
-                public communications. This project asks a sharper question: did
-                companies' public messaging about DEI match what they told regulators
-                in their SEC filings — the one channel where misstatement carries real
-                legal exposure? Using EDGAR's full-text search system, I track this gap
-                across the S&P 500, by sector, by state, and by named company.
+                In 2025, companies quietly began removing DEI references from public
+                communications. This project asks a sharper question: did companies'
+                public messaging match what they told regulators in SEC filings — the
+                one channel where misstatement carries real legal exposure? Using
+                EDGAR's full-text search system, I track this gap across the S&P 500,
+                by sector, state, and named company.
             </p>
         </section>
 
@@ -302,11 +302,11 @@
                 <h2>The Data</h2>
                 <p>
                     This project draws on live, public data: SEC's EDGAR API, a public
-                    S&P 500/CIK/sector dataset, and the BLS API. "Year" means filing year, not fiscal year — most
-                    December-year-end companies file in Q1 the following year, so 2026
-                    is provisional. The current S&P 500 list was applied retrospectively,
-                    which may understate the true retreat. A "No" may also mean no
-                    filing was available, not a genuine absence of DEI language.
+                    S&P 500/CIK/sector dataset, and the BLS API. Data extracted on
+                    [DATE]. "Year" means filing year, not fiscal year — most
+                    companies file in Q1 the following year, so 2026 is provisional.
+                    The S&P 500 list was applied retrospectively. A "No" may also mean
+                    no filing was available, not a genuine absence of DEI language.
                 </p>
             </div>
         </section>
@@ -315,10 +315,9 @@
 
             <div class="chart-block">
                 <p>
-                    Here's that gap in its clearest form. Fifteen named companies,
-                    sorted by when they dropped the language — Tesla moved first, in
-                    2023; most of corporate America followed by 2026. Target looks like
-                    the exception.
+                    Fifteen named companies, sorted by when they dropped the
+                    language — Tesla moved first, in 2023; most followed by 2026.
+                    Target looks like the exception.
                 </p>
                 <figure id="chartLocation4"></figure>
                 <details>
@@ -341,8 +340,22 @@
 
             <div class="chart-block">
                 <p>
-                    Check any S&P 500 company yourself — does its own record match
-                    what it says publicly?
+                    The gap shows up in public-facing language too. Target's
+                    "Diversity, Equity & Inclusion" webpage redirected elsewhere by
+                    December 2023, before the election. JPMorgan renamed its page,
+                    dropping "equity." Costco is sharpest: while publicly defying
+                    pressure to roll back DEI, it quietly reworded the phrase to just
+                    "Inclusion."
+                </p>
+                <details>
+                    <summary>Notes for replication</summary>
+                    <p>Target's page history confirmed via the Wayback Machine CDX API; JPMorgan's and Costco's rewordings sourced from independent tracking (fettlaw.com; wokebrokelist.com).</p>
+                </details>
+            </div>
+
+            <div class="chart-block">
+                <p>
+                    Check any S&P 500 company yourself.
                 </p>
                 <p style="font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">
                     Look Up Any S&P 500 Company
@@ -369,9 +382,8 @@
 
             <div class="chart-block">
                 <p>
-                    The disconnect wasn't evenly distributed either — Real Estate
-                    nearly abandoned the language; Communication Services held on
-                    longest.
+                    The disconnect wasn't even — Real Estate nearly abandoned the
+                    language; Communication Services held on longest.
                 </p>
                 <figure id="chartLocationSector"></figure>
                 <details>
@@ -394,9 +406,8 @@
 
             <div class="chart-block">
                 <p>
-                    This wasn't general caution about political language. ESG and
-                    climate-risk language declined far more gently — DEI specifically
-                    was the target.
+                    This wasn't general caution — ESG and climate-risk language
+                    declined far more gently. DEI specifically was the target.
                 </p>
                 <figure id="chartLocation3"></figure>
                 <details>
@@ -433,26 +444,25 @@
         <section id="conclusions">
             <h2>Conclusions</h2>
             <p>
-                What companies said in public didn't always match what they filed with
-                regulators. Apple and Costco were both named as DEI "defenders," yet
-                their 10-Ks dropped the language on the same timeline as companies
-                with no public commitment at all. That gap holds at scale: roughly
-                half of S&P 500 companies used DEI language as recently as 2024; by
-                2026, fewer than 1 in 10 still did.
+                What companies said in public didn't always match what they filed.
+                Apple and Costco were both named as DEI "defenders," yet their 10-Ks
+                dropped the language on the same timeline as companies with no public
+                commitment at all. That gap holds at scale: roughly half of S&P 500
+                companies used DEI language as recently as 2024; by 2026, fewer than 1
+                in 10 did.
             </p>
             <p>
-                The retreat wasn't even — Real Estate collapsed almost completely;
+                The retreat wasn't even — Real Estate nearly abandoned the language;
                 Communication Services held on twice as long. Target is the apparent
                 exception, but its filings now mostly describe lawsuits over its own
-                rollback, not ongoing initiatives. And Black unemployment rose sharply
-                as DEI language collapsed, while the national rate stayed flat — a
-                correlation, not proven causation, but worth tracking.
+                rollback. Black unemployment also rose sharply as DEI language
+                collapsed, while the national rate stayed flat — a correlation, not
+                proven causation, but worth tracking.
             </p>
             <p>
                 This project has real limits: full-text search detects words, not
-                intent, and the S&P 500 list was applied retrospectively. Still, the
-                core finding holds: what corporate America says and what it discloses
-                are not the same thing.
+                intent. Still, the core finding holds: what corporate America says
+                and what it discloses are not the same thing.
             </p>
         </section>
 
