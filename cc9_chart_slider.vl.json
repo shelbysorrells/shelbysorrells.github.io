@@ -10,7 +10,8 @@
   },
   "width": "container",
   "height": 400,
-  "autosize": {"type": "fit", "contains": "padding"},
+  "autosize": {"type": "pad", "contains": "padding"},
+  "padding": {"top": 15, "bottom": 5, "left": 5, "right": 5},
   "params": [
     {
       "name": "year_select",
