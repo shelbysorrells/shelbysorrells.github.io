@@ -1,0 +1,30 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Fish & Chips: Median Price by UK Region, 2025",
+    "subtitle": "London nearly double Yorkshire's price for the same dish",
+    "fontSize": 15,
+    "subtitleFontSize": 11
+  },
+  "width": "container",
+  "height": 320,
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc8_fish_chips_by_region.json"
+  },
+  "mark": {"type": "bar", "color": "#1B3A57"},
+  "encoding": {
+    "y": {
+      "field": "region",
+      "type": "nominal",
+      "title": null,
+      "sort": {"field": "median_price", "order": "descending"}
+    },
+    "x": {"field": "median_price", "type": "quantitative", "title": "Median price (£)"},
+    "tooltip": [
+      {"field": "region", "type": "nominal", "title": "Region"},
+      {"field": "median_price", "type": "quantitative", "title": "Median price"},
+      {"field": "prices", "type": "quantitative", "title": "# of prices"}
+    ]
+  },
+  "config": {"font": "sans-serif"}
+}
