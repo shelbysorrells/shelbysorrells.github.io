@@ -313,59 +313,39 @@
 </section>
  
     <script>
- 
-        let chart1 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine5.json";
-        vegaEmbed('#Location1', chart1)
- 
-        let chart2 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine2.json";
-        vegaEmbed('#Location2', chart2)
- 
-        let chart3 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/visualization.vl.json";
-        vegaEmbed('#Location3', chart3)
- 
-        let chart4 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/Crime%20chart.json";
-        vegaEmbed('#Location4', chart4)
- 
-        let chart5 = "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine7.json";
-        vegaEmbed('#Location5', chart5)
+    function embedChart(selector, spec) {
+        var frame = document.querySelector(selector);
+        if (!frame || !spec || typeof vegaEmbed === 'undefined') return;
+        vegaEmbed(selector, spec, { actions: false, renderer: 'svg' })
+            .then(function (res) { fitSvg(frame); })
+            .catch(function (err) { console.error(err); });
+    }
 
-        let chart6 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/imprisonmentRate.vl.json";
-        vegaEmbed('#Location6', chart6)
+    function fitSvg(frame) {
+        var svg = frame.querySelector('svg');
+        if (!svg || svg.getAttribute('viewBox')) return;
+        var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
+        if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    }
 
-        let chart7 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/violentCrimeRate.vl.json";
-        vegaEmbed('#Location7', chart7)
-
-       let chart8 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc4_replica.vl.json";
-       vegaEmbed('#Location8', chart8)
-
-       let chart9 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc4_improved.vl.json";
-       vegaEmbed('#Location9', chart9)
-
-      let chart10 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc5_api_chart.vl.json";
-vegaEmbed('#Location10', chart10)
-
-     let chart11 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc5_scraper_chart.vl.json";
-vegaEmbed('#Location11', chart11)
-
-     let chart12 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc7_coordinates_map.vl.json";
-vegaEmbed('#Location12', chart12)
-
-let chart13 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc7_choropleth_map.vl.json";
-vegaEmbed('#Location13', chart13)
-
-     let chart14 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc8_chart1.vl.json";
-vegaEmbed('#Location14', chart14)
-
-let chart15 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc8_chart2.vl.json";
-vegaEmbed('#Location15', chart15)
-     
-    let chart16 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc9_chart_slider.vl.json";
-vegaEmbed('#Location16', chart16)
-
-let chart17 = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc9_chart_dropdown.vl.json";
-vegaEmbed('#Location17', chart17)
- 
-    </script>
+    embedChart('#Location1', "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine5.json");
+    embedChart('#Location2', "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine2.json");
+    embedChart('#Location3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/visualization.vl.json");
+    embedChart('#Location4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/Crime%20chart.json");
+    embedChart('#Location5', "https://raw.githubusercontent.com/RDeconomist/RDeconomist.github.io/refs/heads/main/charts/library/chartLine7.json");
+    embedChart('#Location6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/imprisonmentRate.vl.json");
+    embedChart('#Location7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/violentCrimeRate.vl.json");
+    embedChart('#Location8', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc4_replica.vl.json");
+    embedChart('#Location9', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc4_improved.vl.json");
+    embedChart('#Location10', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc5_api_chart.vl.json");
+    embedChart('#Location11', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc5_scraper_chart.vl.json");
+    embedChart('#Location12', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc7_coordinates_map.vl.json");
+    embedChart('#Location13', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc7_choropleth_map.vl.json");
+    embedChart('#Location14', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc8_chart1.vl.json");
+    embedChart('#Location15', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc8_chart2.vl.json");
+    embedChart('#Location16', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc9_chart_slider.vl.json");
+    embedChart('#Location17', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/cc9_chart_dropdown.vl.json");
+</script>
 </body>
 </html>
  
