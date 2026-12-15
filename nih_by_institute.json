@@ -1,0 +1,158 @@
+[
+  {
+    "institute": "National Institute of General Medical Sciences",
+    "total": 728,
+    "disrupted": 202,
+    "restored": 526
+  },
+  {
+    "institute": "National Institute of Allergy and Infectious Diseases",
+    "total": 608,
+    "disrupted": 118,
+    "restored": 490
+  },
+  {
+    "institute": "National Institute on Aging",
+    "total": 520,
+    "disrupted": 98,
+    "restored": 422
+  },
+  {
+    "institute": "National Cancer Institute",
+    "total": 514,
+    "disrupted": 81,
+    "restored": 433
+  },
+  {
+    "institute": "National Institute of Mental Health",
+    "total": 478,
+    "disrupted": 96,
+    "restored": 382
+  },
+  {
+    "institute": "National Heart, Lung, and Blood Institute",
+    "total": 388,
+    "disrupted": 58,
+    "restored": 330
+  },
+  {
+    "institute": "National Institute of Neurological Disorders and Stroke",
+    "total": 383,
+    "disrupted": 15,
+    "restored": 368
+  },
+  {
+    "institute": "National Institute of Diabetes and Digestive and Kidney Diseases",
+    "total": 354,
+    "disrupted": 89,
+    "restored": 265
+  },
+  {
+    "institute": "Eunice Kennedy Shriver National Institute of Child Health and Human Development",
+    "total": 276,
+    "disrupted": 47,
+    "restored": 229
+  },
+  {
+    "institute": "National Institute on Drug Abuse",
+    "total": 260,
+    "disrupted": 60,
+    "restored": 200
+  },
+  {
+    "institute": "National Institute on Minority Health and Health Disparities",
+    "total": 234,
+    "disrupted": 71,
+    "restored": 163
+  },
+  {
+    "institute": "National Eye Institute",
+    "total": 127,
+    "disrupted": 16,
+    "restored": 111
+  },
+  {
+    "institute": "National Institute on Deafness and Other Communication Disorders",
+    "total": 122,
+    "disrupted": 46,
+    "restored": 76
+  },
+  {
+    "institute": "National Institute of Environmental Health Sciences",
+    "total": 114,
+    "disrupted": 11,
+    "restored": 103
+  },
+  {
+    "institute": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+    "total": 110,
+    "disrupted": 12,
+    "restored": 98
+  },
+  {
+    "institute": "National Human Genome Research Institute",
+    "total": 86,
+    "disrupted": 22,
+    "restored": 64
+  },
+  {
+    "institute": "Office of the Director",
+    "total": 79,
+    "disrupted": 23,
+    "restored": 56
+  },
+  {
+    "institute": "National Institute on Alcohol Abuse and Alcoholism",
+    "total": 78,
+    "disrupted": 12,
+    "restored": 66
+  },
+  {
+    "institute": "National Institute of Biomedical Imaging and Bioengineering",
+    "total": 72,
+    "disrupted": 21,
+    "restored": 51
+  },
+  {
+    "institute": "National Institute of Dental and Craniofacial Research",
+    "total": 60,
+    "disrupted": 13,
+    "restored": 47
+  },
+  {
+    "institute": "National Institute of Nursing Research",
+    "total": 45,
+    "disrupted": 16,
+    "restored": 29
+  },
+  {
+    "institute": "Fogarty International Center",
+    "total": 36,
+    "disrupted": 0,
+    "restored": 36
+  },
+  {
+    "institute": "National Library of Medicine",
+    "total": 23,
+    "disrupted": 1,
+    "restored": 22
+  },
+  {
+    "institute": "National Center for Advancing Translational Sciences",
+    "total": 21,
+    "disrupted": 3,
+    "restored": 18
+  },
+  {
+    "institute": "National Center for Complementary and Integrative Health",
+    "total": 17,
+    "disrupted": 1,
+    "restored": 16
+  },
+  {
+    "institute": "Advanced Research Projects Agency for Health",
+    "total": 3,
+    "disrupted": 0,
+    "restored": 3
+  }
+]

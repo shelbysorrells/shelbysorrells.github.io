@@ -1,0 +1,302 @@
+[
+  {
+    "state": "CA",
+    "grants": 112,
+    "total_obligated": 70355930.0,
+    "cruz_list": 49
+  },
+  {
+    "state": "TX",
+    "grants": 73,
+    "total_obligated": 41658021.0,
+    "cruz_list": 31
+  },
+  {
+    "state": "NY",
+    "grants": 69,
+    "total_obligated": 56677772.0,
+    "cruz_list": 28
+  },
+  {
+    "state": "MA",
+    "grants": 51,
+    "total_obligated": 36063342.0,
+    "cruz_list": 25
+  },
+  {
+    "state": "PA",
+    "grants": 45,
+    "total_obligated": 22861209.0,
+    "cruz_list": 18
+  },
+  {
+    "state": "IL",
+    "grants": 42,
+    "total_obligated": 27859922.0,
+    "cruz_list": 18
+  },
+  {
+    "state": "MI",
+    "grants": 41,
+    "total_obligated": 20149750.0,
+    "cruz_list": 18
+  },
+  {
+    "state": "VA",
+    "grants": 41,
+    "total_obligated": 29751948.0,
+    "cruz_list": 17
+  },
+  {
+    "state": "GA",
+    "grants": 40,
+    "total_obligated": 16282920.0,
+    "cruz_list": 19
+  },
+  {
+    "state": "CO",
+    "grants": 39,
+    "total_obligated": 24490549.0,
+    "cruz_list": 22
+  },
+  {
+    "state": "NC",
+    "grants": 38,
+    "total_obligated": 19032990.0,
+    "cruz_list": 14
+  },
+  {
+    "state": "FL",
+    "grants": 36,
+    "total_obligated": 20856308.0,
+    "cruz_list": 19
+  },
+  {
+    "state": "WA",
+    "grants": 36,
+    "total_obligated": 22313552.0,
+    "cruz_list": 19
+  },
+  {
+    "state": "AZ",
+    "grants": 32,
+    "total_obligated": 22096303.0,
+    "cruz_list": 13
+  },
+  {
+    "state": "MD",
+    "grants": 32,
+    "total_obligated": 24065696.0,
+    "cruz_list": 15
+  },
+  {
+    "state": "DC",
+    "grants": 30,
+    "total_obligated": 25657137.0,
+    "cruz_list": 12
+  },
+  {
+    "state": "IN",
+    "grants": 23,
+    "total_obligated": 10047175.0,
+    "cruz_list": 11
+  },
+  {
+    "state": "OH",
+    "grants": 22,
+    "total_obligated": 5521994.0,
+    "cruz_list": 14
+  },
+  {
+    "state": "MN",
+    "grants": 19,
+    "total_obligated": 9025870.0,
+    "cruz_list": 11
+  },
+  {
+    "state": "WI",
+    "grants": 17,
+    "total_obligated": 14190097.0,
+    "cruz_list": 4
+  },
+  {
+    "state": "TN",
+    "grants": 15,
+    "total_obligated": 4359882.0,
+    "cruz_list": 4
+  },
+  {
+    "state": "NJ",
+    "grants": 13,
+    "total_obligated": 4286783.0,
+    "cruz_list": 3
+  },
+  {
+    "state": "UT",
+    "grants": 13,
+    "total_obligated": 7244529.0,
+    "cruz_list": 5
+  },
+  {
+    "state": "LA",
+    "grants": 12,
+    "total_obligated": 3527685.0,
+    "cruz_list": 4
+  },
+  {
+    "state": "AL",
+    "grants": 11,
+    "total_obligated": 5217856.0,
+    "cruz_list": 6
+  },
+  {
+    "state": "OR",
+    "grants": 11,
+    "total_obligated": 9119037.0,
+    "cruz_list": 4
+  },
+  {
+    "state": "RI",
+    "grants": 11,
+    "total_obligated": 4306682.0,
+    "cruz_list": 6
+  },
+  {
+    "state": "MO",
+    "grants": 11,
+    "total_obligated": 3540772.0,
+    "cruz_list": 7
+  },
+  {
+    "state": "NM",
+    "grants": 10,
+    "total_obligated": 5607299.0,
+    "cruz_list": 5
+  },
+  {
+    "state": "NE",
+    "grants": 9,
+    "total_obligated": 5275707.0,
+    "cruz_list": 5
+  },
+  {
+    "state": "MS",
+    "grants": 8,
+    "total_obligated": 1513707.0,
+    "cruz_list": 3
+  },
+  {
+    "state": "CT",
+    "grants": 8,
+    "total_obligated": 3310961.0,
+    "cruz_list": 6
+  },
+  {
+    "state": "HI",
+    "grants": 8,
+    "total_obligated": 8697308.0,
+    "cruz_list": 3
+  },
+  {
+    "state": "KY",
+    "grants": 7,
+    "total_obligated": 1750607.0,
+    "cruz_list": 2
+  },
+  {
+    "state": "NV",
+    "grants": 6,
+    "total_obligated": 2011562.0,
+    "cruz_list": 4
+  },
+  {
+    "state": "ID",
+    "grants": 6,
+    "total_obligated": 3518052.0,
+    "cruz_list": 3
+  },
+  {
+    "state": "AR",
+    "grants": 6,
+    "total_obligated": 2850741.0,
+    "cruz_list": 3
+  },
+  {
+    "state": "IA",
+    "grants": 6,
+    "total_obligated": 1492878.0,
+    "cruz_list": 2
+  },
+  {
+    "state": "SC",
+    "grants": 6,
+    "total_obligated": 5146490.0,
+    "cruz_list": 5
+  },
+  {
+    "state": "OK",
+    "grants": 5,
+    "total_obligated": 3923396.0,
+    "cruz_list": 3
+  },
+  {
+    "state": "AK",
+    "grants": 3,
+    "total_obligated": 614931.0,
+    "cruz_list": 2
+  },
+  {
+    "state": "ND",
+    "grants": 3,
+    "total_obligated": 1687486.0,
+    "cruz_list": 0
+  },
+  {
+    "state": "KS",
+    "grants": 3,
+    "total_obligated": 682674.0,
+    "cruz_list": 2
+  },
+  {
+    "state": "DE",
+    "grants": 3,
+    "total_obligated": 2084858.0,
+    "cruz_list": 1
+  },
+  {
+    "state": "NH",
+    "grants": 2,
+    "total_obligated": 493987.0,
+    "cruz_list": 2
+  },
+  {
+    "state": "MT",
+    "grants": 2,
+    "total_obligated": 753121.0,
+    "cruz_list": 1
+  },
+  {
+    "state": "PR",
+    "grants": 2,
+    "total_obligated": 918600.0,
+    "cruz_list": 0
+  },
+  {
+    "state": "ME",
+    "grants": 1,
+    "total_obligated": 70343.0,
+    "cruz_list": 0
+  },
+  {
+    "state": "VI",
+    "grants": 1,
+    "total_obligated": 91246.0,
+    "cruz_list": 1
+  },
+  {
+    "state": "WV",
+    "grants": 1,
+    "total_obligated": 205534.0,
+    "cruz_list": 0
+  }
+]

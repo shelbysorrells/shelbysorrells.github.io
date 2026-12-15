@@ -1,0 +1,62 @@
+[
+  {
+    "directorate": "STEM Education",
+    "grants": 416,
+    "total_obligated": 321754856.0,
+    "cruz_list": 190
+  },
+  {
+    "directorate": "\"Social, Behavioral and Economic Sciences\"",
+    "grants": 266,
+    "total_obligated": 77635904.0,
+    "cruz_list": 110
+  },
+  {
+    "directorate": "Engineering",
+    "grants": 94,
+    "total_obligated": 33472485.0,
+    "cruz_list": 49
+  },
+  {
+    "directorate": "Computer and Information Science and Engineering",
+    "grants": 85,
+    "total_obligated": 44630113.0,
+    "cruz_list": 29
+  },
+  {
+    "directorate": "Geosciences",
+    "grants": 51,
+    "total_obligated": 35948981.0,
+    "cruz_list": 25
+  },
+  {
+    "directorate": "\"Technology, Innovation and Partnerships\"",
+    "grants": 45,
+    "total_obligated": 61031310.0,
+    "cruz_list": 9
+  },
+  {
+    "directorate": "Biological Sciences",
+    "grants": 45,
+    "total_obligated": 27511500.0,
+    "cruz_list": 37
+  },
+  {
+    "directorate": "Mathematical and Physical Sciences",
+    "grants": 30,
+    "total_obligated": 6418312.0,
+    "cruz_list": 17
+  },
+  {
+    "directorate": "Office of the Director",
+    "grants": 7,
+    "total_obligated": 4859738.0,
+    "cruz_list": 3
+  },
+  {
+    "directorate": "NA",
+    "grants": 2,
+    "total_obligated": 0,
+    "cruz_list": 0
+  }
+]

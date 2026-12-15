@@ -1,0 +1,479 @@
+[
+  {
+    "state": "NY",
+    "nsf_grants": 69,
+    "nsf_obligated": 56677772.0,
+    "nih_grants": 1451,
+    "nih_disrupted": 98,
+    "nih_funds_remaining": 2126395606.433013,
+    "total_grants": 1520
+  },
+  {
+    "state": "CA",
+    "nsf_grants": 112,
+    "nsf_obligated": 70355930.0,
+    "nih_grants": 855,
+    "nih_disrupted": 58,
+    "nih_funds_remaining": 863655779.521365,
+    "total_grants": 967
+  },
+  {
+    "state": "MA",
+    "nsf_grants": 51,
+    "nsf_obligated": 36063342.0,
+    "nih_grants": 816,
+    "nih_disrupted": 87,
+    "nih_funds_remaining": 1466013993.7104445,
+    "total_grants": 867
+  },
+  {
+    "state": "IL",
+    "nsf_grants": 42,
+    "nsf_obligated": 27859922.0,
+    "nih_grants": 814,
+    "nih_disrupted": 45,
+    "nih_funds_remaining": 1045849723.6914041,
+    "total_grants": 856
+  },
+  {
+    "state": "RI",
+    "nsf_grants": 11,
+    "nsf_obligated": 4306682.0,
+    "nih_grants": 276,
+    "nih_disrupted": 19,
+    "nih_funds_remaining": 360741546.92,
+    "total_grants": 287
+  },
+  {
+    "state": "TX",
+    "nsf_grants": 73,
+    "nsf_obligated": 41658021.0,
+    "nih_grants": 121,
+    "nih_disrupted": 98,
+    "nih_funds_remaining": 95779286.09988533,
+    "total_grants": 194
+  },
+  {
+    "state": "PA",
+    "nsf_grants": 45,
+    "nsf_obligated": 22861209.0,
+    "nih_grants": 144,
+    "nih_disrupted": 79,
+    "nih_funds_remaining": 79551080.19568154,
+    "total_grants": 189
+  },
+  {
+    "state": "NC",
+    "nsf_grants": 38,
+    "nsf_obligated": 19032990.0,
+    "nih_grants": 118,
+    "nih_disrupted": 85,
+    "nih_funds_remaining": 531795619.3502542,
+    "total_grants": 156
+  },
+  {
+    "state": "FL",
+    "nsf_grants": 36,
+    "nsf_obligated": 20856308.0,
+    "nih_grants": 89,
+    "nih_disrupted": 56,
+    "nih_funds_remaining": 70545529.24505493,
+    "total_grants": 125
+  },
+  {
+    "state": "WA",
+    "nsf_grants": 36,
+    "nsf_obligated": 22313552.0,
+    "nih_grants": 85,
+    "nih_disrupted": 16,
+    "nih_funds_remaining": 346833179.798888,
+    "total_grants": 121
+  },
+  {
+    "state": "MD",
+    "nsf_grants": 32,
+    "nsf_obligated": 24065696.0,
+    "nih_grants": 85,
+    "nih_disrupted": 29,
+    "nih_funds_remaining": 55355408.24278474,
+    "total_grants": 117
+  },
+  {
+    "state": "MI",
+    "nsf_grants": 41,
+    "nsf_obligated": 20149750.0,
+    "nih_grants": 70,
+    "nih_disrupted": 42,
+    "nih_funds_remaining": 30560024.01174227,
+    "total_grants": 111
+  },
+  {
+    "state": "GA",
+    "nsf_grants": 40,
+    "nsf_obligated": 16282920.0,
+    "nih_grants": 69,
+    "nih_disrupted": 46,
+    "nih_funds_remaining": 54282452.53362167,
+    "total_grants": 109
+  },
+  {
+    "state": "CO",
+    "nsf_grants": 39,
+    "nsf_obligated": 24490549.0,
+    "nih_grants": 55,
+    "nih_disrupted": 3,
+    "nih_funds_remaining": 11747271.840626702,
+    "total_grants": 94
+  },
+  {
+    "state": "VA",
+    "nsf_grants": 41,
+    "nsf_obligated": 29751948.0,
+    "nih_grants": 40,
+    "nih_disrupted": 32,
+    "nih_funds_remaining": 38560355.34529577,
+    "total_grants": 81
+  },
+  {
+    "state": "OH",
+    "nsf_grants": 22,
+    "nsf_obligated": 5521994.0,
+    "nih_grants": 48,
+    "nih_disrupted": 30,
+    "nih_funds_remaining": 20212760.594406977,
+    "total_grants": 70
+  },
+  {
+    "state": "CT",
+    "nsf_grants": 8,
+    "nsf_obligated": 3310961.0,
+    "nih_grants": 59,
+    "nih_disrupted": 31,
+    "nih_funds_remaining": 19905031.736317582,
+    "total_grants": 67
+  },
+  {
+    "state": "AZ",
+    "nsf_grants": 32,
+    "nsf_obligated": 22096303.0,
+    "nih_grants": 30,
+    "nih_disrupted": 4,
+    "nih_funds_remaining": 12208685.5213642,
+    "total_grants": 62
+  },
+  {
+    "state": "WI",
+    "nsf_grants": 17,
+    "nsf_obligated": 14190097.0,
+    "nih_grants": 37,
+    "nih_disrupted": 8,
+    "nih_funds_remaining": 15094188.791393781,
+    "total_grants": 54
+  },
+  {
+    "state": "DC",
+    "nsf_grants": 30,
+    "nsf_obligated": 25657137.0,
+    "nih_grants": 24,
+    "nih_disrupted": 16,
+    "nih_funds_remaining": 13743676.04,
+    "total_grants": 54
+  },
+  {
+    "state": "MO",
+    "nsf_grants": 11,
+    "nsf_obligated": 3540772.0,
+    "nih_grants": 41,
+    "nih_disrupted": 30,
+    "nih_funds_remaining": 20672244.84528132,
+    "total_grants": 52
+  },
+  {
+    "state": "NJ",
+    "nsf_grants": 13,
+    "nsf_obligated": 4286783.0,
+    "nih_grants": 39,
+    "nih_disrupted": 3,
+    "nih_funds_remaining": 27435977.15587069,
+    "total_grants": 52
+  },
+  {
+    "state": "TN",
+    "nsf_grants": 15,
+    "nsf_obligated": 4359882.0,
+    "nih_grants": 36,
+    "nih_disrupted": 26,
+    "nih_funds_remaining": 43750816.8640664,
+    "total_grants": 51
+  },
+  {
+    "state": "MN",
+    "nsf_grants": 19,
+    "nsf_obligated": 9025870.0,
+    "nih_grants": 30,
+    "nih_disrupted": 8,
+    "nih_funds_remaining": 33870424.86868133,
+    "total_grants": 49
+  },
+  {
+    "state": "IN",
+    "nsf_grants": 23,
+    "nsf_obligated": 10047175.0,
+    "nih_grants": 23,
+    "nih_disrupted": 19,
+    "nih_funds_remaining": 5768233.361137107,
+    "total_grants": 46
+  },
+  {
+    "state": "AL",
+    "nsf_grants": 11,
+    "nsf_obligated": 5217856.0,
+    "nih_grants": 29,
+    "nih_disrupted": 23,
+    "nih_funds_remaining": 20195881.00524081,
+    "total_grants": 40
+  },
+  {
+    "state": "OR",
+    "nsf_grants": 11,
+    "nsf_obligated": 9119037.0,
+    "nih_grants": 23,
+    "nih_disrupted": 2,
+    "nih_funds_remaining": 3808861.8567337035,
+    "total_grants": 34
+  },
+  {
+    "state": "SC",
+    "nsf_grants": 6,
+    "nsf_obligated": 5146490.0,
+    "nih_grants": 26,
+    "nih_disrupted": 20,
+    "nih_funds_remaining": 17269543.220109887,
+    "total_grants": 32
+  },
+  {
+    "state": "LA",
+    "nsf_grants": 12,
+    "nsf_obligated": 3527685.0,
+    "nih_grants": 18,
+    "nih_disrupted": 12,
+    "nih_funds_remaining": 8803838.824285714,
+    "total_grants": 30
+  },
+  {
+    "state": "KY",
+    "nsf_grants": 7,
+    "nsf_obligated": 1750607.0,
+    "nih_grants": 21,
+    "nih_disrupted": 17,
+    "nih_funds_remaining": 2106918.779124776,
+    "total_grants": 28
+  },
+  {
+    "state": "UT",
+    "nsf_grants": 13,
+    "nsf_obligated": 7244529.0,
+    "nih_grants": 13,
+    "nih_disrupted": 9,
+    "nih_funds_remaining": 2337692.7185714273,
+    "total_grants": 26
+  },
+  {
+    "state": "NE",
+    "nsf_grants": 9,
+    "nsf_obligated": 5275707.0,
+    "nih_grants": 14,
+    "nih_disrupted": 12,
+    "nih_funds_remaining": 3136397.090549451,
+    "total_grants": 23
+  },
+  {
+    "state": "OK",
+    "nsf_grants": 5,
+    "nsf_obligated": 3923396.0,
+    "nih_grants": 16,
+    "nih_disrupted": 9,
+    "nih_funds_remaining": 3451473.36945055,
+    "total_grants": 21
+  },
+  {
+    "state": "MS",
+    "nsf_grants": 8,
+    "nsf_obligated": 1513707.0,
+    "nih_grants": 12,
+    "nih_disrupted": 9,
+    "nih_funds_remaining": 2205536.1,
+    "total_grants": 20
+  },
+  {
+    "state": "NM",
+    "nsf_grants": 10,
+    "nsf_obligated": 5607299.0,
+    "nih_grants": 10,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 25671933.92,
+    "total_grants": 20
+  },
+  {
+    "state": "HI",
+    "nsf_grants": 8,
+    "nsf_obligated": 8697308.0,
+    "nih_grants": 12,
+    "nih_disrupted": 0,
+    "nih_funds_remaining": 8065693.500841774,
+    "total_grants": 20
+  },
+  {
+    "state": "PR",
+    "nsf_grants": 2,
+    "nsf_obligated": 918600.0,
+    "nih_grants": 14,
+    "nih_disrupted": 12,
+    "nih_funds_remaining": 8902629.12,
+    "total_grants": 16
+  },
+  {
+    "state": "AR",
+    "nsf_grants": 6,
+    "nsf_obligated": 2850741.0,
+    "nih_grants": 9,
+    "nih_disrupted": 9,
+    "nih_funds_remaining": 2874217.486813493,
+    "total_grants": 15
+  },
+  {
+    "state": "IA",
+    "nsf_grants": 6,
+    "nsf_obligated": 1492878.0,
+    "nih_grants": 9,
+    "nih_disrupted": 7,
+    "nih_funds_remaining": 1235425.3500300301,
+    "total_grants": 15
+  },
+  {
+    "state": "NV",
+    "nsf_grants": 6,
+    "nsf_obligated": 2011562.0,
+    "nih_grants": 8,
+    "nih_disrupted": 0,
+    "nih_funds_remaining": 5269153.546949551,
+    "total_grants": 14
+  },
+  {
+    "state": "N/A",
+    "nsf_grants": 0,
+    "nsf_obligated": 0,
+    "nih_grants": 10,
+    "nih_disrupted": 8,
+    "nih_funds_remaining": 38285091.92,
+    "total_grants": 10
+  },
+  {
+    "state": "DE",
+    "nsf_grants": 3,
+    "nsf_obligated": 2084858.0,
+    "nih_grants": 7,
+    "nih_disrupted": 0,
+    "nih_funds_remaining": 1474054.6009890107,
+    "total_grants": 10
+  },
+  {
+    "state": "NH",
+    "nsf_grants": 2,
+    "nsf_obligated": 493987.0,
+    "nih_grants": 6,
+    "nih_disrupted": 3,
+    "nih_funds_remaining": 1836632.4,
+    "total_grants": 8
+  },
+  {
+    "state": "ID",
+    "nsf_grants": 6,
+    "nsf_obligated": 3518052.0,
+    "nih_grants": 1,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 243447.5,
+    "total_grants": 7
+  },
+  {
+    "state": "MT",
+    "nsf_grants": 2,
+    "nsf_obligated": 753121.0,
+    "nih_grants": 5,
+    "nih_disrupted": 2,
+    "nih_funds_remaining": 1081699.12,
+    "total_grants": 7
+  },
+  {
+    "state": "ME",
+    "nsf_grants": 1,
+    "nsf_obligated": 70343.0,
+    "nih_grants": 5,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 742844.0435164836,
+    "total_grants": 6
+  },
+  {
+    "state": "AK",
+    "nsf_grants": 3,
+    "nsf_obligated": 614931.0,
+    "nih_grants": 3,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 1132112.2199999997,
+    "total_grants": 6
+  },
+  {
+    "state": "KS",
+    "nsf_grants": 3,
+    "nsf_obligated": 682674.0,
+    "nih_grants": 2,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 312225.68999999994,
+    "total_grants": 5
+  },
+  {
+    "state": "ND",
+    "nsf_grants": 3,
+    "nsf_obligated": 1687486.0,
+    "nih_grants": 2,
+    "nih_disrupted": 2,
+    "nih_funds_remaining": 195698.71999999997,
+    "total_grants": 5
+  },
+  {
+    "state": "VT",
+    "nsf_grants": 0,
+    "nsf_obligated": 0,
+    "nih_grants": 3,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 5277176.63,
+    "total_grants": 3
+  },
+  {
+    "state": "VI",
+    "nsf_grants": 1,
+    "nsf_obligated": 91246.0,
+    "nih_grants": 1,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 145735.41000000003,
+    "total_grants": 2
+  },
+  {
+    "state": "SD",
+    "nsf_grants": 0,
+    "nsf_obligated": 0,
+    "nih_grants": 2,
+    "nih_disrupted": 1,
+    "nih_funds_remaining": 93071.77124481322,
+    "total_grants": 2
+  },
+  {
+    "state": "WV",
+    "nsf_grants": 1,
+    "nsf_obligated": 205534.0,
+    "nih_grants": 0,
+    "nih_disrupted": 0,
+    "nih_funds_remaining": 0,
+    "total_grants": 1
+  }
+]

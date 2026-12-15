@@ -1,0 +1,366 @@
+[
+  {
+    "state": "NY",
+    "total": 1451,
+    "disrupted": 98,
+    "restored": 1353,
+    "funds_remaining": 2126395606.433013
+  },
+  {
+    "state": "CA",
+    "total": 855,
+    "disrupted": 58,
+    "restored": 797,
+    "funds_remaining": 863655779.521365
+  },
+  {
+    "state": "MA",
+    "total": 816,
+    "disrupted": 87,
+    "restored": 729,
+    "funds_remaining": 1466013993.7104445
+  },
+  {
+    "state": "IL",
+    "total": 814,
+    "disrupted": 45,
+    "restored": 769,
+    "funds_remaining": 1045849723.6914041
+  },
+  {
+    "state": "RI",
+    "total": 276,
+    "disrupted": 19,
+    "restored": 257,
+    "funds_remaining": 360741546.92
+  },
+  {
+    "state": "PA",
+    "total": 144,
+    "disrupted": 79,
+    "restored": 65,
+    "funds_remaining": 79551080.19568154
+  },
+  {
+    "state": "TX",
+    "total": 121,
+    "disrupted": 98,
+    "restored": 23,
+    "funds_remaining": 95779286.09988533
+  },
+  {
+    "state": "NC",
+    "total": 118,
+    "disrupted": 85,
+    "restored": 33,
+    "funds_remaining": 531795619.3502542
+  },
+  {
+    "state": "FL",
+    "total": 89,
+    "disrupted": 56,
+    "restored": 33,
+    "funds_remaining": 70545529.24505493
+  },
+  {
+    "state": "WA",
+    "total": 85,
+    "disrupted": 16,
+    "restored": 69,
+    "funds_remaining": 346833179.798888
+  },
+  {
+    "state": "MD",
+    "total": 85,
+    "disrupted": 29,
+    "restored": 56,
+    "funds_remaining": 55355408.24278474
+  },
+  {
+    "state": "MI",
+    "total": 70,
+    "disrupted": 42,
+    "restored": 28,
+    "funds_remaining": 30560024.01174227
+  },
+  {
+    "state": "GA",
+    "total": 69,
+    "disrupted": 46,
+    "restored": 23,
+    "funds_remaining": 54282452.53362167
+  },
+  {
+    "state": "CT",
+    "total": 59,
+    "disrupted": 31,
+    "restored": 28,
+    "funds_remaining": 19905031.736317582
+  },
+  {
+    "state": "CO",
+    "total": 55,
+    "disrupted": 3,
+    "restored": 52,
+    "funds_remaining": 11747271.840626702
+  },
+  {
+    "state": "OH",
+    "total": 48,
+    "disrupted": 30,
+    "restored": 18,
+    "funds_remaining": 20212760.594406977
+  },
+  {
+    "state": "MO",
+    "total": 41,
+    "disrupted": 30,
+    "restored": 11,
+    "funds_remaining": 20672244.84528132
+  },
+  {
+    "state": "VA",
+    "total": 40,
+    "disrupted": 32,
+    "restored": 8,
+    "funds_remaining": 38560355.34529577
+  },
+  {
+    "state": "NJ",
+    "total": 39,
+    "disrupted": 3,
+    "restored": 36,
+    "funds_remaining": 27435977.15587069
+  },
+  {
+    "state": "WI",
+    "total": 37,
+    "disrupted": 8,
+    "restored": 29,
+    "funds_remaining": 15094188.791393781
+  },
+  {
+    "state": "TN",
+    "total": 36,
+    "disrupted": 26,
+    "restored": 10,
+    "funds_remaining": 43750816.8640664
+  },
+  {
+    "state": "AZ",
+    "total": 30,
+    "disrupted": 4,
+    "restored": 26,
+    "funds_remaining": 12208685.5213642
+  },
+  {
+    "state": "MN",
+    "total": 30,
+    "disrupted": 8,
+    "restored": 22,
+    "funds_remaining": 33870424.86868133
+  },
+  {
+    "state": "AL",
+    "total": 29,
+    "disrupted": 23,
+    "restored": 6,
+    "funds_remaining": 20195881.00524081
+  },
+  {
+    "state": "SC",
+    "total": 26,
+    "disrupted": 20,
+    "restored": 6,
+    "funds_remaining": 17269543.220109887
+  },
+  {
+    "state": "DC",
+    "total": 24,
+    "disrupted": 16,
+    "restored": 8,
+    "funds_remaining": 13743676.04
+  },
+  {
+    "state": "OR",
+    "total": 23,
+    "disrupted": 2,
+    "restored": 21,
+    "funds_remaining": 3808861.8567337035
+  },
+  {
+    "state": "IN",
+    "total": 23,
+    "disrupted": 19,
+    "restored": 4,
+    "funds_remaining": 5768233.361137107
+  },
+  {
+    "state": "KY",
+    "total": 21,
+    "disrupted": 17,
+    "restored": 4,
+    "funds_remaining": 2106918.779124776
+  },
+  {
+    "state": "LA",
+    "total": 18,
+    "disrupted": 12,
+    "restored": 6,
+    "funds_remaining": 8803838.824285714
+  },
+  {
+    "state": "OK",
+    "total": 16,
+    "disrupted": 9,
+    "restored": 7,
+    "funds_remaining": 3451473.36945055
+  },
+  {
+    "state": "NE",
+    "total": 14,
+    "disrupted": 12,
+    "restored": 2,
+    "funds_remaining": 3136397.090549451
+  },
+  {
+    "state": "PR",
+    "total": 14,
+    "disrupted": 12,
+    "restored": 2,
+    "funds_remaining": 8902629.12
+  },
+  {
+    "state": "UT",
+    "total": 13,
+    "disrupted": 9,
+    "restored": 4,
+    "funds_remaining": 2337692.7185714273
+  },
+  {
+    "state": "MS",
+    "total": 12,
+    "disrupted": 9,
+    "restored": 3,
+    "funds_remaining": 2205536.1
+  },
+  {
+    "state": "HI",
+    "total": 12,
+    "disrupted": 0,
+    "restored": 12,
+    "funds_remaining": 8065693.500841774
+  },
+  {
+    "state": "NM",
+    "total": 10,
+    "disrupted": 1,
+    "restored": 9,
+    "funds_remaining": 25671933.92
+  },
+  {
+    "state": "N/A",
+    "total": 10,
+    "disrupted": 8,
+    "restored": 2,
+    "funds_remaining": 38285091.92
+  },
+  {
+    "state": "IA",
+    "total": 9,
+    "disrupted": 7,
+    "restored": 2,
+    "funds_remaining": 1235425.3500300301
+  },
+  {
+    "state": "AR",
+    "total": 9,
+    "disrupted": 9,
+    "restored": 0,
+    "funds_remaining": 2874217.486813493
+  },
+  {
+    "state": "NV",
+    "total": 8,
+    "disrupted": 0,
+    "restored": 8,
+    "funds_remaining": 5269153.546949551
+  },
+  {
+    "state": "DE",
+    "total": 7,
+    "disrupted": 0,
+    "restored": 7,
+    "funds_remaining": 1474054.6009890107
+  },
+  {
+    "state": "NH",
+    "total": 6,
+    "disrupted": 3,
+    "restored": 3,
+    "funds_remaining": 1836632.4
+  },
+  {
+    "state": "ME",
+    "total": 5,
+    "disrupted": 1,
+    "restored": 4,
+    "funds_remaining": 742844.0435164836
+  },
+  {
+    "state": "MT",
+    "total": 5,
+    "disrupted": 2,
+    "restored": 3,
+    "funds_remaining": 1081699.12
+  },
+  {
+    "state": "VT",
+    "total": 3,
+    "disrupted": 1,
+    "restored": 2,
+    "funds_remaining": 5277176.63
+  },
+  {
+    "state": "AK",
+    "total": 3,
+    "disrupted": 1,
+    "restored": 2,
+    "funds_remaining": 1132112.2199999997
+  },
+  {
+    "state": "KS",
+    "total": 2,
+    "disrupted": 1,
+    "restored": 1,
+    "funds_remaining": 312225.68999999994
+  },
+  {
+    "state": "SD",
+    "total": 2,
+    "disrupted": 1,
+    "restored": 1,
+    "funds_remaining": 93071.77124481322
+  },
+  {
+    "state": "ND",
+    "total": 2,
+    "disrupted": 2,
+    "restored": 0,
+    "funds_remaining": 195698.71999999997
+  },
+  {
+    "state": "VI",
+    "total": 1,
+    "disrupted": 1,
+    "restored": 0,
+    "funds_remaining": 145735.41000000003
+  },
+  {
+    "state": "ID",
+    "total": 1,
+    "disrupted": 1,
+    "restored": 0,
+    "funds_remaining": 243447.5
+  }
+]
