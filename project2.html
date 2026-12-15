@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛑</text></svg>">
+    <title>Funding Interrupted: The Federal Science Grants Cut in the DEI Rollback</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <style>
+        :root {
+            --paper: #F5F1E8;
+            --ink: #1C1A17;
+            --red: #8B1A1A;
+            --red-light: #C44536;
+            --grey: #6B6459;
+            --line: #D8D2C4;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Tinos', serif;
+            background-color: var(--paper);
+            color: var(--ink);
+            margin: 0;
+            padding: 0;
+            line-height: 1.65;
+        }
+
+        header {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 32px 24px 16px 24px;
+            text-align: center;
+            border-bottom: 2px solid var(--ink);
+        }
+
+        header .site-name {
+            font-family: 'Courier Prime', monospace;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--grey);
+            margin-bottom: 8px;
+        }
+
+        header nav a {
+            color: var(--red);
+            text-decoration: none;
+            margin: 0 12px;
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.85rem;
+        }
+
+        main {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0 24px 100px 24px;
+        }
+
+        .stamp-block {
+            text-align: center;
+            margin: 56px 0 48px 0;
+        }
+
+        .stamp {
+            display: inline-block;
+            border: 4px solid var(--red);
+            color: var(--red);
+            font-family: 'Courier Prime', monospace;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-size: 0.95rem;
+            padding: 8px 20px;
+            transform: rotate(-3deg);
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 2.8rem;
+            line-height: 1.15;
+            margin: 0 0 18px 0;
+        }
+
+        .subtitle {
+            font-family: 'Courier Prime', monospace;
+            font-size: 1.1rem;
+            color: var(--grey);
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        .lede {
+            font-size: 1.2rem;
+            margin: 40px 0;
+            padding: 0 0 0 20px;
+            border-left: 4px solid var(--red);
+        }
+
+        .act-divider {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 72px 0 28px 0;
+        }
+
+        .act-divider .act-num {
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.85rem;
+            color: var(--red);
+            border: 1px solid var(--red);
+            padding: 4px 10px;
+            white-space: nowrap;
+        }
+
+        .act-divider .rule {
+            flex: 1;
+            height: 1px;
+            background: var(--line);
+        }
+
+        h2 {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 1.9rem;
+            margin: 0 0 24px 0;
+        }
+
+        .chart-block {
+            margin-top: 48px;
+        }
+
+        .chart-block p {
+            font-size: 1.08rem;
+        }
+
+        .chart-block figure {
+            margin: 24px 0 0 0;
+            width: 100%;
+            background: #FFFFFF;
+            border: 1px solid var(--line);
+            padding: 16px;
+        }
+
+        .big-fact {
+            display: flex;
+            align-items: baseline;
+            gap: 18px;
+            margin: 0 0 24px 0;
+        }
+
+        .big-fact .number {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 3.6rem;
+            color: var(--red);
+            line-height: 1;
+        }
+
+        .big-fact .label {
+            font-size: 1.05rem;
+            color: var(--ink);
+        }
+
+        details {
+            margin-top: 14px;
+            background: #EFE9DB;
+            border: 1px solid var(--line);
+            padding: 12px 18px;
+        }
+
+        details summary {
+            cursor: pointer;
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--grey);
+        }
+
+        details p {
+            font-size: 0.95rem;
+            margin-top: 8px;
+            margin-bottom: 0;
+        }
+
+        .source-note {
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.8rem;
+            color: var(--grey);
+        }
+
+        footer {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 32px 24px;
+            border-top: 2px solid var(--ink);
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.8rem;
+            color: var(--grey);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="site-name">Shelby Sorrells — PP434</div>
+        <nav>
+            <a href="index.html">Portfolio</a>
+            <a href="project.html">Main Project</a>
+            <a href="https://www.github.com/shelbysorrells">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="stamp-block">
+            <div class="stamp">Terminated</div>
+            <h1>Funding Interrupted</h1>
+            <p class="subtitle">How the rollback against DEI reached into federal science funding — and which states, fields, and institutions paid for it</p>
+        </div>
+
+        <p class="lede">
+            Between early 2025 and late 2026, the National Science Foundation and
+            the National Institutes of Health disrupted more than 6,700 research
+            grants. This project tracks where that money went, what it funded,
+            and how much of it has come back.
+        </p>
+
+        <div class="act-divider">
+            <span class="act-num">I. The Scale</span>
+            <span class="rule"></span>
+        </div>
+        <h2>How big was this, really?</h2>
+
+        <div class="chart-block">
+            <div class="big-fact">
+                <span class="number">6,777</span>
+                <span class="label">NSF and NIH research grants disrupted since early 2025.</span>
+            </div>
+            <p>
+                [CHART 1 — combined NSF + NIH totals, stacked bar or simple summary]
+            </p>
+            <figure id="chartLocation1"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>[Methodology note]</p>
+            </details>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num">II. The Map</span>
+            <span class="rule"></span>
+        </div>
+        <h2>Where it landed</h2>
+
+        <div class="chart-block">
+            <p>
+                [CHART 2 — US map, combined grants by state]
+            </p>
+            <figure id="chartLocation2"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>[Methodology note]</p>
+            </details>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num">III. The Fields</span>
+            <span class="rule"></span>
+        </div>
+        <h2>What kind of science got cut</h2>
+
+        <div class="chart-block">
+            <p>
+                [CHART 3 — NSF by directorate / NIH by institute]
+            </p>
+            <figure id="chartLocation3"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>[Methodology note]</p>
+            </details>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num">IV. The List</span>
+            <span class="rule"></span>
+        </div>
+        <h2>Beyond the official target list</h2>
+
+        <div class="chart-block">
+            <p>
+                [CHART 4 — Cruz list vs. not, NSF]
+            </p>
+            <figure id="chartLocation4"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>[Methodology note]</p>
+            </details>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num">V. The Aftermath</span>
+            <span class="rule"></span>
+        </div>
+        <h2>What came back, and what didn't</h2>
+
+        <div class="chart-block">
+            <p>
+                [CHART 5 — NIH restored vs. still disrupted]
+            </p>
+            <figure id="chartLocation5"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>[Methodology note]</p>
+            </details>
+        </div>
+
+    </main>
+
+    <footer>
+        Data: NSF and NIH grant termination records via Grant Witness (grantwitness.org), CC0 license.
+    </footer>
+
+    <script>
+    function embedChart(selector, spec) {
+        var frame = document.querySelector(selector);
+        if (!frame || !spec || typeof vegaEmbed === 'undefined') return;
+        vegaEmbed(selector, spec, { actions: false, renderer: 'svg' })
+            .then(function (res) { fitSvg(frame); })
+            .catch(function (err) { console.error(err); });
+    }
+
+    function fitSvg(frame) {
+        var svg = frame.querySelector('svg');
+        if (!svg || svg.getAttribute('viewBox')) return;
+        var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
+        if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    }
+    </script>
+
+</body>
+</html>
