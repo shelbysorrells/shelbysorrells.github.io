@@ -6,7 +6,7 @@
     <title>The Great Scrubbing: What corporate America says about DEI, and what it actually tells regulators</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,900;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
@@ -21,7 +21,7 @@
         }
 
         .definition-box .term {
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-size: 1.6rem;
             font-weight: 700;
             color: #1A1A1A;
@@ -48,14 +48,56 @@
         }
 
         .opening-hook {
-            font-family: 'Merriweather', serif;
-            font-size: 1.3rem;
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            font-size: 1.65rem;
+            line-height: 1.4;
             color: #1A1A1A;
-            line-height: 1.5;
             margin: 0 0 40px 0;
-            padding: 24px 28px;
+            padding: 32px 36px;
             background: #EAEAEA;
-            border-left: 4px solid #1B3A57;
+            border-left: 6px solid #1B3A57;
+        }
+
+        .big-stat {
+            display: flex;
+            align-items: baseline;
+            gap: 16px;
+            margin: 0 0 24px 0;
+        }
+
+        .big-stat .number {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            font-size: 4.5rem;
+            line-height: 1;
+            color: #1B3A57;
+        }
+
+        .big-stat .label {
+            font-size: 1.1rem;
+            color: #2A2A2A;
+        }
+
+        .section-tab {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .section-tab .bar {
+            width: 56px;
+            height: 7px;
+            border-radius: 4px;
+        }
+
+        .section-tab .label {
+            font-size: 0.8rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #8A8A8A;
+            font-weight: 600;
         }
 
         .impact-entry {
@@ -65,7 +107,7 @@
         }
 
         .impact-company {
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-size: 1.15rem;
             font-weight: 700;
             color: #1A1A1A;
@@ -94,7 +136,7 @@
         }
 
         header .site-name {
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-size: 1.4rem;
             font-weight: 700;
             color: #1A1A1A;
@@ -120,7 +162,7 @@
         }
 
         h1 {
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-size: 2.6rem;
             font-weight: 900;
             color: #1A1A1A;
@@ -134,10 +176,36 @@
             margin: 0;
         }
 
+        .hero-wrap {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
         .hero-photo {
             width: 100%;
             border-radius: 4px;
-            margin-bottom: 50px;
+            display: block;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 40px;
+            background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.1) 60%, transparent 100%);
+            border-radius: 4px;
+        }
+
+        .hero-overlay h1 {
+            color: #FFFFFF;
+            margin: 0 0 10px 0;
+        }
+
+        .hero-overlay .subtitle {
+            color: #EAEAEA;
+            margin: 0;
         }
 
         .photo-caption {
@@ -152,7 +220,7 @@
         }
 
         section h2 {
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-size: 1.7rem;
             color: #1A1A1A;
             margin-bottom: 20px;
@@ -170,7 +238,7 @@
         }
 
         .info-box h2 {
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-size: 1.2rem;
             margin-top: 0;
         }
@@ -181,6 +249,14 @@
 
         .chart-block {
             margin-top: 56px;
+        }
+
+        #charts .chart-block:nth-of-type(even) {
+            background: #EFEFEF;
+            padding: 32px;
+            margin-left: -32px;
+            margin-right: -32px;
+            border-radius: 6px;
         }
 
         .chart-block p {
@@ -225,7 +301,7 @@
             background: #EAEAEA;
             padding: 28px 32px;
             margin: 32px 0 20px 0;
-            font-family: 'Merriweather', serif;
+            font-family: 'Playfair Display', serif;
             font-style: italic;
             font-size: 1.1rem;
             color: #1A1A1A;
@@ -257,12 +333,13 @@
 
     <main>
 
-        <div class="title-block">
-            <h1>The Great Scrubbing</h1>
-            <p class="subtitle">What corporate America says about DEI, and what it actually tells regulators</p>
+        <div class="hero-wrap">
+            <img src="people-crossing-busy-street-new-york-city.jpg" class="hero-photo" alt="People crossing a busy street in New York City">
+            <div class="hero-overlay">
+                <h1>The Great Scrubbing</h1>
+                <p class="subtitle">What corporate America says about DEI, and what it actually tells regulators</p>
+            </div>
         </div>
-
-        <img src="people-crossing-busy-street-new-york-city.jpg" class="hero-photo" alt="People crossing a busy street in New York City">
         <p class="photo-caption">Photo via Magnific</p>
 
         <p class="opening-hook">
@@ -298,6 +375,7 @@
 
         <section id="data">
             <div class="info-box">
+                <div class="section-tab"><span class="bar" style="background: #1B3A57;"></span></div>
                 <h2>The Data</h2>
                 <p>
                     This project draws on live, public data: SEC's EDGAR API, a public
@@ -356,7 +434,7 @@
                 <p>
                     Check any S&P 500 company yourself.
                 </p>
-                <p style="font-family: 'Merriweather', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">
+                <p style="font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 4px;">
                     Look Up Any S&P 500 Company
                 </p>
                 <figure id="chartLocationLookup"></figure>
@@ -367,6 +445,10 @@
             </div>
 
             <div class="chart-block">
+                <div class="big-stat">
+                    <span class="number">8.8%</span>
+                    <span class="label">of S&P 500 companies still mentioned DEI language in 2026, down from 46.2% in 2022.</span>
+                </div>
                 <p>
                     This same gap shows up at scale. Roughly half of all 500 companies
                     mentioned DEI language through 2024; by 2026, fewer than 1 in 10
@@ -431,6 +513,7 @@
         </section>
 
         <section id="tools">
+            <div class="section-tab"><span class="bar" style="background: #9A3B00;"></span></div>
             <h2>Tools</h2>
             <p>
                 Data was collected in Python via Google Colab, since EDGAR blocks
@@ -441,6 +524,7 @@
         </section>
 
         <section id="conclusions">
+            <div class="section-tab"><span class="bar" style="background: #1B3A57;"></span></div>
             <h2>Conclusions</h2>
             <p>
                 What companies said in public didn't always match what they filed.
@@ -467,6 +551,7 @@
         </section>
 
         <section id="policy">
+            <div class="section-tab"><span class="bar" style="background: #9A3B00;"></span></div>
             <h2>Policy Implications</h2>
 
             <details>
@@ -507,8 +592,8 @@
           ? Promise.all([
               document.fonts.load('400 12px Inter'),
               document.fonts.load('600 12px Inter'),
-              document.fonts.load('400 12px Merriweather'),
-              document.fonts.load('700 12px Merriweather')
+              document.fonts.load('400 12px Playfair Display'),
+              document.fonts.load('700 12px Playfair Display')
             ]).catch(function () {})
           : Promise.resolve();
         fontsReady.then(function () {
@@ -517,8 +602,8 @@
                 renderer: 'svg',
                 config: {
                     font: 'Inter',
-                    title: { font: 'Merriweather', subtitleFont: 'Inter' },
-                    legend: { labelFont: 'Inter', titleFont: 'Merriweather' },
+                    title: { font: 'Playfair Display', subtitleFont: 'Inter' },
+                    legend: { labelFont: 'Inter', titleFont: 'Playfair Display' },
                     axis: { labelFont: 'Inter', titleFont: 'Inter' }
                 }
             });
