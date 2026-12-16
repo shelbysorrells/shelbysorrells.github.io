@@ -26,20 +26,20 @@
     {
       "filter": "search_text != '' && (test(regexp(search_text, 'i'), datum.state) || test(regexp(search_text, 'i'), datum.sector) || test(regexp(search_text, 'i'), datum.impact) || test(regexp(search_text, 'i'), datum.recipients))"
     },
-    {"window": [{"op": "rank", "as": "rank"}]},
+    {"window": [{"op": "rank", "as": "rank"}], "sort": [{"field": "disrupted", "order": "descending"}]},
     {"filter": "datum.rank <= 40"}
   ],
-  "mark": {"type": "text", "align": "left", "fontSize": 11, "font": "Inter, sans-serif"},
+  "mark": {"type": "text", "align": "left", "fontSize": 11, "font": "Inter, sans-serif", "limit": 650},
   "encoding": {
     "y": {"field": "rank", "type": "ordinal", "title": null, "axis": null, "sort": "ascending"},
-    "text": {"field": "impact", "type": "nominal"},
+    "text": {"field": "display", "type": "nominal"},
     "color": {
       "field": "archetype", "type": "nominal",
       "scale": {
         "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
         "range": ["#A8763E", "#3D5A45", "#3E5C6B"]
       },
-      "legend": {"title": "Disruption type"}
+      "legend": {"title": "Disruption type", "orient": "bottom", "direction": "horizontal", "columns": 3}
     },
     "tooltip": [
       {"field": "impact", "type": "nominal", "title": "Impact"},
