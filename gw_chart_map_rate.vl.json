@@ -56,6 +56,9 @@
       }
     }
   ],
+  "params": [
+    {"name": "hover", "select": {"type": "point", "on": "pointerover", "fields": ["state"], "clear": "pointerout"}}
+  ],
   "mark": {"type": "geoshape", "stroke": "#F2F0E6", "strokeWidth": 0.5},
   "projection": {"type": "albersUsa"},
   "encoding": {
@@ -64,6 +67,10 @@
       "type": "quantitative",
       "scale": {"scheme": "bluegreen"},
       "legend": {"title": "% of NIH grants disrupted", "format": ".0f"}
+    },
+    "opacity": {
+      "condition": {"param": "hover", "value": 1, "empty": true},
+      "value": 0.55
     },
     "tooltip": [
       {"field": "state", "type": "nominal", "title": "State"},
