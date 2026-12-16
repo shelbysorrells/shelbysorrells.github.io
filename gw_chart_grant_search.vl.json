@@ -1,0 +1,57 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Search All 6,777 Disrupted Grants",
+    "subtitle": "Type an institution, state, or keyword — showing up to the first 40 matches",
+    "font": "Tinos, serif",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "color": "#2B2A24",
+    "subtitleColor": "#6B6459"
+  },
+  "width": "container",
+  "height": 700,
+  "background": "#FFFFFF",
+  "params": [
+    {
+      "name": "search_text",
+      "value": "California",
+      "bind": {"input": "text", "name": "Search: ", "placeholder": "e.g. Harvard, Texas, climate..."}
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/all_grants.json"
+  },
+  "transform": [
+    {
+      "filter": "search_text != '' && (test(regexp(search_text, 'i'), datum.institution) || test(regexp(search_text, 'i'), datum.title) || test(regexp(search_text, 'i'), datum.state) || test(regexp(search_text, 'i'), datum.institute))"
+    },
+    {"window": [{"op": "rank", "as": "rank"}]},
+    {"filter": "datum.rank <= 40"}
+  ],
+  "mark": {"type": "text", "align": "left", "fontSize": 11, "font": "Inter, sans-serif"},
+  "encoding": {
+    "y": {"field": "rank", "type": "ordinal", "title": null, "axis": null, "sort": "ascending"},
+    "text": {
+      "field": "display",
+      "type": "nominal"
+    },
+    "color": {
+      "field": "agency", "type": "nominal",
+      "scale": {"domain": ["NIH", "NSF"], "range": ["#A8763E", "#3E5C6B"]},
+      "legend": {"title": "Agency"}
+    },
+    "tooltip": [
+      {"field": "title", "type": "nominal", "title": "Title"},
+      {"field": "institution", "type": "nominal", "title": "Institution"},
+      {"field": "state", "type": "nominal", "title": "State"},
+      {"field": "agency", "type": "nominal", "title": "Agency"},
+      {"field": "institute", "type": "nominal", "title": "Institute/Directorate"},
+      {"field": "status", "type": "nominal", "title": "Status"}
+    ]
+  },
+  "config": {
+    "font": "Inter, sans-serif",
+    "view": {"stroke": null}
+  }
+}
