@@ -1,0 +1,70 @@
+[
+  {
+    "sector": "Food and Nutrition",
+    "total_disrupted": 31788289366.0
+  },
+  {
+    "sector": "Health",
+    "total_disrupted": 31660880037.0
+  },
+  {
+    "sector": "Disaster Relief",
+    "total_disrupted": 24734504350.0
+  },
+  {
+    "sector": "Environment",
+    "total_disrupted": 19563871329.0
+  },
+  {
+    "sector": "Transportation",
+    "total_disrupted": 7844406285.0
+  },
+  {
+    "sector": "Energy",
+    "total_disrupted": 7445064666.0
+  },
+  {
+    "sector": "Science and Technology",
+    "total_disrupted": 7279444125.0
+  },
+  {
+    "sector": "Commerce",
+    "total_disrupted": 7139408408.0
+  },
+  {
+    "sector": "Education",
+    "total_disrupted": 2897283790.0
+  },
+  {
+    "sector": "Social Services",
+    "total_disrupted": 1448213545.0
+  },
+  {
+    "sector": "Housing",
+    "total_disrupted": 1295111221.0
+  },
+  {
+    "sector": "Justice and Legal",
+    "total_disrupted": 961241391.0
+  },
+  {
+    "sector": "Agriculture",
+    "total_disrupted": 768290685.0
+  },
+  {
+    "sector": "Employment and Labor",
+    "total_disrupted": 309742418.0
+  },
+  {
+    "sector": "Economic Development",
+    "total_disrupted": 88958529.0
+  },
+  {
+    "sector": "Natural Resources",
+    "total_disrupted": 8007793.0
+  },
+  {
+    "sector": "Culture",
+    "total_disrupted": 4712620.0
+  }
+]

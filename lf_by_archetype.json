@@ -1,0 +1,17 @@
+[
+  {
+    "archetype": "Funding slowdown",
+    "total_disrupted": 96291823262.0,
+    "count": 1077
+  },
+  {
+    "archetype": "Cut-off mid-program",
+    "total_disrupted": 42695365074.0,
+    "count": 1158
+  },
+  {
+    "archetype": "Never meaningfully begun",
+    "total_disrupted": 6250242222.0,
+    "count": 173
+  }
+]
