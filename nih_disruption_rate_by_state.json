@@ -1,0 +1,308 @@
+[
+  {
+    "state": "RI",
+    "nih_disrupted": 276,
+    "nih_total": 523,
+    "disruption_rate_pct": 52.77
+  },
+  {
+    "state": "IL",
+    "nih_disrupted": 814,
+    "nih_total": 2072,
+    "disruption_rate_pct": 39.29
+  },
+  {
+    "state": "NY",
+    "nih_disrupted": 1451,
+    "nih_total": 5653,
+    "disruption_rate_pct": 25.67
+  },
+  {
+    "state": "MA",
+    "nih_disrupted": 816,
+    "nih_total": 5423,
+    "disruption_rate_pct": 15.05
+  },
+  {
+    "state": "AK",
+    "nih_disrupted": 3,
+    "nih_total": 20,
+    "disruption_rate_pct": 15.0
+  },
+  {
+    "state": "HI",
+    "nih_disrupted": 12,
+    "nih_total": 83,
+    "disruption_rate_pct": 14.46
+  },
+  {
+    "state": "MS",
+    "nih_disrupted": 12,
+    "nih_total": 85,
+    "disruption_rate_pct": 14.12
+  },
+  {
+    "state": "NV",
+    "nih_disrupted": 8,
+    "nih_total": 77,
+    "disruption_rate_pct": 10.39
+  },
+  {
+    "state": "CA",
+    "nih_disrupted": 855,
+    "nih_total": 8283,
+    "disruption_rate_pct": 10.32
+  },
+  {
+    "state": "MT",
+    "nih_disrupted": 5,
+    "nih_total": 66,
+    "disruption_rate_pct": 7.58
+  },
+  {
+    "state": "ND",
+    "nih_disrupted": 2,
+    "nih_total": 27,
+    "disruption_rate_pct": 7.41
+  },
+  {
+    "state": "DC",
+    "nih_disrupted": 24,
+    "nih_total": 367,
+    "disruption_rate_pct": 6.54
+  },
+  {
+    "state": "FL",
+    "nih_disrupted": 89,
+    "nih_total": 1488,
+    "disruption_rate_pct": 5.98
+  },
+  {
+    "state": "OK",
+    "nih_disrupted": 16,
+    "nih_total": 272,
+    "disruption_rate_pct": 5.88
+  },
+  {
+    "state": "SD",
+    "nih_disrupted": 2,
+    "nih_total": 34,
+    "disruption_rate_pct": 5.88
+  },
+  {
+    "state": "SC",
+    "nih_disrupted": 26,
+    "nih_total": 462,
+    "disruption_rate_pct": 5.63
+  },
+  {
+    "state": "LA",
+    "nih_disrupted": 18,
+    "nih_total": 321,
+    "disruption_rate_pct": 5.61
+  },
+  {
+    "state": "NE",
+    "nih_disrupted": 14,
+    "nih_total": 263,
+    "disruption_rate_pct": 5.32
+  },
+  {
+    "state": "WA",
+    "nih_disrupted": 85,
+    "nih_total": 1603,
+    "disruption_rate_pct": 5.3
+  },
+  {
+    "state": "AR",
+    "nih_disrupted": 9,
+    "nih_total": 170,
+    "disruption_rate_pct": 5.29
+  },
+  {
+    "state": "AZ",
+    "nih_disrupted": 30,
+    "nih_total": 574,
+    "disruption_rate_pct": 5.23
+  },
+  {
+    "state": "KY",
+    "nih_disrupted": 21,
+    "nih_total": 406,
+    "disruption_rate_pct": 5.17
+  },
+  {
+    "state": "NM",
+    "nih_disrupted": 10,
+    "nih_total": 196,
+    "disruption_rate_pct": 5.1
+  },
+  {
+    "state": "NJ",
+    "nih_disrupted": 39,
+    "nih_total": 770,
+    "disruption_rate_pct": 5.06
+  },
+  {
+    "state": "DE",
+    "nih_disrupted": 7,
+    "nih_total": 141,
+    "disruption_rate_pct": 4.96
+  },
+  {
+    "state": "GA",
+    "nih_disrupted": 69,
+    "nih_total": 1415,
+    "disruption_rate_pct": 4.88
+  },
+  {
+    "state": "NC",
+    "nih_disrupted": 118,
+    "nih_total": 2567,
+    "disruption_rate_pct": 4.6
+  },
+  {
+    "state": "CO",
+    "nih_disrupted": 55,
+    "nih_total": 1199,
+    "disruption_rate_pct": 4.59
+  },
+  {
+    "state": "AL",
+    "nih_disrupted": 29,
+    "nih_total": 641,
+    "disruption_rate_pct": 4.52
+  },
+  {
+    "state": "CT",
+    "nih_disrupted": 59,
+    "nih_total": 1378,
+    "disruption_rate_pct": 4.28
+  },
+  {
+    "state": "VA",
+    "nih_disrupted": 40,
+    "nih_total": 990,
+    "disruption_rate_pct": 4.04
+  },
+  {
+    "state": "MI",
+    "nih_disrupted": 70,
+    "nih_total": 1774,
+    "disruption_rate_pct": 3.95
+  },
+  {
+    "state": "PA",
+    "nih_disrupted": 144,
+    "nih_total": 3771,
+    "disruption_rate_pct": 3.82
+  },
+  {
+    "state": "WI",
+    "nih_disrupted": 37,
+    "nih_total": 985,
+    "disruption_rate_pct": 3.76
+  },
+  {
+    "state": "TX",
+    "nih_disrupted": 121,
+    "nih_total": 3338,
+    "disruption_rate_pct": 3.62
+  },
+  {
+    "state": "MD",
+    "nih_disrupted": 85,
+    "nih_total": 2410,
+    "disruption_rate_pct": 3.53
+  },
+  {
+    "state": "ME",
+    "nih_disrupted": 5,
+    "nih_total": 148,
+    "disruption_rate_pct": 3.38
+  },
+  {
+    "state": "OR",
+    "nih_disrupted": 23,
+    "nih_total": 688,
+    "disruption_rate_pct": 3.34
+  },
+  {
+    "state": "VT",
+    "nih_disrupted": 3,
+    "nih_total": 97,
+    "disruption_rate_pct": 3.09
+  },
+  {
+    "state": "IN",
+    "nih_disrupted": 23,
+    "nih_total": 765,
+    "disruption_rate_pct": 3.01
+  },
+  {
+    "state": "TN",
+    "nih_disrupted": 36,
+    "nih_total": 1216,
+    "disruption_rate_pct": 2.96
+  },
+  {
+    "state": "MO",
+    "nih_disrupted": 41,
+    "nih_total": 1432,
+    "disruption_rate_pct": 2.86
+  },
+  {
+    "state": "NH",
+    "nih_disrupted": 6,
+    "nih_total": 220,
+    "disruption_rate_pct": 2.73
+  },
+  {
+    "state": "ID",
+    "nih_disrupted": 1,
+    "nih_total": 38,
+    "disruption_rate_pct": 2.63
+  },
+  {
+    "state": "OH",
+    "nih_disrupted": 48,
+    "nih_total": 1822,
+    "disruption_rate_pct": 2.63
+  },
+  {
+    "state": "MN",
+    "nih_disrupted": 30,
+    "nih_total": 1210,
+    "disruption_rate_pct": 2.48
+  },
+  {
+    "state": "IA",
+    "nih_disrupted": 9,
+    "nih_total": 391,
+    "disruption_rate_pct": 2.3
+  },
+  {
+    "state": "UT",
+    "nih_disrupted": 13,
+    "nih_total": 605,
+    "disruption_rate_pct": 2.15
+  },
+  {
+    "state": "KS",
+    "nih_disrupted": 2,
+    "nih_total": 237,
+    "disruption_rate_pct": 0.84
+  },
+  {
+    "state": "WV",
+    "nih_disrupted": 0,
+    "nih_total": 71,
+    "disruption_rate_pct": 0.0
+  },
+  {
+    "state": "WY",
+    "nih_disrupted": 0,
+    "nih_total": 18,
+    "disruption_rate_pct": 0.0
+  }
+]
