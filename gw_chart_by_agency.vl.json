@@ -1,0 +1,32 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "IRA Climate Funding at Risk, by Agency",
+    "subtitle": "Total appropriated amount across 69 grant and loan programs",
+    "font": "Tinos, serif",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "color": "#1C1A17",
+    "subtitleColor": "#6B6459"
+  },
+  "width": "container",
+  "height": 300,
+  "background": "#FFFFFF",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/ira_by_agency.json"
+  },
+  "mark": {"type": "bar", "color": "#8B1A1A"},
+  "encoding": {
+    "y": {"field": "agency", "type": "nominal", "title": null, "sort": "-x"},
+    "x": {"field": "total_amount", "type": "quantitative", "title": "Total appropriated ($)"},
+    "tooltip": [
+      {"field": "agency", "type": "nominal", "title": "Agency"},
+      {"field": "programs", "type": "quantitative", "title": "# of programs"},
+      {"field": "total_amount", "type": "quantitative", "title": "Total $", "format": "$,.0f"}
+    ]
+  },
+  "config": {
+    "font": "Courier Prime, monospace",
+    "axis": {"labelFont": "Courier Prime, monospace", "labelFontSize": 12, "domainColor": "#D8D2C4", "tickColor": "#D8D2C4", "gridColor": "#EFE9DB"}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "What Happened to These Programs",
+    "subtitle": "Current status of 69 IRA climate grant and loan programs",
+    "font": "Tinos, serif",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "color": "#1C1A17",
+    "subtitleColor": "#6B6459"
+  },
+  "width": "container",
+  "height": 220,
+  "background": "#FFFFFF",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/ira_status_summary.json"
+  },
+  "layer": [
+    {"mark": {"type": "bar", "color": "#8B1A1A"}},
+    {
+      "mark": {"type": "text", "dx": 20, "fontWeight": "bold", "fontSize": 13, "color": "#1C1A17", "font": "Tinos"},
+      "encoding": {"text": {"field": "count", "type": "quantitative"}}
+    }
+  ],
+  "encoding": {
+    "y": {"field": "status", "type": "nominal", "title": null, "sort": "-x"},
+    "x": {"field": "count", "type": "quantitative", "title": "Number of programs"}
+  },
+  "config": {
+    "font": "Courier Prime, monospace",
+    "axis": {"labelFont": "Courier Prime, monospace", "labelFontSize": 11, "domainColor": "#D8D2C4", "tickColor": "#D8D2C4", "gridColor": "#EFE9DB"}
+  }
+}

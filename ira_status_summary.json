@@ -1,0 +1,18 @@
+[
+  {
+    "status": "No reported change",
+    "count": 52
+  },
+  {
+    "status": "Rescinded/Repealed",
+    "count": 9
+  },
+  {
+    "status": "Complete / No change",
+    "count": 5
+  },
+  {
+    "status": "Restructured/Terminated/Paused",
+    "count": 3
+  }
+]

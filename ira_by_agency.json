@@ -1,0 +1,42 @@
+[
+  {
+    "agency": "DOE",
+    "programs": 16,
+    "total_amount": 29075000000
+  },
+  {
+    "agency": "USDA",
+    "programs": 12,
+    "total_amount": 21400000000
+  },
+  {
+    "agency": "EPA",
+    "programs": 17,
+    "total_amount": 20253000000
+  },
+  {
+    "agency": "Interior",
+    "programs": 15,
+    "total_amount": 6100000000
+  },
+  {
+    "agency": "FERC",
+    "programs": 2,
+    "total_amount": 2100000000
+  },
+  {
+    "agency": "HUD",
+    "programs": 1,
+    "total_amount": 1200000000
+  },
+  {
+    "agency": "DHS",
+    "programs": 2,
+    "total_amount": 500000000
+  },
+  {
+    "agency": "DOT",
+    "programs": 4,
+    "total_amount": 0
+  }
+]
