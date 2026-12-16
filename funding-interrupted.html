@@ -233,7 +233,7 @@
 <body>
 
     <header>
-        <div class="site-name">Shelby Sorrells. PP434.</div>
+        <div class="site-name">Shelby Sorrells — PP434</div>
         <nav>
             <a href="index.html">Portfolio</a>
             <a href="project.html">Main Project</a>
@@ -290,12 +290,12 @@
 
         <div class="chart-block">
             <p>
-                At least 9 programs have been explicitly rescinded or repealed
-                by Congress, and 3 more restructured, terminated, or paused by
-                the administration. For the remaining majority, no change has
-                been publicly confirmed as of this writing, though that may
-                reflect incomplete public reporting as much as actual
-                inaction.
+                Of the 69 programs tracked, only 17 have a publicly confirmed
+                outcome so far. Among those, 12 were rescinded, repealed, or
+                restructured, far outnumbering the 5 reported complete or
+                unchanged. The remaining 52 programs simply have no confirmed
+                status yet, which reflects incomplete public reporting as
+                much as actual inaction.
             </p>
             <figure id="chartLocation2"></figure>
             <details>
@@ -340,14 +340,28 @@
             <p>
                 Separately from the IRA specifically, the NSF and NIH disrupted
                 thousands of research grants starting in 2025, a parallel
-                story of federal funding rollback, concentrated most heavily in
-                New York, California, Massachusetts, and Illinois.
+                story of federal funding rollback.
             </p>
             <figure id="chartLocation4"></figure>
-            <figure id="chartLocation5"></figure>
             <details>
                 <summary>Notes for replication</summary>
                 <p>Data from Grant Witness (grantwitness.org), cross-checked against USAspending.gov, NIH RePORTER, and HHS TAGGS.</p>
+            </details>
+        </div>
+
+        <div class="chart-block">
+            <p>
+                Raw counts favor big states just because they have more
+                research institutions. Adjusting for each state's total NIH
+                portfolio tells a different story: Rhode Island lost over half
+                its NIH awards, and Illinois nearly 40%, far higher rates than
+                California or New York despite those two having more
+                disrupted grants in absolute terms.
+            </p>
+            <figure id="chartLocation5"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>NIH-only (85% of all disrupted grants in this project). Rate = disrupted grants ÷ each state's total active NIH awards, per NIH's own "Awards by Location" report (report.nih.gov/award). NSF's equivalent state-level total was not available in a clean, comparable form, so this map excludes NSF.</p>
             </details>
         </div>
 
@@ -379,7 +393,7 @@
     embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_status.vl.json");
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_lookup.vl.json");
     embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart1_scale.vl.json");
-        embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_map.vl.json");
+    embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_map_rate.vl.json");
     </script>
 
 </body>
