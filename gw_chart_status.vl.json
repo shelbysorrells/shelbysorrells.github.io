@@ -2,7 +2,7 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
     "text": "Among Confirmed Outcomes, Most Were Cut",
-    "subtitle": "Status of the 17 IRA programs with a publicly confirmed outcome",
+    "subtitle": "Status of the 17 IRA programs with a publicly confirmed outcome — hover to inspect",
     "font": "Tinos, serif",
     "fontSize": 16,
     "subtitleFontSize": 12,
@@ -12,6 +12,9 @@
   "width": "container",
   "height": 220,
   "background": "#FFFFFF",
+  "params": [
+    {"name": "hover", "select": {"type": "point", "on": "pointerover", "fields": ["status"], "clear": "pointerout"}}
+  ],
   "data": {
     "values": [
       {"status": "Rescinded / Repealed", "count": 9},
@@ -20,27 +23,40 @@
     ]
   },
   "layer": [
-    {"mark": {"type": "bar"}},
     {
-      "mark": {"type": "text", "dx": 20, "fontWeight": "bold", "fontSize": 14, "color": "#2B2A24", "font": "Tinos"},
-      "encoding": {"text": {"field": "count", "type": "quantitative"}}
+      "mark": {"type": "bar", "cornerRadiusEnd": 3},
+      "encoding": {
+        "y": {"field": "status", "type": "nominal", "title": null, "sort": "-x"},
+        "x": {"field": "count", "type": "quantitative", "title": "Number of programs", "scale": {"domain": [0, 10]}},
+        "color": {
+          "condition": {
+            "test": "hover.status && indexof(hover.status, datum.status) >= 0",
+            "field": "status", "type": "nominal",
+            "scale": {
+              "domain": ["Rescinded / Repealed", "Restructured / Terminated / Paused", "Complete / No change"],
+              "range": ["#3D5A45", "#A8763E", "#3E5C6B"]
+            }
+          },
+          "value": "#CBD4C6"
+        },
+        "tooltip": [
+          {"field": "status", "type": "nominal", "title": "Status"},
+          {"field": "count", "type": "quantitative", "title": "Programs"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 13, "fontWeight": "bold", "font": "Tinos, serif", "color": "#2B2A24"},
+      "encoding": {
+        "y": {"field": "status", "type": "nominal", "sort": "-x"},
+        "x": {"field": "count", "type": "quantitative"},
+        "text": {"field": "count", "type": "quantitative"}
+      }
     }
   ],
-  "encoding": {
-    "y": {"field": "status", "type": "nominal", "title": null, "sort": "-x"},
-    "x": {"field": "count", "type": "quantitative", "title": "Number of programs", "scale": {"domain": [0, 10]}},
-    "color": {
-      "field": "status",
-      "type": "nominal",
-      "scale": {
-        "domain": ["Rescinded / Repealed", "Restructured / Terminated / Paused", "Complete / No change"],
-        "range": ["#3D5A45", "#A8763E", "#3E5C6B"]
-      },
-      "legend": null
-    }
-  },
   "config": {
     "font": "Inter, sans-serif",
-    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 12, "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"}
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 12, "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"},
+    "view": {"stroke": null}
   }
 }
