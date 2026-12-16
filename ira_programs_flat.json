@@ -1,0 +1,623 @@
+[
+  {
+    "label": "60101 - Clean Heavy Duty Vehicles",
+    "section": "60101",
+    "agency": "EPA",
+    "name": "Clean Heavy Duty Vehicles",
+    "amount": 600000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60102 - Grants to Reduce Air Pollution at Ports",
+    "section": "60102",
+    "agency": "EPA",
+    "name": "Grants to Reduce Air Pollution at Ports",
+    "amount": 2250000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60103 - Greenhouse Gas Reduction Fund",
+    "section": "60103",
+    "agency": "EPA",
+    "name": "Greenhouse Gas Reduction Fund",
+    "amount": 7000000000,
+    "has_amount": true,
+    "status": "Rescinded (OBBBA); terminated by EPA 03/11/2025"
+  },
+  {
+    "label": "60104 - Diesel Emissions Reductions Grants",
+    "section": "60104",
+    "agency": "EPA",
+    "name": "Diesel Emissions Reductions Grants",
+    "amount": 60000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60105 - Air Pollution Monitoring Grants",
+    "section": "60105",
+    "agency": "EPA",
+    "name": "Air Pollution Monitoring Grants",
+    "amount": 230500000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60106 - Reducing Air Pollution at Schools",
+    "section": "60106",
+    "agency": "EPA",
+    "name": "Reducing Air Pollution at Schools",
+    "amount": 37500000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60107 - Low Emissions Electricity Program",
+    "section": "60107",
+    "agency": "EPA",
+    "name": "Low Emissions Electricity Program",
+    "amount": 87000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60108 - Advanced Biofuel Research and Development",
+    "section": "60108",
+    "agency": "EPA",
+    "name": "Advanced Biofuel Research and Development",
+    "amount": 5000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60109 - Funding for HFCs Phase-Out (AIMA)",
+    "section": "60109",
+    "agency": "EPA",
+    "name": "Funding for HFCs Phase-Out (AIMA)",
+    "amount": 20000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60110 - Enforcement Technology & Public Information",
+    "section": "60110",
+    "agency": "EPA",
+    "name": "Enforcement Technology & Public Information",
+    "amount": 18000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60111 - Greenhouse Gas Corporate Reporting",
+    "section": "60111",
+    "agency": "EPA",
+    "name": "Greenhouse Gas Corporate Reporting",
+    "amount": 5000000,
+    "has_amount": true,
+    "status": "Complete"
+  },
+  {
+    "label": "60114 - Greenhouse Gas Pollution Grant Program (Climate Pollution Reduction Grants)",
+    "section": "60114",
+    "agency": "EPA",
+    "name": "Greenhouse Gas Pollution Grant Program (Climate Pollution Reduction Grants)",
+    "amount": 5000000000,
+    "has_amount": true,
+    "status": "Rescinded (OBBBA Sec. 60013)"
+  },
+  {
+    "label": "60115 - Funding for Environmental Reviews",
+    "section": "60115",
+    "agency": "EPA",
+    "name": "Funding for Environmental Reviews",
+    "amount": 40000000,
+    "has_amount": true,
+    "status": "Complete"
+  },
+  {
+    "label": "60112 - Environmental Product Declaration Assistance",
+    "section": "60112",
+    "agency": "EPA",
+    "name": "Environmental Product Declaration Assistance",
+    "amount": 250000000,
+    "has_amount": true,
+    "status": "Rescinded (OBBBA Sec. 60011)"
+  },
+  {
+    "label": "60113 - Methane Emissions Reduction Program",
+    "section": "60113",
+    "agency": "EPA",
+    "name": "Methane Emissions Reduction Program",
+    "amount": 1550000000,
+    "has_amount": true,
+    "status": "Partially repealed (OBBBA Sec. 42113a)"
+  },
+  {
+    "label": "60116 - Labelling of Low-Embodied Carbon Materials",
+    "section": "60116",
+    "agency": "EPA",
+    "name": "Labelling of Low-Embodied Carbon Materials",
+    "amount": 100000000,
+    "has_amount": true,
+    "status": "Rescinded"
+  },
+  {
+    "label": "60201 - Environmental and Climate Justice Community Change Grants",
+    "section": "60201",
+    "agency": "EPA",
+    "name": "Environmental and Climate Justice Community Change Grants",
+    "amount": 3000000000,
+    "has_amount": true,
+    "status": "Terminated; unobligated balances rescinded (OBBBA Sec. 60016)"
+  },
+  {
+    "label": "30001 - Enhanced Use of the Defense Production Act",
+    "section": "30001",
+    "agency": "DOE",
+    "name": "Enhanced Use of the Defense Production Act",
+    "amount": 500000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50121 - Home Energy Efficiency Rebate Program",
+    "section": "50121",
+    "agency": "DOE",
+    "name": "Home Energy Efficiency Rebate Program",
+    "amount": 4300000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50122 - High-Efficiency Electric Home Rebate Program",
+    "section": "50122",
+    "agency": "DOE",
+    "name": "High-Efficiency Electric Home Rebate Program",
+    "amount": 4275000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50123 - State-Based Home Energy Efficiency Contractor Training Grants",
+    "section": "50123",
+    "agency": "DOE",
+    "name": "State-Based Home Energy Efficiency Contractor Training Grants",
+    "amount": 200000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50131 - Zero Building Energy Code Adoption",
+    "section": "50131",
+    "agency": "DOE",
+    "name": "Zero Building Energy Code Adoption",
+    "amount": 330000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50141 - DOE Loan Programs Office Funding",
+    "section": "50141",
+    "agency": "DOE",
+    "name": "DOE Loan Programs Office Funding",
+    "amount": 0,
+    "has_amount": false,
+    "status": "Restructured ($83.6B of $104B in loans revised/eliminated, Office of Energy Dominance Financing)"
+  },
+  {
+    "label": "50142 - Low or Zero GHG Vehicle Manufacturing Grants",
+    "section": "50142",
+    "agency": "DOE",
+    "name": "Low or Zero GHG Vehicle Manufacturing Grants",
+    "amount": 3000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50143 - Hybrid and Electric Vehicle Grants",
+    "section": "50143",
+    "agency": "DOE",
+    "name": "Hybrid and Electric Vehicle Grants",
+    "amount": 2000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50144 - Energy Infrastructure Repurposing and Remediation Financing",
+    "section": "50144",
+    "agency": "DOE",
+    "name": "Energy Infrastructure Repurposing and Remediation Financing",
+    "amount": 5000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50145 - Tribal Energy Loan Guarantee Program",
+    "section": "50145",
+    "agency": "DOE",
+    "name": "Tribal Energy Loan Guarantee Program",
+    "amount": 75000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50152 - Grants to Facilitate Siting of Interstate Transmission Lines",
+    "section": "50152",
+    "agency": "DOE",
+    "name": "Grants to Facilitate Siting of Interstate Transmission Lines",
+    "amount": 760000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50161 - Clean Industrial Facilities",
+    "section": "50161",
+    "agency": "DOE",
+    "name": "Clean Industrial Facilities",
+    "amount": 5800000000,
+    "has_amount": true,
+    "status": "Restructured; 223 projects terminated (10/02/2025)"
+  },
+  {
+    "label": "50171 - DOE Oversight (Office of Inspector General)",
+    "section": "50171",
+    "agency": "DOE",
+    "name": "DOE Oversight (Office of Inspector General)",
+    "amount": 20000000,
+    "has_amount": true,
+    "status": "Complete; no change under Trump administration"
+  },
+  {
+    "label": "50172 - National Laboratory Infrastructure and Nuclear/Renewable Energy Development",
+    "section": "50172",
+    "agency": "DOE",
+    "name": "National Laboratory Infrastructure and Nuclear/Renewable Energy Development",
+    "amount": 2000000000,
+    "has_amount": true,
+    "status": "No change under Trump administration"
+  },
+  {
+    "label": "50173 - High-Assay Low-Enriched Uranium (HALEU) for Nuclear Energy",
+    "section": "50173",
+    "agency": "DOE",
+    "name": "High-Assay Low-Enriched Uranium (HALEU) for Nuclear Energy",
+    "amount": 700000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50301 - DOE Efficient and Effective Environmental Reviews",
+    "section": "50301",
+    "agency": "DOE",
+    "name": "DOE Efficient and Effective Environmental Reviews",
+    "amount": 115000000,
+    "has_amount": true,
+    "status": "Complete"
+  },
+  {
+    "label": "40007 - Sustainable Aviation Fuel Grant Program",
+    "section": "40007",
+    "agency": "DOT",
+    "name": "Sustainable Aviation Fuel Grant Program",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "60501 - Neighborhood Access and Equity Grant Program",
+    "section": "60501",
+    "agency": "DOT",
+    "name": "Neighborhood Access and Equity Grant Program",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "60505 - Transportation Project Environmental Reviews",
+    "section": "60505",
+    "agency": "DOT",
+    "name": "Transportation Project Environmental Reviews",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "60506 - Low Carbon Transportation Materials Grants",
+    "section": "60506",
+    "agency": "DOT",
+    "name": "Low Carbon Transportation Materials Grants",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "30002 - Green and Resilient Retrofit Program",
+    "section": "30002",
+    "agency": "HUD",
+    "name": "Green and Resilient Retrofit Program",
+    "amount": 1200000000,
+    "has_amount": true,
+    "status": "Paused by HUD (03/13/2025)"
+  },
+  {
+    "label": "70001 - DHS Sustainability Programs",
+    "section": "70001",
+    "agency": "DHS",
+    "name": "DHS Sustainability Programs",
+    "amount": 500000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "70006 - FEMA Assistance for Low-Carbon Materials",
+    "section": "70006",
+    "agency": "DHS",
+    "name": "FEMA Assistance for Low-Carbon Materials",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "50151 - Transmission Facility Financing",
+    "section": "50151",
+    "agency": "FERC",
+    "name": "Transmission Facility Financing",
+    "amount": 2000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50302 - FERC Efficient and Effective Environmental Reviews",
+    "section": "50302",
+    "agency": "FERC",
+    "name": "FERC Efficient and Effective Environmental Reviews",
+    "amount": 100000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50221 - National Parks and Public Lands Conservation and Resilience",
+    "section": "50221",
+    "agency": "Interior",
+    "name": "National Parks and Public Lands Conservation and Resilience",
+    "amount": 250000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50222 - National Parks and Public Lands Ecosystem Restoration",
+    "section": "50222",
+    "agency": "Interior",
+    "name": "National Parks and Public Lands Ecosystem Restoration",
+    "amount": 250000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50223 - National Parks Service Employees",
+    "section": "50223",
+    "agency": "Interior",
+    "name": "National Parks Service Employees",
+    "amount": 500000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50231 - Water Access Grants",
+    "section": "50231",
+    "agency": "Interior",
+    "name": "Water Access Grants",
+    "amount": 550000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50232 - Canal Improvement Projects",
+    "section": "50232",
+    "agency": "Interior",
+    "name": "Canal Improvement Projects",
+    "amount": 25000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50233 - Drought Mitigation in Reclamation Sites",
+    "section": "50233",
+    "agency": "Interior",
+    "name": "Drought Mitigation in Reclamation Sites",
+    "amount": 4000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50241 - Climate Change Technical Assistance for U.S. Insular Areas",
+    "section": "50241",
+    "agency": "Interior",
+    "name": "Climate Change Technical Assistance for U.S. Insular Areas",
+    "amount": 15000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "50251 - Wind Leasing on the Outer Continental Shelf",
+    "section": "50251",
+    "agency": "Interior",
+    "name": "Wind Leasing on the Outer Continental Shelf",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "50261 - Offshore Oil and Gas Royalty Rates",
+    "section": "50261",
+    "agency": "Interior",
+    "name": "Offshore Oil and Gas Royalty Rates",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "50262 - Onshore Oil and Gas Royalty Rates & Rental Fees",
+    "section": "50262",
+    "agency": "Interior",
+    "name": "Onshore Oil and Gas Royalty Rates & Rental Fees",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "50263 - Royalties on All Extracted Methane",
+    "section": "50263",
+    "agency": "Interior",
+    "name": "Royalties on All Extracted Methane",
+    "amount": 0,
+    "has_amount": false,
+    "status": "Repealed (OBBBA Sec. 50103)"
+  },
+  {
+    "label": "80001 - Tribal Climate Resilience (Bureau of Indian Affairs)",
+    "section": "80001",
+    "agency": "Interior",
+    "name": "Tribal Climate Resilience (Bureau of Indian Affairs)",
+    "amount": 235000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "80002 - Native Hawaiian Climate Resilience",
+    "section": "80002",
+    "agency": "Interior",
+    "name": "Native Hawaiian Climate Resilience",
+    "amount": 25000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "60301 - Endangered Species Act Recovery Plans (FWS)",
+    "section": "60301",
+    "agency": "Interior",
+    "name": "Endangered Species Act Recovery Plans (FWS)",
+    "amount": 125000000,
+    "has_amount": true,
+    "status": "Rescinded (OBBBA Sec. 60017)"
+  },
+  {
+    "label": "60302 - FWS Funding to Address Weather Events",
+    "section": "60302",
+    "agency": "Interior",
+    "name": "FWS Funding to Address Weather Events",
+    "amount": 125000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "21001 - Climate Smart Agricultural Conservation Investments",
+    "section": "21001",
+    "agency": "USDA",
+    "name": "Climate Smart Agricultural Conservation Investments",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "21002 - Conservation Technical Assistance & Carbon Sequestration",
+    "section": "21002",
+    "agency": "USDA",
+    "name": "Conservation Technical Assistance & Carbon Sequestration",
+    "amount": 1000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "22001 - Renewable Energy Electricity and Storage",
+    "section": "22001",
+    "agency": "USDA",
+    "name": "Renewable Energy Electricity and Storage",
+    "amount": 1000000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "22002 - Rural Energy for America Program (REAP)",
+    "section": "22002",
+    "agency": "USDA",
+    "name": "Rural Energy for America Program (REAP)",
+    "amount": 0,
+    "has_amount": false,
+    "status": "No reported change"
+  },
+  {
+    "label": "22003 - Biofuel Infrastructure and Market Expansion Grants",
+    "section": "22003",
+    "agency": "USDA",
+    "name": "Biofuel Infrastructure and Market Expansion Grants",
+    "amount": 500000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "22004 - Assistance for Reducing Emissions from Rural Electric Cooperatives",
+    "section": "22004",
+    "agency": "USDA",
+    "name": "Assistance for Reducing Emissions from Rural Electric Cooperatives",
+    "amount": 9700000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "22005 - USDA Rural Development Administrative Costs",
+    "section": "22005",
+    "agency": "USDA",
+    "name": "USDA Rural Development Administrative Costs",
+    "amount": 100000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "22007 - Assistance for Underserved Farmers, Ranchers, and Foresters",
+    "section": "22007",
+    "agency": "USDA",
+    "name": "Assistance for Underserved Farmers, Ranchers, and Foresters",
+    "amount": 2200000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "22006 - Farm Loan Assistance for Distressed Borrowers",
+    "section": "22006",
+    "agency": "USDA",
+    "name": "Farm Loan Assistance for Distressed Borrowers",
+    "amount": 3100000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "23001 - National Forest System Restoration and Fuels Reduction",
+    "section": "23001",
+    "agency": "USDA",
+    "name": "National Forest System Restoration and Fuels Reduction",
+    "amount": 2150000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "23002 - Forest Landowner Climate Mitigation Participation",
+    "section": "23002",
+    "agency": "USDA",
+    "name": "Forest Landowner Climate Mitigation Participation",
+    "amount": 150000000,
+    "has_amount": true,
+    "status": "No reported change"
+  },
+  {
+    "label": "23003 - Forestry Conservation Programs (Urban/Community Forestry)",
+    "section": "23003",
+    "agency": "USDA",
+    "name": "Forestry Conservation Programs (Urban/Community Forestry)",
+    "amount": 1500000000,
+    "has_amount": true,
+    "status": "Partially rescinded (OBBBA Sec. 10201); litigated"
+  }
+]

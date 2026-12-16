@@ -1,0 +1,158 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Look Up Any IRA Climate Program",
+    "subtitle": "69 federal grant and loan programs, by appropriated amount",
+    "font": "Tinos, serif",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "color": "#1C1A17",
+    "subtitleColor": "#6B6459"
+  },
+  "width": "container",
+  "height": 900,
+  "background": "#FFFFFF",
+  "params": [
+    {
+      "name": "program_select",
+      "value": "21002 - Conservation Technical Assistance & Carbon Sequestration",
+      "bind": {
+        "input": "select",
+        "options": [
+          "21002 - Conservation Technical Assistance & Carbon Sequestration",
+          "22001 - Renewable Energy Electricity and Storage",
+          "22003 - Biofuel Infrastructure and Market Expansion Grants",
+          "22004 - Assistance for Reducing Emissions from Rural Electric Cooperatives",
+          "22005 - USDA Rural Development Administrative Costs",
+          "22006 - Farm Loan Assistance for Distressed Borrowers",
+          "22007 - Assistance for Underserved Farmers, Ranchers, and Foresters",
+          "23001 - National Forest System Restoration and Fuels Reduction",
+          "23002 - Forest Landowner Climate Mitigation Participation",
+          "23003 - Forestry Conservation Programs (Urban/Community Forestry)",
+          "30001 - Enhanced Use of the Defense Production Act",
+          "30002 - Green and Resilient Retrofit Program",
+          "50121 - Home Energy Efficiency Rebate Program",
+          "50122 - High-Efficiency Electric Home Rebate Program",
+          "50123 - State-Based Home Energy Efficiency Contractor Training Grants",
+          "50131 - Zero Building Energy Code Adoption",
+          "50142 - Low or Zero GHG Vehicle Manufacturing Grants",
+          "50143 - Hybrid and Electric Vehicle Grants",
+          "50144 - Energy Infrastructure Repurposing and Remediation Financing",
+          "50145 - Tribal Energy Loan Guarantee Program",
+          "50151 - Transmission Facility Financing",
+          "50152 - Grants to Facilitate Siting of Interstate Transmission Lines",
+          "50161 - Clean Industrial Facilities",
+          "50171 - DOE Oversight (Office of Inspector General)",
+          "50172 - National Laboratory Infrastructure and Nuclear/Renewable Energy Development",
+          "50173 - High-Assay Low-Enriched Uranium (HALEU) for Nuclear Energy",
+          "50221 - National Parks and Public Lands Conservation and Resilience",
+          "50222 - National Parks and Public Lands Ecosystem Restoration",
+          "50223 - National Parks Service Employees",
+          "50231 - Water Access Grants",
+          "50232 - Canal Improvement Projects",
+          "50233 - Drought Mitigation in Reclamation Sites",
+          "50241 - Climate Change Technical Assistance for U.S. Insular Areas",
+          "50301 - DOE Efficient and Effective Environmental Reviews",
+          "50302 - FERC Efficient and Effective Environmental Reviews",
+          "60101 - Clean Heavy Duty Vehicles",
+          "60102 - Grants to Reduce Air Pollution at Ports",
+          "60103 - Greenhouse Gas Reduction Fund",
+          "60104 - Diesel Emissions Reductions Grants",
+          "60105 - Air Pollution Monitoring Grants",
+          "60106 - Reducing Air Pollution at Schools",
+          "60107 - Low Emissions Electricity Program",
+          "60108 - Advanced Biofuel Research and Development",
+          "60109 - Funding for HFCs Phase-Out (AIMA)",
+          "60110 - Enforcement Technology & Public Information",
+          "60111 - Greenhouse Gas Corporate Reporting",
+          "60112 - Environmental Product Declaration Assistance",
+          "60113 - Methane Emissions Reduction Program",
+          "60114 - Greenhouse Gas Pollution Grant Program (Climate Pollution Reduction Grants)",
+          "60115 - Funding for Environmental Reviews",
+          "60116 - Labelling of Low-Embodied Carbon Materials",
+          "60201 - Environmental and Climate Justice Community Change Grants",
+          "60301 - Endangered Species Act Recovery Plans (FWS)",
+          "60302 - FWS Funding to Address Weather Events",
+          "70001 - DHS Sustainability Programs",
+          "80001 - Tribal Climate Resilience (Bureau of Indian Affairs)",
+          "80002 - Native Hawaiian Climate Resilience"
+        ],
+        "name": "Program: "
+      }
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/ira_programs_flat.json"
+  },
+  "transform": [
+    {
+      "filter": "datum.has_amount == true"
+    }
+  ],
+  "mark": {
+    "type": "bar"
+  },
+  "encoding": {
+    "y": {
+      "field": "label",
+      "type": "nominal",
+      "title": null,
+      "sort": "-x",
+      "axis": {
+        "labelLimit": 400,
+        "labelFontSize": 9
+      }
+    },
+    "x": {
+      "field": "amount",
+      "type": "quantitative",
+      "title": "Appropriated amount ($)"
+    },
+    "color": {
+      "condition": {
+        "test": "datum.label == program_select",
+        "value": "#8B1A1A"
+      },
+      "value": "#D8D2C4"
+    },
+    "opacity": {
+      "condition": {
+        "test": "datum.label == program_select",
+        "value": 1
+      },
+      "value": 0.4
+    },
+    "tooltip": [
+      {
+        "field": "label",
+        "type": "nominal",
+        "title": "Program"
+      },
+      {
+        "field": "agency",
+        "type": "nominal",
+        "title": "Agency"
+      },
+      {
+        "field": "amount",
+        "type": "quantitative",
+        "title": "Amount",
+        "format": "$,.0f"
+      },
+      {
+        "field": "status",
+        "type": "nominal",
+        "title": "Status"
+      }
+    ]
+  },
+  "config": {
+    "font": "Courier Prime, monospace",
+    "axis": {
+      "labelFont": "Courier Prime, monospace",
+      "domainColor": "#D8D2C4",
+      "tickColor": "#D8D2C4",
+      "gridColor": "#EFE9DB"
+    }
+  }
+}
