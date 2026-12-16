@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
+    <title>Funding Interrupted: The Climate Programs Cut Since 2025</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+    <style>
+        :root {
+            --paper: #F2F0E6;
+            --ink: #2B2A24;
+            --primary: #3D5A45;
+            --primary-light: #6B8E5A;
+            --blue: #3E5C6B;
+            --earth: #A8763E;
+            --grey: #6B6459;
+            --line: #D4CDB8;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Tinos', serif;
+            background-color: var(--paper);
+            color: var(--ink);
+            margin: 0;
+            padding: 0;
+            line-height: 1.65;
+        }
+
+        header {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 32px 24px 16px 24px;
+            text-align: center;
+            border-bottom: 2px solid var(--ink);
+        }
+
+        header .site-name {
+            font-family: 'Inter', sans-serif;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--grey);
+            margin-bottom: 8px;
+        }
+
+        header nav a {
+            color: var(--primary);
+            text-decoration: none;
+            margin: 0 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+        }
+
+        main {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0 24px 100px 24px;
+        }
+
+        .stamp-block {
+            text-align: center;
+            margin: 56px 0 48px 0;
+        }
+
+        .stamp {
+            display: inline-block;
+            border: 4px solid var(--primary);
+            color: var(--primary);
+            font-family: 'Courier Prime', monospace;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-size: 0.95rem;
+            padding: 8px 20px;
+            transform: rotate(-3deg);
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 2.8rem;
+            line-height: 1.15;
+            margin: 0 0 18px 0;
+        }
+
+        .subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1rem;
+            color: var(--grey);
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        .lede {
+            font-size: 1.2rem;
+            margin: 40px 0;
+            padding: 0 0 0 20px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .act-divider {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin: 72px 0 28px 0;
+        }
+
+        .act-divider .act-num {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+            padding: 4px 10px;
+            white-space: nowrap;
+        }
+
+        .act-divider .rule {
+            flex: 1;
+            height: 1px;
+            background: var(--line);
+        }
+
+        .part-divider {
+            margin: 96px 0 0 0;
+            padding-top: 32px;
+            border-top: 3px double var(--ink);
+            text-align: center;
+        }
+
+        .part-divider .part-label {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--grey);
+        }
+
+        h2 {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 1.9rem;
+            margin: 0 0 24px 0;
+        }
+
+        .chart-block {
+            margin-top: 48px;
+        }
+
+        .chart-block p {
+            font-size: 1.08rem;
+        }
+
+        .chart-block figure {
+            margin: 24px 0 0 0;
+            width: 100%;
+            background: #FFFFFF;
+            border: 1px solid var(--line);
+            padding: 16px;
+        }
+
+        .big-fact {
+            display: flex;
+            align-items: baseline;
+            gap: 18px;
+            margin: 0 0 24px 0;
+        }
+
+        .big-fact .number {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 3.6rem;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .big-fact .label {
+            font-size: 1.05rem;
+            color: var(--ink);
+        }
+
+        details {
+            margin-top: 14px;
+            background: #EFE9DB;
+            border: 1px solid var(--line);
+            padding: 12px 18px;
+        }
+
+        details summary {
+            cursor: pointer;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--grey);
+        }
+
+        details p {
+            font-size: 0.95rem;
+            margin-top: 8px;
+            margin-bottom: 0;
+        }
+
+        .source-note {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            color: var(--grey);
+        }
+
+        footer {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 32px 24px;
+            border-top: 2px solid var(--ink);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.8rem;
+            color: var(--grey);
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="site-name">Shelby Sorrells — PP434</div>
+        <nav>
+            <a href="index.html">Portfolio</a>
+            <a href="project.html">Main Project</a>
+            <a href="https://www.github.com/shelbysorrells">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="stamp-block">
+            <div class="stamp">Rescinded</div>
+            <h1>Funding Interrupted</h1>
+            <p class="subtitle">How the rollback against climate policy reached into the Inflation Reduction Act's federal grant and loan programs — and which agencies, programs, and dollars paid for it</p>
+        </div>
+
+        <p class="lede">
+            The Inflation Reduction Act appropriated tens of billions of dollars
+            across dozens of federal climate programs — grants, loans, and
+            rebates spanning agriculture, energy, transportation, and public
+            lands. Since early 2025, a large share of that funding has been
+            rescinded, restructured, or paused. This project tracks exactly
+            which programs, how much money, and what happened to each one.
+        </p>
+
+        <div class="act-divider">
+            <span class="act-num" style="color: #3D5A45; border-color: #3D5A45;">I. The Scale</span>
+            <span class="rule"></span>
+        </div>
+        <h2>How much was actually at stake?</h2>
+
+        <div class="chart-block">
+            <div class="big-fact">
+                <span class="number">$80.6B</span>
+                <span class="label">appropriated across 69 IRA climate grant and loan programs.</span>
+            </div>
+            <p>
+                The Department of Energy had the most at risk ($29.1 billion),
+                followed closely by USDA ($21.4 billion) and the EPA ($20.3
+                billion) — together accounting for the vast majority of all
+                IRA climate funding tracked here.
+            </p>
+            <figure id="chartLocation1"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>Compiled directly from iratracker.org (Sabin Center for Climate Change Law / Environmental Defense Fund). Covers grant and loan programs only; excludes Treasury's 28 tax-credit provisions, which function differently and don't have a simple appropriated-dollar figure.</p>
+            </details>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num" style="color: #3E5C6B; border-color: #3E5C6B;">II. What Happened</span>
+            <span class="rule"></span>
+        </div>
+        <h2>Rescinded, restructured, or untouched?</h2>
+
+        <div class="chart-block">
+            <p>
+                At least 9 programs have been explicitly rescinded or repealed
+                by Congress, and 3 more restructured, terminated, or paused by
+                the administration. For the remaining majority, no change has
+                been publicly confirmed as of this writing — though that may
+                reflect incomplete public reporting as much as actual
+                inaction.
+            </p>
+            <figure id="chartLocation2"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>Status drawn from iratracker.org's "Current Status" field and litigation/action records where available. "No reported change" reflects the absence of a confirmed status in public reporting as of research date, not a confirmed finding that the program is unaffected.</p>
+            </details>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num" style="color: #A8763E; border-color: #A8763E;">III. Look It Up</span>
+            <span class="rule"></span>
+        </div>
+        <h2>Check any program yourself</h2>
+
+        <div class="chart-block">
+            <p>
+                Search any of the 69 programs by name to see its appropriated
+                amount and current status.
+            </p>
+            <figure id="chartLocation3"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>Same underlying dataset as the charts above (iratracker.org, Sabin Center / EDF).</p>
+            </details>
+        </div>
+
+        <div class="part-divider">
+            <span class="part-label">A Related Rollback — Federal Science Funding</span>
+        </div>
+
+        <div class="act-divider">
+            <span class="act-num" style="color: #6B8E5A; border-color: #6B8E5A;">IV. Beyond Climate</span>
+            <span class="rule"></span>
+        </div>
+        <h2>The same pattern, in federal science funding</h2>
+
+        <div class="chart-block">
+            <div class="big-fact">
+                <span class="number">6,777</span>
+                <span class="label">NSF and NIH research grants disrupted over the same period.</span>
+            </div>
+            <p>
+                Separately from the IRA specifically, the NSF and NIH disrupted
+                thousands of research grants starting in 2025 — a parallel
+                story of federal funding rollback, concentrated most heavily in
+                New York, California, Massachusetts, and Illinois.
+            </p>
+            <figure id="chartLocation4"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>Data from Grant Witness (grantwitness.org), cross-checked against USAspending.gov, NIH RePORTER, and HHS TAGGS.</p>
+            </details>
+        </div>
+
+    </main>
+
+    <footer>
+        Data: Inflation Reduction Act program data via the Inflation Reduction Act Tracker
+        (iratracker.org), Sabin Center for Climate Change Law and Environmental Defense Fund.
+        NSF/NIH grant data via Grant Witness (grantwitness.org), CC0 license.
+    </footer>
+
+    <script>
+    function embedChart(selector, spec) {
+        var frame = document.querySelector(selector);
+        if (!frame || !spec || typeof vegaEmbed === 'undefined') return;
+        vegaEmbed(selector, spec, { actions: false, renderer: 'svg' })
+            .then(function (res) { fitSvg(frame); })
+            .catch(function (err) { console.error(err); });
+    }
+
+    function fitSvg(frame) {
+        var svg = frame.querySelector('svg');
+        if (!svg || svg.getAttribute('viewBox')) return;
+        var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
+        if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+    }
+
+    embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_by_agency.vl.json");
+    embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_status.vl.json");
+    embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart_lookup.vl.json");
+    embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/gw_chart1_scale.vl.json");
+    </script>
+
+</body>
+</html>
