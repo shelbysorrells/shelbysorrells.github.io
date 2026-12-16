@@ -1,0 +1,56 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Grants Disrupted, by Agency",
+    "subtitle": "NSF and NIH research awards terminated or frozen, 2025-2026 — hover to inspect",
+    "font": "Tinos, serif",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "color": "#2B2A24",
+    "subtitleColor": "#6B6459"
+  },
+  "width": "container",
+  "height": 220,
+  "background": "#FFFFFF",
+  "params": [
+    {"name": "hover", "select": {"type": "point", "on": "pointerover", "fields": ["agency"], "clear": "pointerout"}}
+  ],
+  "data": {
+    "values": [
+      {"agency": "NIH", "grants": 5736, "label": "5,736 grants"},
+      {"agency": "NSF", "grants": 1041, "label": "1,041 grants"}
+    ]
+  },
+  "layer": [
+    {
+      "mark": {"type": "bar", "size": 50, "cornerRadiusEnd": 3},
+      "encoding": {
+        "color": {
+          "condition": {"param": "hover", "value": "#3E5C6B", "empty": true},
+          "value": "#A9BAC2"
+        },
+        "opacity": {
+          "condition": {"param": "hover", "value": 1, "empty": true},
+          "value": 0.6
+        },
+        "tooltip": [
+          {"field": "agency", "type": "nominal", "title": "Agency"},
+          {"field": "grants", "type": "quantitative", "title": "Grants disrupted"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "dx": 30, "fontWeight": "bold", "fontSize": 14, "color": "#2B2A24", "font": "Tinos"},
+      "encoding": {"text": {"field": "label", "type": "nominal"}}
+    }
+  ],
+  "encoding": {
+    "y": {"field": "agency", "type": "nominal", "title": null, "sort": "-x"},
+    "x": {"field": "grants", "type": "quantitative", "title": "Grants disrupted", "scale": {"domain": [0, 7000]}}
+  },
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 12, "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"},
+    "view": {"stroke": null}
+  }
+}
