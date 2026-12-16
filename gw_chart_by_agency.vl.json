@@ -15,7 +15,7 @@
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/ira_by_agency.json"
   },
-  "mark": {"type": "bar", "color": "#8B1A1A"},
+  "mark": {"type": "bar", "color": "#3D5A45"},
   "encoding": {
     "y": {"field": "agency", "type": "nominal", "title": null, "sort": "-x"},
     "x": {"field": "total_amount", "type": "quantitative", "title": "Total appropriated ($)"},
