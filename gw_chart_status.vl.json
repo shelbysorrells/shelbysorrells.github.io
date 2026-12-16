@@ -1,8 +1,8 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "title": {
-    "text": "What Happened to These Programs",
-    "subtitle": "Current status of 69 IRA climate grant and loan programs",
+    "text": "Among Confirmed Outcomes, Most Were Cut",
+    "subtitle": "Status of the 17 IRA programs with a publicly confirmed outcome",
     "font": "Tinos, serif",
     "fontSize": 16,
     "subtitleFontSize": 12,
@@ -10,37 +10,37 @@
     "subtitleColor": "#6B6459"
   },
   "width": "container",
-  "height": 120,
+  "height": 220,
   "background": "#FFFFFF",
   "data": {
-    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/ira_status_summary.json"
+    "values": [
+      {"status": "Rescinded / Repealed", "count": 9},
+      {"status": "Restructured / Terminated / Paused", "count": 3},
+      {"status": "Complete / No change", "count": 5}
+    ]
   },
-  "mark": {"type": "bar"},
+  "layer": [
+    {"mark": {"type": "bar"}},
+    {
+      "mark": {"type": "text", "dx": 20, "fontWeight": "bold", "fontSize": 14, "color": "#2B2A24", "font": "Tinos"},
+      "encoding": {"text": {"field": "count", "type": "quantitative"}}
+    }
+  ],
   "encoding": {
-    "x": {
-      "field": "count",
-      "type": "quantitative",
-      "stack": "normalize",
-      "title": "Share of all 69 programs",
-      "axis": {"format": "%"}
-    },
+    "y": {"field": "status", "type": "nominal", "title": null, "sort": "-x"},
+    "x": {"field": "count", "type": "quantitative", "title": "Number of programs", "scale": {"domain": [0, 10]}},
     "color": {
       "field": "status",
       "type": "nominal",
       "scale": {
-        "domain": ["No reported change", "Rescinded/Repealed", "Complete / No change", "Restructured/Terminated/Paused", "Partially rescinded"],
-        "range": ["#C9C2AC", "#3D5A45", "#3E5C6B", "#A8763E", "#6B8E5A"]
+        "domain": ["Rescinded / Repealed", "Restructured / Terminated / Paused", "Complete / No change"],
+        "range": ["#3D5A45", "#A8763E", "#3E5C6B"]
       },
-      "legend": {"title": null, "orient": "bottom", "columns": 2}
-    },
-    "tooltip": [
-      {"field": "status", "type": "nominal", "title": "Status"},
-      {"field": "count", "type": "quantitative", "title": "# of programs"}
-    ]
+      "legend": null
+    }
   },
   "config": {
     "font": "Inter, sans-serif",
-    "axis": {"labelFont": "Inter, sans-serif", "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"},
-    "legend": {"labelFont": "Inter, sans-serif", "labelFontSize": 11}
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 12, "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"}
   }
 }
