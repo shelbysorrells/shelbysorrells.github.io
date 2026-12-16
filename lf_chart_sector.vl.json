@@ -1,0 +1,44 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "title": {
+    "text": "Where the $145 Billion Went Missing",
+    "subtitle": "Total federal funding disrupted, by sector",
+    "font": "Tinos, serif",
+    "fontSize": 16,
+    "subtitleFontSize": 12,
+    "color": "#2B2A24",
+    "subtitleColor": "#6B6459"
+  },
+  "width": "container",
+  "height": 380,
+  "background": "#FFFFFF",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_sector.json"
+  },
+  "layer": [
+    {
+      "mark": {"type": "bar", "color": "#3D5A45", "cornerRadiusEnd": 3},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": "-x"},
+        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)"},
+        "tooltip": [
+          {"field": "sector", "type": "nominal", "title": "Sector"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#2B2A24"},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "sort": "-x"},
+        "x": {"field": "total_disrupted", "type": "quantitative"},
+        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"},
+    "view": {"stroke": null}
+  }
+}
