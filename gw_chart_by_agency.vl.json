@@ -12,26 +12,15 @@
   "width": "container",
   "height": 300,
   "background": "#FFFFFF",
-  "params": [
-    {"name": "hover", "select": {"type": "point", "on": "pointerover", "fields": ["agency"], "clear": "pointerout"}}
-  ],
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/ira_by_agency.json"
   },
   "layer": [
     {
-      "mark": {"type": "bar", "cornerRadiusEnd": 3},
+      "mark": {"type": "bar", "color": "#3D5A45", "cornerRadiusEnd": 3},
       "encoding": {
         "y": {"field": "agency", "type": "nominal", "title": null, "sort": "-x"},
         "x": {"field": "total_amount", "type": "quantitative", "title": "Total appropriated ($)"},
-        "color": {
-          "condition": {"param": "hover", "value": "#3D5A45", "empty": true},
-          "value": "#A8B8A0"
-        },
-        "opacity": {
-          "condition": {"param": "hover", "value": 1, "empty": true},
-          "value": 0.55
-        },
         "tooltip": [
           {"field": "agency", "type": "nominal", "title": "Agency"},
           {"field": "programs", "type": "quantitative", "title": "# of programs"},
@@ -44,7 +33,7 @@
       "encoding": {
         "y": {"field": "agency", "type": "nominal", "sort": "-x"},
         "x": {"field": "total_amount", "type": "quantitative"},
-        "text": {"field": "total_amount", "type": "quantitative", "format": "$.2s"}
+        "text": {"field": "total_amount", "type": "quantitative", "format": "$,.0f"}
       }
     }
   ],
