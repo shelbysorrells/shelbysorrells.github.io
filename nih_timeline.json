@@ -1,0 +1,1898 @@
+[
+  {
+    "date": "2025-01-30",
+    "cumulative_disrupted": 9,
+    "cumulative_restored": 0,
+    "still_disrupted": 9
+  },
+  {
+    "date": "2025-01-31",
+    "cumulative_disrupted": 10,
+    "cumulative_restored": 0,
+    "still_disrupted": 10
+  },
+  {
+    "date": "2025-02-01",
+    "cumulative_disrupted": 11,
+    "cumulative_restored": 0,
+    "still_disrupted": 11
+  },
+  {
+    "date": "2025-02-28",
+    "cumulative_disrupted": 32,
+    "cumulative_restored": 0,
+    "still_disrupted": 32
+  },
+  {
+    "date": "2025-03-01",
+    "cumulative_disrupted": 33,
+    "cumulative_restored": 0,
+    "still_disrupted": 33
+  },
+  {
+    "date": "2025-03-02",
+    "cumulative_disrupted": 43,
+    "cumulative_restored": 0,
+    "still_disrupted": 43
+  },
+  {
+    "date": "2025-03-03",
+    "cumulative_disrupted": 53,
+    "cumulative_restored": 0,
+    "still_disrupted": 53
+  },
+  {
+    "date": "2025-03-04",
+    "cumulative_disrupted": 57,
+    "cumulative_restored": 0,
+    "still_disrupted": 57
+  },
+  {
+    "date": "2025-03-08",
+    "cumulative_disrupted": 78,
+    "cumulative_restored": 0,
+    "still_disrupted": 78
+  },
+  {
+    "date": "2025-03-10",
+    "cumulative_disrupted": 112,
+    "cumulative_restored": 0,
+    "still_disrupted": 112
+  },
+  {
+    "date": "2025-03-11",
+    "cumulative_disrupted": 117,
+    "cumulative_restored": 0,
+    "still_disrupted": 117
+  },
+  {
+    "date": "2025-03-12",
+    "cumulative_disrupted": 231,
+    "cumulative_restored": 0,
+    "still_disrupted": 231
+  },
+  {
+    "date": "2025-03-13",
+    "cumulative_disrupted": 232,
+    "cumulative_restored": 0,
+    "still_disrupted": 232
+  },
+  {
+    "date": "2025-03-14",
+    "cumulative_disrupted": 318,
+    "cumulative_restored": 0,
+    "still_disrupted": 318
+  },
+  {
+    "date": "2025-03-17",
+    "cumulative_disrupted": 319,
+    "cumulative_restored": 0,
+    "still_disrupted": 319
+  },
+  {
+    "date": "2025-03-18",
+    "cumulative_disrupted": 336,
+    "cumulative_restored": 0,
+    "still_disrupted": 336
+  },
+  {
+    "date": "2025-03-19",
+    "cumulative_disrupted": 340,
+    "cumulative_restored": 0,
+    "still_disrupted": 340
+  },
+  {
+    "date": "2025-03-20",
+    "cumulative_disrupted": 417,
+    "cumulative_restored": 0,
+    "still_disrupted": 417
+  },
+  {
+    "date": "2025-03-21",
+    "cumulative_disrupted": 696,
+    "cumulative_restored": 0,
+    "still_disrupted": 696
+  },
+  {
+    "date": "2025-03-22",
+    "cumulative_disrupted": 703,
+    "cumulative_restored": 0,
+    "still_disrupted": 703
+  },
+  {
+    "date": "2025-03-24",
+    "cumulative_disrupted": 775,
+    "cumulative_restored": 0,
+    "still_disrupted": 775
+  },
+  {
+    "date": "2025-03-25",
+    "cumulative_disrupted": 777,
+    "cumulative_restored": 0,
+    "still_disrupted": 777
+  },
+  {
+    "date": "2025-03-26",
+    "cumulative_disrupted": 781,
+    "cumulative_restored": 0,
+    "still_disrupted": 781
+  },
+  {
+    "date": "2025-03-27",
+    "cumulative_disrupted": 796,
+    "cumulative_restored": 0,
+    "still_disrupted": 796
+  },
+  {
+    "date": "2025-03-28",
+    "cumulative_disrupted": 827,
+    "cumulative_restored": 0,
+    "still_disrupted": 827
+  },
+  {
+    "date": "2025-03-31",
+    "cumulative_disrupted": 830,
+    "cumulative_restored": 0,
+    "still_disrupted": 830
+  },
+  {
+    "date": "2025-04-01",
+    "cumulative_disrupted": 858,
+    "cumulative_restored": 0,
+    "still_disrupted": 858
+  },
+  {
+    "date": "2025-04-02",
+    "cumulative_disrupted": 910,
+    "cumulative_restored": 0,
+    "still_disrupted": 910
+  },
+  {
+    "date": "2025-04-03",
+    "cumulative_disrupted": 1230,
+    "cumulative_restored": 0,
+    "still_disrupted": 1230
+  },
+  {
+    "date": "2025-04-04",
+    "cumulative_disrupted": 1232,
+    "cumulative_restored": 1,
+    "still_disrupted": 1231
+  },
+  {
+    "date": "2025-04-07",
+    "cumulative_disrupted": 1274,
+    "cumulative_restored": 1,
+    "still_disrupted": 1273
+  },
+  {
+    "date": "2025-04-08",
+    "cumulative_disrupted": 3183,
+    "cumulative_restored": 1,
+    "still_disrupted": 3182
+  },
+  {
+    "date": "2025-04-09",
+    "cumulative_disrupted": 3184,
+    "cumulative_restored": 1,
+    "still_disrupted": 3183
+  },
+  {
+    "date": "2025-04-10",
+    "cumulative_disrupted": 3194,
+    "cumulative_restored": 1,
+    "still_disrupted": 3193
+  },
+  {
+    "date": "2025-04-11",
+    "cumulative_disrupted": 3196,
+    "cumulative_restored": 6,
+    "still_disrupted": 3190
+  },
+  {
+    "date": "2025-04-14",
+    "cumulative_disrupted": 3820,
+    "cumulative_restored": 10,
+    "still_disrupted": 3810
+  },
+  {
+    "date": "2025-04-15",
+    "cumulative_disrupted": 3832,
+    "cumulative_restored": 10,
+    "still_disrupted": 3822
+  },
+  {
+    "date": "2025-04-17",
+    "cumulative_disrupted": 3880,
+    "cumulative_restored": 10,
+    "still_disrupted": 3870
+  },
+  {
+    "date": "2025-04-18",
+    "cumulative_disrupted": 3944,
+    "cumulative_restored": 46,
+    "still_disrupted": 3898
+  },
+  {
+    "date": "2025-04-21",
+    "cumulative_disrupted": 3949,
+    "cumulative_restored": 47,
+    "still_disrupted": 3902
+  },
+  {
+    "date": "2025-04-22",
+    "cumulative_disrupted": 3954,
+    "cumulative_restored": 47,
+    "still_disrupted": 3907
+  },
+  {
+    "date": "2025-04-23",
+    "cumulative_disrupted": 3976,
+    "cumulative_restored": 47,
+    "still_disrupted": 3929
+  },
+  {
+    "date": "2025-04-24",
+    "cumulative_disrupted": 4020,
+    "cumulative_restored": 47,
+    "still_disrupted": 3973
+  },
+  {
+    "date": "2025-04-25",
+    "cumulative_disrupted": 4061,
+    "cumulative_restored": 47,
+    "still_disrupted": 4014
+  },
+  {
+    "date": "2025-04-28",
+    "cumulative_disrupted": 4123,
+    "cumulative_restored": 47,
+    "still_disrupted": 4076
+  },
+  {
+    "date": "2025-04-29",
+    "cumulative_disrupted": 4220,
+    "cumulative_restored": 47,
+    "still_disrupted": 4173
+  },
+  {
+    "date": "2025-04-30",
+    "cumulative_disrupted": 4302,
+    "cumulative_restored": 50,
+    "still_disrupted": 4252
+  },
+  {
+    "date": "2025-05-01",
+    "cumulative_disrupted": 4310,
+    "cumulative_restored": 50,
+    "still_disrupted": 4260
+  },
+  {
+    "date": "2025-05-02",
+    "cumulative_disrupted": 4349,
+    "cumulative_restored": 50,
+    "still_disrupted": 4299
+  },
+  {
+    "date": "2025-05-05",
+    "cumulative_disrupted": 4381,
+    "cumulative_restored": 50,
+    "still_disrupted": 4331
+  },
+  {
+    "date": "2025-05-06",
+    "cumulative_disrupted": 4491,
+    "cumulative_restored": 50,
+    "still_disrupted": 4441
+  },
+  {
+    "date": "2025-05-07",
+    "cumulative_disrupted": 4492,
+    "cumulative_restored": 50,
+    "still_disrupted": 4442
+  },
+  {
+    "date": "2025-05-08",
+    "cumulative_disrupted": 4493,
+    "cumulative_restored": 50,
+    "still_disrupted": 4443
+  },
+  {
+    "date": "2025-05-09",
+    "cumulative_disrupted": 4501,
+    "cumulative_restored": 51,
+    "still_disrupted": 4450
+  },
+  {
+    "date": "2025-05-12",
+    "cumulative_disrupted": 4506,
+    "cumulative_restored": 51,
+    "still_disrupted": 4455
+  },
+  {
+    "date": "2025-05-13",
+    "cumulative_disrupted": 4511,
+    "cumulative_restored": 51,
+    "still_disrupted": 4460
+  },
+  {
+    "date": "2025-05-14",
+    "cumulative_disrupted": 4513,
+    "cumulative_restored": 51,
+    "still_disrupted": 4462
+  },
+  {
+    "date": "2025-05-15",
+    "cumulative_disrupted": 4521,
+    "cumulative_restored": 51,
+    "still_disrupted": 4470
+  },
+  {
+    "date": "2025-05-16",
+    "cumulative_disrupted": 4538,
+    "cumulative_restored": 51,
+    "still_disrupted": 4487
+  },
+  {
+    "date": "2025-05-19",
+    "cumulative_disrupted": 4546,
+    "cumulative_restored": 59,
+    "still_disrupted": 4487
+  },
+  {
+    "date": "2025-05-20",
+    "cumulative_disrupted": 4547,
+    "cumulative_restored": 59,
+    "still_disrupted": 4488
+  },
+  {
+    "date": "2025-05-21",
+    "cumulative_disrupted": 4549,
+    "cumulative_restored": 59,
+    "still_disrupted": 4490
+  },
+  {
+    "date": "2025-05-22",
+    "cumulative_disrupted": 4569,
+    "cumulative_restored": 59,
+    "still_disrupted": 4510
+  },
+  {
+    "date": "2025-05-23",
+    "cumulative_disrupted": 4595,
+    "cumulative_restored": 60,
+    "still_disrupted": 4535
+  },
+  {
+    "date": "2025-05-24",
+    "cumulative_disrupted": 4599,
+    "cumulative_restored": 60,
+    "still_disrupted": 4539
+  },
+  {
+    "date": "2025-05-26",
+    "cumulative_disrupted": 4631,
+    "cumulative_restored": 60,
+    "still_disrupted": 4571
+  },
+  {
+    "date": "2025-05-27",
+    "cumulative_disrupted": 4658,
+    "cumulative_restored": 60,
+    "still_disrupted": 4598
+  },
+  {
+    "date": "2025-05-28",
+    "cumulative_disrupted": 4738,
+    "cumulative_restored": 60,
+    "still_disrupted": 4678
+  },
+  {
+    "date": "2025-05-29",
+    "cumulative_disrupted": 4764,
+    "cumulative_restored": 66,
+    "still_disrupted": 4698
+  },
+  {
+    "date": "2025-05-30",
+    "cumulative_disrupted": 4795,
+    "cumulative_restored": 67,
+    "still_disrupted": 4728
+  },
+  {
+    "date": "2025-05-31",
+    "cumulative_disrupted": 4818,
+    "cumulative_restored": 70,
+    "still_disrupted": 4748
+  },
+  {
+    "date": "2025-06-01",
+    "cumulative_disrupted": 4821,
+    "cumulative_restored": 70,
+    "still_disrupted": 4751
+  },
+  {
+    "date": "2025-06-02",
+    "cumulative_disrupted": 4861,
+    "cumulative_restored": 70,
+    "still_disrupted": 4791
+  },
+  {
+    "date": "2025-06-03",
+    "cumulative_disrupted": 4892,
+    "cumulative_restored": 70,
+    "still_disrupted": 4822
+  },
+  {
+    "date": "2025-06-04",
+    "cumulative_disrupted": 4900,
+    "cumulative_restored": 70,
+    "still_disrupted": 4830
+  },
+  {
+    "date": "2025-06-05",
+    "cumulative_disrupted": 4921,
+    "cumulative_restored": 70,
+    "still_disrupted": 4851
+  },
+  {
+    "date": "2025-06-06",
+    "cumulative_disrupted": 4958,
+    "cumulative_restored": 70,
+    "still_disrupted": 4888
+  },
+  {
+    "date": "2025-06-08",
+    "cumulative_disrupted": 4959,
+    "cumulative_restored": 70,
+    "still_disrupted": 4889
+  },
+  {
+    "date": "2025-06-09",
+    "cumulative_disrupted": 4973,
+    "cumulative_restored": 70,
+    "still_disrupted": 4903
+  },
+  {
+    "date": "2025-06-10",
+    "cumulative_disrupted": 4987,
+    "cumulative_restored": 70,
+    "still_disrupted": 4917
+  },
+  {
+    "date": "2025-06-11",
+    "cumulative_disrupted": 4999,
+    "cumulative_restored": 70,
+    "still_disrupted": 4929
+  },
+  {
+    "date": "2025-06-12",
+    "cumulative_disrupted": 5021,
+    "cumulative_restored": 70,
+    "still_disrupted": 4951
+  },
+  {
+    "date": "2025-06-13",
+    "cumulative_disrupted": 5084,
+    "cumulative_restored": 70,
+    "still_disrupted": 5014
+  },
+  {
+    "date": "2025-06-14",
+    "cumulative_disrupted": 5085,
+    "cumulative_restored": 70,
+    "still_disrupted": 5015
+  },
+  {
+    "date": "2025-06-15",
+    "cumulative_disrupted": 5112,
+    "cumulative_restored": 70,
+    "still_disrupted": 5042
+  },
+  {
+    "date": "2025-06-16",
+    "cumulative_disrupted": 5120,
+    "cumulative_restored": 70,
+    "still_disrupted": 5050
+  },
+  {
+    "date": "2025-06-17",
+    "cumulative_disrupted": 5127,
+    "cumulative_restored": 73,
+    "still_disrupted": 5054
+  },
+  {
+    "date": "2025-06-18",
+    "cumulative_disrupted": 5127,
+    "cumulative_restored": 109,
+    "still_disrupted": 5018
+  },
+  {
+    "date": "2025-06-24",
+    "cumulative_disrupted": 5149,
+    "cumulative_restored": 152,
+    "still_disrupted": 4997
+  },
+  {
+    "date": "2025-06-27",
+    "cumulative_disrupted": 5150,
+    "cumulative_restored": 152,
+    "still_disrupted": 4998
+  },
+  {
+    "date": "2025-06-30",
+    "cumulative_disrupted": 5176,
+    "cumulative_restored": 576,
+    "still_disrupted": 4600
+  },
+  {
+    "date": "2025-07-01",
+    "cumulative_disrupted": 5177,
+    "cumulative_restored": 591,
+    "still_disrupted": 4586
+  },
+  {
+    "date": "2025-07-03",
+    "cumulative_disrupted": 5177,
+    "cumulative_restored": 620,
+    "still_disrupted": 4557
+  },
+  {
+    "date": "2025-07-09",
+    "cumulative_disrupted": 5178,
+    "cumulative_restored": 620,
+    "still_disrupted": 4558
+  },
+  {
+    "date": "2025-07-11",
+    "cumulative_disrupted": 5179,
+    "cumulative_restored": 794,
+    "still_disrupted": 4385
+  },
+  {
+    "date": "2025-07-14",
+    "cumulative_disrupted": 5179,
+    "cumulative_restored": 896,
+    "still_disrupted": 4283
+  },
+  {
+    "date": "2025-07-18",
+    "cumulative_disrupted": 5179,
+    "cumulative_restored": 1010,
+    "still_disrupted": 4169
+  },
+  {
+    "date": "2025-07-22",
+    "cumulative_disrupted": 5180,
+    "cumulative_restored": 1010,
+    "still_disrupted": 4170
+  },
+  {
+    "date": "2025-07-23",
+    "cumulative_disrupted": 5180,
+    "cumulative_restored": 1050,
+    "still_disrupted": 4130
+  },
+  {
+    "date": "2025-07-24",
+    "cumulative_disrupted": 5181,
+    "cumulative_restored": 1050,
+    "still_disrupted": 4131
+  },
+  {
+    "date": "2025-07-25",
+    "cumulative_disrupted": 5181,
+    "cumulative_restored": 1174,
+    "still_disrupted": 4007
+  },
+  {
+    "date": "2025-07-29",
+    "cumulative_disrupted": 5195,
+    "cumulative_restored": 1175,
+    "still_disrupted": 4020
+  },
+  {
+    "date": "2025-07-30",
+    "cumulative_disrupted": 5195,
+    "cumulative_restored": 1176,
+    "still_disrupted": 4019
+  },
+  {
+    "date": "2025-07-31",
+    "cumulative_disrupted": 5679,
+    "cumulative_restored": 1447,
+    "still_disrupted": 4232
+  },
+  {
+    "date": "2025-08-01",
+    "cumulative_disrupted": 5679,
+    "cumulative_restored": 1508,
+    "still_disrupted": 4171
+  },
+  {
+    "date": "2025-08-04",
+    "cumulative_disrupted": 5680,
+    "cumulative_restored": 1509,
+    "still_disrupted": 4171
+  },
+  {
+    "date": "2025-08-05",
+    "cumulative_disrupted": 5681,
+    "cumulative_restored": 1509,
+    "still_disrupted": 4172
+  },
+  {
+    "date": "2025-08-07",
+    "cumulative_disrupted": 5681,
+    "cumulative_restored": 1577,
+    "still_disrupted": 4104
+  },
+  {
+    "date": "2025-08-08",
+    "cumulative_disrupted": 5681,
+    "cumulative_restored": 1650,
+    "still_disrupted": 4031
+  },
+  {
+    "date": "2025-08-11",
+    "cumulative_disrupted": 5681,
+    "cumulative_restored": 1652,
+    "still_disrupted": 4029
+  },
+  {
+    "date": "2025-08-15",
+    "cumulative_disrupted": 5681,
+    "cumulative_restored": 1659,
+    "still_disrupted": 4022
+  },
+  {
+    "date": "2025-08-18",
+    "cumulative_disrupted": 5682,
+    "cumulative_restored": 1659,
+    "still_disrupted": 4023
+  },
+  {
+    "date": "2025-08-19",
+    "cumulative_disrupted": 5684,
+    "cumulative_restored": 1659,
+    "still_disrupted": 4025
+  },
+  {
+    "date": "2025-08-20",
+    "cumulative_disrupted": 5685,
+    "cumulative_restored": 1659,
+    "still_disrupted": 4026
+  },
+  {
+    "date": "2025-08-22",
+    "cumulative_disrupted": 5686,
+    "cumulative_restored": 1665,
+    "still_disrupted": 4021
+  },
+  {
+    "date": "2025-08-23",
+    "cumulative_disrupted": 5691,
+    "cumulative_restored": 1713,
+    "still_disrupted": 3978
+  },
+  {
+    "date": "2025-08-25",
+    "cumulative_disrupted": 5694,
+    "cumulative_restored": 1726,
+    "still_disrupted": 3968
+  },
+  {
+    "date": "2025-08-26",
+    "cumulative_disrupted": 5695,
+    "cumulative_restored": 1727,
+    "still_disrupted": 3968
+  },
+  {
+    "date": "2025-08-28",
+    "cumulative_disrupted": 5696,
+    "cumulative_restored": 1727,
+    "still_disrupted": 3969
+  },
+  {
+    "date": "2025-08-29",
+    "cumulative_disrupted": 5696,
+    "cumulative_restored": 1733,
+    "still_disrupted": 3963
+  },
+  {
+    "date": "2025-08-31",
+    "cumulative_disrupted": 5696,
+    "cumulative_restored": 2033,
+    "still_disrupted": 3663
+  },
+  {
+    "date": "2025-09-02",
+    "cumulative_disrupted": 5698,
+    "cumulative_restored": 2049,
+    "still_disrupted": 3649
+  },
+  {
+    "date": "2025-09-03",
+    "cumulative_disrupted": 5699,
+    "cumulative_restored": 2052,
+    "still_disrupted": 3647
+  },
+  {
+    "date": "2025-09-04",
+    "cumulative_disrupted": 5699,
+    "cumulative_restored": 2053,
+    "still_disrupted": 3646
+  },
+  {
+    "date": "2025-09-05",
+    "cumulative_disrupted": 5699,
+    "cumulative_restored": 2067,
+    "still_disrupted": 3632
+  },
+  {
+    "date": "2025-09-09",
+    "cumulative_disrupted": 5700,
+    "cumulative_restored": 2067,
+    "still_disrupted": 3633
+  },
+  {
+    "date": "2025-09-12",
+    "cumulative_disrupted": 5700,
+    "cumulative_restored": 2068,
+    "still_disrupted": 3632
+  },
+  {
+    "date": "2025-09-15",
+    "cumulative_disrupted": 5702,
+    "cumulative_restored": 2071,
+    "still_disrupted": 3631
+  },
+  {
+    "date": "2025-09-18",
+    "cumulative_disrupted": 5702,
+    "cumulative_restored": 2600,
+    "still_disrupted": 3102
+  },
+  {
+    "date": "2025-09-19",
+    "cumulative_disrupted": 5703,
+    "cumulative_restored": 2627,
+    "still_disrupted": 3076
+  },
+  {
+    "date": "2025-09-22",
+    "cumulative_disrupted": 5704,
+    "cumulative_restored": 3100,
+    "still_disrupted": 2604
+  },
+  {
+    "date": "2025-09-26",
+    "cumulative_disrupted": 5704,
+    "cumulative_restored": 3134,
+    "still_disrupted": 2570
+  },
+  {
+    "date": "2025-09-29",
+    "cumulative_disrupted": 5705,
+    "cumulative_restored": 3145,
+    "still_disrupted": 2560
+  },
+  {
+    "date": "2025-09-30",
+    "cumulative_disrupted": 5705,
+    "cumulative_restored": 3222,
+    "still_disrupted": 2483
+  },
+  {
+    "date": "2025-10-03",
+    "cumulative_disrupted": 5705,
+    "cumulative_restored": 3226,
+    "still_disrupted": 2479
+  },
+  {
+    "date": "2025-11-07",
+    "cumulative_disrupted": 5705,
+    "cumulative_restored": 3232,
+    "still_disrupted": 2473
+  },
+  {
+    "date": "2025-11-18",
+    "cumulative_disrupted": 5706,
+    "cumulative_restored": 3232,
+    "still_disrupted": 2474
+  },
+  {
+    "date": "2025-11-24",
+    "cumulative_disrupted": 5706,
+    "cumulative_restored": 3233,
+    "still_disrupted": 2473
+  },
+  {
+    "date": "2025-11-28",
+    "cumulative_disrupted": 5706,
+    "cumulative_restored": 3243,
+    "still_disrupted": 2463
+  },
+  {
+    "date": "2025-11-30",
+    "cumulative_disrupted": 5706,
+    "cumulative_restored": 4081,
+    "still_disrupted": 1625
+  },
+  {
+    "date": "2025-12-01",
+    "cumulative_disrupted": 5706,
+    "cumulative_restored": 4092,
+    "still_disrupted": 1614
+  },
+  {
+    "date": "2025-12-02",
+    "cumulative_disrupted": 5707,
+    "cumulative_restored": 4092,
+    "still_disrupted": 1615
+  },
+  {
+    "date": "2025-12-04",
+    "cumulative_disrupted": 5707,
+    "cumulative_restored": 4094,
+    "still_disrupted": 1613
+  },
+  {
+    "date": "2025-12-05",
+    "cumulative_disrupted": 5707,
+    "cumulative_restored": 4107,
+    "still_disrupted": 1600
+  },
+  {
+    "date": "2025-12-08",
+    "cumulative_disrupted": 5707,
+    "cumulative_restored": 4114,
+    "still_disrupted": 1593
+  },
+  {
+    "date": "2025-12-09",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4114,
+    "still_disrupted": 1594
+  },
+  {
+    "date": "2025-12-12",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4118,
+    "still_disrupted": 1590
+  },
+  {
+    "date": "2025-12-15",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4120,
+    "still_disrupted": 1588
+  },
+  {
+    "date": "2025-12-17",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4122,
+    "still_disrupted": 1586
+  },
+  {
+    "date": "2025-12-18",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4131,
+    "still_disrupted": 1577
+  },
+  {
+    "date": "2025-12-19",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4133,
+    "still_disrupted": 1575
+  },
+  {
+    "date": "2025-12-22",
+    "cumulative_disrupted": 5708,
+    "cumulative_restored": 4135,
+    "still_disrupted": 1573
+  },
+  {
+    "date": "2025-12-23",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4135,
+    "still_disrupted": 1574
+  },
+  {
+    "date": "2025-12-29",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4136,
+    "still_disrupted": 1573
+  },
+  {
+    "date": "2026-01-02",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4142,
+    "still_disrupted": 1567
+  },
+  {
+    "date": "2026-01-05",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4144,
+    "still_disrupted": 1565
+  },
+  {
+    "date": "2026-01-08",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4145,
+    "still_disrupted": 1564
+  },
+  {
+    "date": "2026-01-09",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4148,
+    "still_disrupted": 1561
+  },
+  {
+    "date": "2026-01-12",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4149,
+    "still_disrupted": 1560
+  },
+  {
+    "date": "2026-01-13",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4151,
+    "still_disrupted": 1558
+  },
+  {
+    "date": "2026-01-14",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4152,
+    "still_disrupted": 1557
+  },
+  {
+    "date": "2026-01-16",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4153,
+    "still_disrupted": 1556
+  },
+  {
+    "date": "2026-01-21",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4154,
+    "still_disrupted": 1555
+  },
+  {
+    "date": "2026-01-22",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4155,
+    "still_disrupted": 1554
+  },
+  {
+    "date": "2026-01-23",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4156,
+    "still_disrupted": 1553
+  },
+  {
+    "date": "2026-01-25",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4157,
+    "still_disrupted": 1552
+  },
+  {
+    "date": "2026-01-26",
+    "cumulative_disrupted": 5709,
+    "cumulative_restored": 4158,
+    "still_disrupted": 1551
+  },
+  {
+    "date": "2026-01-27",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4160,
+    "still_disrupted": 1550
+  },
+  {
+    "date": "2026-01-28",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4163,
+    "still_disrupted": 1547
+  },
+  {
+    "date": "2026-01-29",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4166,
+    "still_disrupted": 1544
+  },
+  {
+    "date": "2026-01-30",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4171,
+    "still_disrupted": 1539
+  },
+  {
+    "date": "2026-01-31",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4193,
+    "still_disrupted": 1517
+  },
+  {
+    "date": "2026-02-03",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4194,
+    "still_disrupted": 1516
+  },
+  {
+    "date": "2026-02-05",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4196,
+    "still_disrupted": 1514
+  },
+  {
+    "date": "2026-02-06",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4197,
+    "still_disrupted": 1513
+  },
+  {
+    "date": "2026-02-09",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4200,
+    "still_disrupted": 1510
+  },
+  {
+    "date": "2026-02-10",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4203,
+    "still_disrupted": 1507
+  },
+  {
+    "date": "2026-02-11",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4205,
+    "still_disrupted": 1505
+  },
+  {
+    "date": "2026-02-12",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4206,
+    "still_disrupted": 1504
+  },
+  {
+    "date": "2026-02-13",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4211,
+    "still_disrupted": 1499
+  },
+  {
+    "date": "2026-02-16",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4214,
+    "still_disrupted": 1496
+  },
+  {
+    "date": "2026-02-18",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4219,
+    "still_disrupted": 1491
+  },
+  {
+    "date": "2026-02-19",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4221,
+    "still_disrupted": 1489
+  },
+  {
+    "date": "2026-02-20",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4224,
+    "still_disrupted": 1486
+  },
+  {
+    "date": "2026-02-23",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4227,
+    "still_disrupted": 1483
+  },
+  {
+    "date": "2026-02-24",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4230,
+    "still_disrupted": 1480
+  },
+  {
+    "date": "2026-02-25",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4232,
+    "still_disrupted": 1478
+  },
+  {
+    "date": "2026-02-26",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4235,
+    "still_disrupted": 1475
+  },
+  {
+    "date": "2026-02-27",
+    "cumulative_disrupted": 5710,
+    "cumulative_restored": 4236,
+    "still_disrupted": 1474
+  },
+  {
+    "date": "2026-03-02",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4237,
+    "still_disrupted": 1475
+  },
+  {
+    "date": "2026-03-03",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4241,
+    "still_disrupted": 1471
+  },
+  {
+    "date": "2026-03-04",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4245,
+    "still_disrupted": 1467
+  },
+  {
+    "date": "2026-03-05",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4246,
+    "still_disrupted": 1466
+  },
+  {
+    "date": "2026-03-06",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4249,
+    "still_disrupted": 1463
+  },
+  {
+    "date": "2026-03-09",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4250,
+    "still_disrupted": 1462
+  },
+  {
+    "date": "2026-03-10",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4252,
+    "still_disrupted": 1460
+  },
+  {
+    "date": "2026-03-19",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4255,
+    "still_disrupted": 1457
+  },
+  {
+    "date": "2026-03-20",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4260,
+    "still_disrupted": 1452
+  },
+  {
+    "date": "2026-03-23",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4262,
+    "still_disrupted": 1450
+  },
+  {
+    "date": "2026-03-24",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4265,
+    "still_disrupted": 1447
+  },
+  {
+    "date": "2026-03-25",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4268,
+    "still_disrupted": 1444
+  },
+  {
+    "date": "2026-03-26",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4274,
+    "still_disrupted": 1438
+  },
+  {
+    "date": "2026-03-27",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4282,
+    "still_disrupted": 1430
+  },
+  {
+    "date": "2026-03-30",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4284,
+    "still_disrupted": 1428
+  },
+  {
+    "date": "2026-03-31",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4287,
+    "still_disrupted": 1425
+  },
+  {
+    "date": "2026-04-01",
+    "cumulative_disrupted": 5712,
+    "cumulative_restored": 4289,
+    "still_disrupted": 1423
+  },
+  {
+    "date": "2026-04-02",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4301,
+    "still_disrupted": 1412
+  },
+  {
+    "date": "2026-04-03",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4305,
+    "still_disrupted": 1408
+  },
+  {
+    "date": "2026-04-06",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4309,
+    "still_disrupted": 1404
+  },
+  {
+    "date": "2026-04-07",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4318,
+    "still_disrupted": 1395
+  },
+  {
+    "date": "2026-04-08",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4323,
+    "still_disrupted": 1390
+  },
+  {
+    "date": "2026-04-09",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4324,
+    "still_disrupted": 1389
+  },
+  {
+    "date": "2026-04-10",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4328,
+    "still_disrupted": 1385
+  },
+  {
+    "date": "2026-04-13",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4329,
+    "still_disrupted": 1384
+  },
+  {
+    "date": "2026-04-15",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4330,
+    "still_disrupted": 1383
+  },
+  {
+    "date": "2026-04-16",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4331,
+    "still_disrupted": 1382
+  },
+  {
+    "date": "2026-04-17",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4334,
+    "still_disrupted": 1379
+  },
+  {
+    "date": "2026-04-21",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4339,
+    "still_disrupted": 1374
+  },
+  {
+    "date": "2026-04-22",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4340,
+    "still_disrupted": 1373
+  },
+  {
+    "date": "2026-04-24",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4344,
+    "still_disrupted": 1369
+  },
+  {
+    "date": "2026-04-27",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4358,
+    "still_disrupted": 1355
+  },
+  {
+    "date": "2026-04-28",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4368,
+    "still_disrupted": 1345
+  },
+  {
+    "date": "2026-04-29",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4378,
+    "still_disrupted": 1335
+  },
+  {
+    "date": "2026-04-30",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4379,
+    "still_disrupted": 1334
+  },
+  {
+    "date": "2026-05-01",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4384,
+    "still_disrupted": 1329
+  },
+  {
+    "date": "2026-05-04",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4390,
+    "still_disrupted": 1323
+  },
+  {
+    "date": "2026-05-05",
+    "cumulative_disrupted": 5713,
+    "cumulative_restored": 4393,
+    "still_disrupted": 1320
+  },
+  {
+    "date": "2026-05-06",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4395,
+    "still_disrupted": 1319
+  },
+  {
+    "date": "2026-05-07",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4403,
+    "still_disrupted": 1311
+  },
+  {
+    "date": "2026-05-08",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4406,
+    "still_disrupted": 1308
+  },
+  {
+    "date": "2026-05-11",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4413,
+    "still_disrupted": 1301
+  },
+  {
+    "date": "2026-05-12",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4419,
+    "still_disrupted": 1295
+  },
+  {
+    "date": "2026-05-13",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4423,
+    "still_disrupted": 1291
+  },
+  {
+    "date": "2026-05-14",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4424,
+    "still_disrupted": 1290
+  },
+  {
+    "date": "2026-05-15",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4426,
+    "still_disrupted": 1288
+  },
+  {
+    "date": "2026-05-18",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4429,
+    "still_disrupted": 1285
+  },
+  {
+    "date": "2026-05-19",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4437,
+    "still_disrupted": 1277
+  },
+  {
+    "date": "2026-05-20",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4439,
+    "still_disrupted": 1275
+  },
+  {
+    "date": "2026-05-21",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4440,
+    "still_disrupted": 1274
+  },
+  {
+    "date": "2026-05-22",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4445,
+    "still_disrupted": 1269
+  },
+  {
+    "date": "2026-05-25",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4451,
+    "still_disrupted": 1263
+  },
+  {
+    "date": "2026-05-26",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4455,
+    "still_disrupted": 1259
+  },
+  {
+    "date": "2026-05-27",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4457,
+    "still_disrupted": 1257
+  },
+  {
+    "date": "2026-05-28",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4461,
+    "still_disrupted": 1253
+  },
+  {
+    "date": "2026-05-29",
+    "cumulative_disrupted": 5714,
+    "cumulative_restored": 4465,
+    "still_disrupted": 1249
+  },
+  {
+    "date": "2026-05-31",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4465,
+    "still_disrupted": 1250
+  },
+  {
+    "date": "2026-06-01",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4471,
+    "still_disrupted": 1244
+  },
+  {
+    "date": "2026-06-02",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4472,
+    "still_disrupted": 1243
+  },
+  {
+    "date": "2026-06-03",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4476,
+    "still_disrupted": 1239
+  },
+  {
+    "date": "2026-06-05",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4480,
+    "still_disrupted": 1235
+  },
+  {
+    "date": "2026-06-08",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4483,
+    "still_disrupted": 1232
+  },
+  {
+    "date": "2026-06-09",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4489,
+    "still_disrupted": 1226
+  },
+  {
+    "date": "2026-06-10",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4492,
+    "still_disrupted": 1223
+  },
+  {
+    "date": "2026-06-11",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4496,
+    "still_disrupted": 1219
+  },
+  {
+    "date": "2026-06-12",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4502,
+    "still_disrupted": 1213
+  },
+  {
+    "date": "2026-06-15",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4504,
+    "still_disrupted": 1211
+  },
+  {
+    "date": "2026-06-16",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4508,
+    "still_disrupted": 1207
+  },
+  {
+    "date": "2026-06-18",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4514,
+    "still_disrupted": 1201
+  },
+  {
+    "date": "2026-06-19",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4518,
+    "still_disrupted": 1197
+  },
+  {
+    "date": "2026-06-23",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4520,
+    "still_disrupted": 1195
+  },
+  {
+    "date": "2026-06-24",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4522,
+    "still_disrupted": 1193
+  },
+  {
+    "date": "2026-06-25",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4525,
+    "still_disrupted": 1190
+  },
+  {
+    "date": "2026-06-26",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4530,
+    "still_disrupted": 1185
+  },
+  {
+    "date": "2026-06-30",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4533,
+    "still_disrupted": 1182
+  },
+  {
+    "date": "2026-07-01",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4535,
+    "still_disrupted": 1180
+  },
+  {
+    "date": "2026-07-02",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4537,
+    "still_disrupted": 1178
+  },
+  {
+    "date": "2026-07-03",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4538,
+    "still_disrupted": 1177
+  },
+  {
+    "date": "2026-07-06",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4543,
+    "still_disrupted": 1172
+  },
+  {
+    "date": "2026-07-07",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4552,
+    "still_disrupted": 1163
+  },
+  {
+    "date": "2026-07-09",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4555,
+    "still_disrupted": 1160
+  },
+  {
+    "date": "2026-07-10",
+    "cumulative_disrupted": 5715,
+    "cumulative_restored": 4558,
+    "still_disrupted": 1157
+  },
+  {
+    "date": "2026-07-11",
+    "cumulative_disrupted": 5732,
+    "cumulative_restored": 4606,
+    "still_disrupted": 1126
+  },
+  {
+    "date": "2026-07-14",
+    "cumulative_disrupted": 5732,
+    "cumulative_restored": 4612,
+    "still_disrupted": 1120
+  },
+  {
+    "date": "2026-07-15",
+    "cumulative_disrupted": 5732,
+    "cumulative_restored": 4613,
+    "still_disrupted": 1119
+  },
+  {
+    "date": "2026-07-16",
+    "cumulative_disrupted": 5732,
+    "cumulative_restored": 4615,
+    "still_disrupted": 1117
+  },
+  {
+    "date": "2026-07-20",
+    "cumulative_disrupted": 5733,
+    "cumulative_restored": 4617,
+    "still_disrupted": 1116
+  },
+  {
+    "date": "2026-07-21",
+    "cumulative_disrupted": 5733,
+    "cumulative_restored": 4619,
+    "still_disrupted": 1114
+  },
+  {
+    "date": "2026-07-22",
+    "cumulative_disrupted": 5733,
+    "cumulative_restored": 4623,
+    "still_disrupted": 1110
+  },
+  {
+    "date": "2026-07-23",
+    "cumulative_disrupted": 5733,
+    "cumulative_restored": 4626,
+    "still_disrupted": 1107
+  },
+  {
+    "date": "2026-07-27",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4628,
+    "still_disrupted": 1106
+  },
+  {
+    "date": "2026-07-28",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4630,
+    "still_disrupted": 1104
+  },
+  {
+    "date": "2026-07-29",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4632,
+    "still_disrupted": 1102
+  },
+  {
+    "date": "2026-07-30",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4633,
+    "still_disrupted": 1101
+  },
+  {
+    "date": "2026-07-31",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4634,
+    "still_disrupted": 1100
+  },
+  {
+    "date": "2026-08-03",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4636,
+    "still_disrupted": 1098
+  },
+  {
+    "date": "2026-08-04",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4641,
+    "still_disrupted": 1093
+  },
+  {
+    "date": "2026-08-05",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4642,
+    "still_disrupted": 1092
+  },
+  {
+    "date": "2026-08-06",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4643,
+    "still_disrupted": 1091
+  },
+  {
+    "date": "2026-08-07",
+    "cumulative_disrupted": 5734,
+    "cumulative_restored": 4644,
+    "still_disrupted": 1090
+  },
+  {
+    "date": "2026-08-10",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4645,
+    "still_disrupted": 1091
+  },
+  {
+    "date": "2026-08-11",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4647,
+    "still_disrupted": 1089
+  },
+  {
+    "date": "2026-08-14",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4652,
+    "still_disrupted": 1084
+  },
+  {
+    "date": "2026-08-17",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4653,
+    "still_disrupted": 1083
+  },
+  {
+    "date": "2026-08-18",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4656,
+    "still_disrupted": 1080
+  },
+  {
+    "date": "2026-08-21",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4658,
+    "still_disrupted": 1078
+  },
+  {
+    "date": "2026-08-24",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4659,
+    "still_disrupted": 1077
+  },
+  {
+    "date": "2026-08-25",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4661,
+    "still_disrupted": 1075
+  },
+  {
+    "date": "2026-08-26",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4662,
+    "still_disrupted": 1074
+  },
+  {
+    "date": "2026-08-28",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4666,
+    "still_disrupted": 1070
+  },
+  {
+    "date": "2026-09-01",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4671,
+    "still_disrupted": 1065
+  },
+  {
+    "date": "2026-09-04",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4674,
+    "still_disrupted": 1062
+  },
+  {
+    "date": "2026-09-07",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4676,
+    "still_disrupted": 1060
+  },
+  {
+    "date": "2026-09-08",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4677,
+    "still_disrupted": 1059
+  },
+  {
+    "date": "2026-09-09",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4679,
+    "still_disrupted": 1057
+  },
+  {
+    "date": "2026-09-10",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4680,
+    "still_disrupted": 1056
+  },
+  {
+    "date": "2026-09-11",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4681,
+    "still_disrupted": 1055
+  },
+  {
+    "date": "2026-09-14",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4682,
+    "still_disrupted": 1054
+  },
+  {
+    "date": "2026-09-17",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4687,
+    "still_disrupted": 1049
+  },
+  {
+    "date": "2026-09-18",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4688,
+    "still_disrupted": 1048
+  },
+  {
+    "date": "2026-09-19",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4690,
+    "still_disrupted": 1046
+  },
+  {
+    "date": "2026-09-21",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4691,
+    "still_disrupted": 1045
+  },
+  {
+    "date": "2026-09-23",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4693,
+    "still_disrupted": 1043
+  },
+  {
+    "date": "2026-11-02",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4694,
+    "still_disrupted": 1042
+  },
+  {
+    "date": "2026-11-03",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4695,
+    "still_disrupted": 1041
+  },
+  {
+    "date": "2026-11-05",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4696,
+    "still_disrupted": 1040
+  },
+  {
+    "date": "2026-11-13",
+    "cumulative_disrupted": 5736,
+    "cumulative_restored": 4697,
+    "still_disrupted": 1039
+  }
+]
