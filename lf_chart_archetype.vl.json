@@ -28,7 +28,7 @@
       }
     },
     {
-      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 12, "fontWeight": "bold", "font": "Tinos, serif", "color": "#1A1A1A"},
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 12, "font": "Tinos, serif", "color": "#1A1A1A"},
       "encoding": {
         "y": {"field": "archetype", "type": "nominal", "sort": "-x"},
         "x": {"field": "total_disrupted", "type": "quantitative"},
