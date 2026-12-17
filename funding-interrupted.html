@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌳</text></svg>">
-    <title>Funding Interrupted: Tracking US Federal Funding Cuts Since 2025</title>
+    <title>Funding Interrupted: Tracking Federal Funding Cuts Since 2025</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
@@ -15,210 +15,68 @@
 
     <style>
         :root {
-            --paper: #F2F0E6;
-            --ink: #2B2A24;
-            --primary: #3D5A45;
-            --primary-light: #6B8E5A;
-            --blue: #3E5C6B;
-            --earth: #A8763E;
-            --grey: #6B6459;
-            --line: #D4CDB8;
+            --bg: #F7F7F8;
+            --ink: #1A1A1A;
+            --navy: #1F3A52;
+            --orange: #2E7D6B;
+            --grey: #6B6B6B;
+            --line: #E2E2E4;
         }
 
         * { box-sizing: border-box; }
 
         body {
-            font-family: 'Tinos', serif;
-            background-color: var(--paper);
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
             color: var(--ink);
             margin: 0;
             padding: 0;
-            line-height: 1.65;
+            line-height: 1.6;
         }
 
         header {
-            max-width: 920px;
+            max-width: 900px;
             margin: 0 auto;
-            padding: 32px 24px 16px 24px;
+            padding: 32px 24px 0 24px;
             text-align: center;
-            border-bottom: 2px solid var(--ink);
         }
 
         header .site-name {
-            font-family: 'Inter', sans-serif;
-            font-size: 1rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--grey);
+            font-family: 'Tinos', serif;
+            font-size: 1.3rem;
+            color: var(--ink);
             margin-bottom: 8px;
         }
 
         header nav a {
-            color: var(--primary);
+            color: var(--orange);
             text-decoration: none;
-            margin: 0 12px;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
+            margin: 0 10px;
+            font-size: 0.95rem;
         }
 
         main {
-            max-width: 920px;
+            max-width: 900px;
             margin: 0 auto;
             padding: 0 24px 100px 24px;
-        }
-
-        .stamp-block {
-            text-align: center;
-            margin: 56px 0 48px 0;
-        }
-
-        .stamp {
-            display: inline-block;
-            border: 4px solid var(--primary);
-            color: var(--primary);
-            font-family: 'Courier Prime', monospace;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
-            font-size: 0.95rem;
-            padding: 8px 20px;
-            transform: rotate(-3deg);
-            margin-bottom: 24px;
         }
 
         h1 {
             font-family: 'Tinos', serif;
             font-weight: 700;
-            font-size: 2.8rem;
+            font-size: 3rem;
             line-height: 1.15;
-            margin: 0 0 18px 0;
+            margin: 48px 0 8px 0;
         }
 
         .subtitle {
-            font-family: 'Inter', sans-serif;
-            font-size: 1.1rem;
-            color: var(--grey);
-            max-width: 640px;
-            margin: 0 auto;
-        }
-
-        .lede {
             font-size: 1.2rem;
-            margin: 40px 0;
-            padding: 0 0 0 20px;
-            border-left: 4px solid var(--primary);
-        }
-
-        .act-divider {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-            margin: 72px 0 28px 0;
-        }
-
-        .act-divider .act-num {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            color: var(--primary);
-            border: 1px solid var(--primary);
-            padding: 4px 10px;
-            white-space: nowrap;
-        }
-
-        .act-divider .rule {
-            flex: 1;
-            height: 1px;
-            background: var(--line);
-        }
-
-        .part-divider {
-            margin: 96px 0 0 0;
-            padding-top: 32px;
-            border-top: 3px double var(--ink);
-            text-align: center;
-        }
-
-        .part-divider .part-label {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
-            text-transform: uppercase;
-            letter-spacing: 0.15em;
             color: var(--grey);
-        }
-
-        h2 {
-            font-family: 'Tinos', serif;
-            font-weight: 700;
-            font-size: 1.9rem;
-            margin: 0 0 24px 0;
-        }
-
-        .chart-block {
-            margin-top: 48px;
-        }
-
-        .chart-block p {
-            font-size: 1.08rem;
-        }
-
-        .chart-block figure {
-            margin: 24px 0 0 0;
-            width: 100%;
-            background: #FFFFFF;
-            border: 1px solid var(--line);
-            padding: 16px;
-        }
-
-        .big-fact {
-            display: flex;
-            align-items: baseline;
-            gap: 18px;
-            margin: 0 0 24px 0;
-        }
-
-        .big-fact .number {
-            font-family: 'Tinos', serif;
-            font-weight: 700;
-            font-size: 3.6rem;
-            color: var(--primary);
-            line-height: 1;
-        }
-
-        .big-fact .label {
-            font-size: 1.05rem;
-            color: var(--ink);
-        }
-
-        details {
-            margin-top: 14px;
-            background: #EFE9DB;
-            border: 1px solid var(--line);
-            padding: 12px 18px;
-        }
-
-        details summary {
-            cursor: pointer;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            color: var(--grey);
-        }
-
-        details p {
-            font-size: 0.95rem;
-            margin-top: 8px;
-            margin-bottom: 0;
-        }
-
-        .source-note {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
-            color: var(--grey);
+            margin: 0 0 32px 0;
         }
 
         .narrative-photo {
-            margin: 32px 0;
+            margin: 0 0 40px 0;
         }
 
         .narrative-photo img {
@@ -228,21 +86,96 @@
         }
 
         .narrative-photo .photo-caption {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
+            font-style: italic;
             color: var(--grey);
-            margin-top: 8px;
+            margin-top: 10px;
+        }
+
+        .lede {
+            font-size: 1.15rem;
+            margin: 0 0 56px 0;
+        }
+
+        h2 {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            margin: 64px 0 16px 0;
+        }
+
+        .section-body > p {
+            margin: 0 0 24px 0;
+            font-size: 1.05rem;
+        }
+
+        .chart-title {
+            font-family: 'Tinos', serif;
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin: 32px 0 2px 0;
+        }
+
+        .chart-subtitle {
+            font-size: 0.9rem;
+            color: var(--grey);
+            margin: 0 0 16px 0;
+        }
+
+        .chart-block figure {
+            margin: 0;
+            width: 100%;
+        }
+
+        .big-fact {
+            display: flex;
+            align-items: baseline;
+            gap: 16px;
+            margin: 0 0 20px 0;
+        }
+
+        .big-fact .number {
+            font-family: 'Tinos', serif;
+            font-weight: 700;
+            font-size: 3.2rem;
+            color: var(--navy);
+            line-height: 1;
+        }
+
+        .big-fact .label {
+            font-size: 1rem;
+            color: var(--ink);
+        }
+
+        details {
+            margin-top: 16px;
+            background: #EFEFF1;
+            border-radius: 4px;
+            padding: 14px 18px;
+        }
+
+        details summary {
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--grey);
+        }
+
+        details p {
+            font-size: 0.92rem;
+            margin-top: 10px;
+            margin-bottom: 0;
         }
 
         footer {
-            max-width: 920px;
+            max-width: 900px;
             margin: 0 auto;
-            padding: 32px 24px;
-            border-top: 2px solid var(--ink);
-            font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
+            padding: 40px 24px;
+            border-top: 1px solid var(--line);
+            font-size: 0.85rem;
             color: var(--grey);
             text-align: center;
+            margin-top: 40px;
         }
     </style>
 </head>
@@ -250,21 +183,18 @@
 <body>
 
     <header>
-        <div class="site-name">Shelby Sorrells — PP434</div>
+        <div class="site-name">Shelby Sorrells</div>
         <nav>
             <a href="index.html">Portfolio</a>
-         
+            <a href="https://www.linkedin.com/in/shelby-sorrells/">LinkedIn</a>
             <a href="https://www.github.com/shelbysorrells">GitHub</a>
         </nav>
     </header>
 
     <main>
 
-        <div class="stamp-block">
-            <div class="stamp">Disrupted</div>
-            <h1>Funding Interrupted</h1>
-            <p class="subtitle">A tracker of the federal funding the Trump administration has cut, frozen, or slowed since January 2025, and the real damage it has caused</p>
-        </div>
+        <h1>Funding Interrupted</h1>
+        <p class="subtitle">A tracker of the federal funding the Trump administration has cut, frozen, or slowed since January 2025, and the real damage it has caused</p>
 
         <div class="narrative-photo">
             <img src="stand-up-for-science-seattle.jpg" alt="Crowd at the Stand Up for Science rally in Seattle, March 2025, holding signs supporting federal research funding">
@@ -279,13 +209,8 @@
             documented damage directly, by state, by sector, or by keyword.
         </p>
 
-        <div class="act-divider">
-            <span class="act-num" style="color: #3D5A45; border-color: #3D5A45;">I. The Scale</span>
-            <span class="rule"></span>
-        </div>
         <h2>How much is actually gone?</h2>
-
-        <div class="chart-block">
+        <div class="section-body">
             <div class="big-fact">
                 <span class="number">$145.2B</span>
                 <span class="label">in federal funding disrupted since January 2025.</span>
@@ -295,6 +220,10 @@
                 roughly $31.7 billion disrupted each, followed by Disaster
                 Relief ($24.7 billion) and Environment ($19.6 billion).
             </p>
+        </div>
+        <div class="chart-title">Disrupted Funding by Sector</div>
+        <div class="chart-subtitle">Total federal funding disrupted, by sector</div>
+        <div class="chart-block">
             <figure id="chartLocation1"></figure>
             <details>
                 <summary>Notes for replication</summary>
@@ -302,19 +231,18 @@
             </details>
         </div>
 
-        <div class="act-divider">
-            <span class="act-num" style="color: #3E5C6B; border-color: #3E5C6B;">II. Where It Hit</span>
-            <span class="rule"></span>
-        </div>
         <h2>No state was spared</h2>
-
-        <div class="chart-block">
+        <div class="section-body">
             <p>
                 California, Texas, and New York carry the largest totals,
                 though that reflects population and program density as much
                 as anything else. Every state and territory has lost
                 something.
             </p>
+        </div>
+        <div class="chart-title">Disrupted Funding by State</div>
+        <div class="chart-subtitle">Total federal funding disrupted since January 2025</div>
+        <div class="chart-block">
             <figure id="chartLocation2"></figure>
             <details>
                 <summary>Notes for replication</summary>
@@ -322,13 +250,8 @@
             </details>
         </div>
 
-        <div class="act-divider">
-            <span class="act-num" style="color: #A8763E; border-color: #A8763E;">III. How It Happened</span>
-            <span class="rule"></span>
-        </div>
         <h2>Cut, frozen, or just... slowed</h2>
-
-        <div class="chart-block">
+        <div class="section-body">
             <p>
                 Most of the money, $96.3 billion, was never formally canceled
                 at all. It was simply slowed to a trickle, with fewer new
@@ -336,6 +259,10 @@
                 category that's easy for agencies to deny and hard for
                 anyone to challenge in court.
             </p>
+        </div>
+        <div class="chart-title">How the Money Was Disrupted</div>
+        <div class="chart-subtitle">Total disrupted funding, by type of disruption</div>
+        <div class="chart-block">
             <figure id="chartLocation3"></figure>
             <details>
                 <summary>Notes for replication</summary>
@@ -343,18 +270,17 @@
             </details>
         </div>
 
-        <div class="act-divider">
-            <span class="act-num" style="color: #6B8E5A; border-color: #6B8E5A;">IV. Look It Up</span>
-            <span class="rule"></span>
-        </div>
         <h2>Search the damage yourself</h2>
-
-        <div class="chart-block">
+        <div class="section-body">
             <p>
                 2,408 documented funding disruptions, each with its own
-                description, litigation status, and press coverage. Search
-                by your state, a sector you care about, or any keyword.
+                description, litigation status, and press coverage. Type a
+                state, a sector, or any keyword below, up to the first 40
+                matches will show.
             </p>
+        </div>
+        <div class="chart-title">Search Every Documented Funding Disruption</div>
+        <div class="chart-block">
             <figure id="chartLocation4"></figure>
             <details>
                 <summary>Notes for replication</summary>
