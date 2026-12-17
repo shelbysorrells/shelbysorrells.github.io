@@ -138,11 +138,11 @@
         }
 
         .chart-pair .map-col {
-            flex: 1.4 1 420px;
+            flex: 2 1 480px;
         }
 
         .chart-pair .sector-col {
-            flex: 1 1 360px;
+            flex: 1 1 320px;
         }
 
         .big-fact {
@@ -212,7 +212,7 @@
     <main>
 
         <h1>Funding Interrupted</h1>
-        <p class="subtitle">A tracker of the federal funding the Trump administration has cut, frozen, or slowed since January 2025, and the real damage it has caused</p>
+        <p class="subtitle">A tracker of the federal funding the Trump administration has cut, frozen, or slowed since January 2025/p>
 
         <div class="narrative-photo">
             <img src="stand-up-for-science-seattle.jpg" alt="Crowd at the Stand Up for Science rally in Seattle, March 2025, holding signs supporting federal research funding">
@@ -227,7 +227,7 @@
             documented damage directly, by state, by sector, or by keyword.
         </p>
 
-        <h2>How much is actually gone?</h2>
+        <h2>How much is gone?</h2>
         <div class="section-body">
             <div class="big-fact">
                 <span class="number">$145.2B</span>
@@ -372,8 +372,7 @@
     embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_search.vl.json");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json");
 
-    // Map and state-sector chart are linked: picking a state in the
-    // dropdown also highlights it on the map, via a shared signal.
+ 
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
