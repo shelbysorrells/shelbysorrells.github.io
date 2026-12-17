@@ -15,7 +15,7 @@
     }
   ],
   "data": {
-    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json?v=5"
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json?v=6"
   },
   "transform": [
     {
@@ -62,11 +62,12 @@
       }
     },
     {
-      "mark": {"type": "text", "align": "left", "dx": 10, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
+      "mark": {"type": "text", "align": "left", "dx": 10, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A", "cursor": "pointer"},
       "encoding": {
         "y": {"field": "rank", "type": "ordinal", "sort": "ascending", "scale": {"rangeStep": 20}},
         "x": {"value": 5},
         "text": {"field": "display", "type": "nominal"},
+        "href": {"field": "link", "type": "nominal"},
         "tooltip": [
           {"field": "impact", "type": "nominal", "title": "Impact"},
           {"field": "state", "type": "nominal", "title": "State"},
