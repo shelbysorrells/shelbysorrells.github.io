@@ -238,7 +238,8 @@
         "fields": [
           "total_disrupted",
           "total_expected",
-          "impacts"
+          "impacts",
+          "disruption_rate_pct"
         ]
       }
     }
@@ -253,14 +254,14 @@
   },
   "encoding": {
     "color": {
-      "field": "total_disrupted",
+      "field": "disruption_rate_pct",
       "type": "quantitative",
       "scale": {
         "scheme": "blues"
       },
       "legend": {
-        "title": "$ disrupted",
-        "format": "$.2s"
+        "title": "% of expected funding disrupted",
+        "format": ".0f"
       }
     },
     "tooltip": [
@@ -268,6 +269,12 @@
         "field": "state",
         "type": "nominal",
         "title": "State"
+      },
+      {
+        "field": "disruption_rate_pct",
+        "type": "quantitative",
+        "title": "% disrupted",
+        "format": ".1f"
       },
       {
         "field": "total_disrupted",
