@@ -287,6 +287,23 @@
             <p>Rate = total disrupted ÷ total expected funding, per state, from the Lost Funds dataset. Where only a national funding level exists, Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors (population, highway miles, etc.). Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights it on the map, via a shared signal between the two charts.</p>
         </details>
 
+        <div class="section-body" style="margin-top: 32px;">
+            <p>
+                The five U.S. territories don't appear on the map above,
+                standard US map shapes don't include them, but they carry
+                the highest disruption rates in this entire dataset.
+            </p>
+        </div>
+        <div class="chart-title">Disrupted Funding by Territory</div>
+        <div class="chart-subtitle">Share of each territory's expected federal funding that was disrupted</div>
+        <div class="chart-block">
+            <figure id="chartLocation7"></figure>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>Same rate calculation as the state map (disrupted ÷ expected), limited to the five populated U.S. territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
+            </details>
+        </div>
+
         <h2>Cut, frozen, or just... slowed</h2>
         <div class="section-body">
             <p>
@@ -333,7 +350,8 @@
                 description, litigation status, and press coverage. Type a
                 state, a sector, or any keyword below, up to the first 40
                 matches will show. Click any result to read the original
-                coverage.
+                coverage, or click a type in the legend below to isolate
+                just that kind of disruption.
             </p>
         </div>
         <div class="chart-title">Search Every Documented Funding Disruption</div>
@@ -372,12 +390,12 @@
     }
 
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
+    embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json");
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_archetype.vl.json");
-    embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_search.vl.json?v=2");
+    embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_search.vl.json?v=3");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=2");
 
-    // Map and state-sector chart are linked: picking a state in the
-    // dropdown also highlights it on the map, via a shared signal.
+   
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json?v=2"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
