@@ -1,0 +1,89 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 780,
+  "background": "transparent",
+  "params": [
+    {
+      "name": "search_text",
+      "value": "Health",
+      "bind": {
+        "input": "text",
+        "name": "Search: ",
+        "placeholder": "e.g. California, Head Start, disaster relief..."
+      }
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json?v=6"
+  },
+  "transform": [
+    {
+      "filter": "search_text != '' && (test(regexp(search_text, 'i'), datum.state) || test(regexp(search_text, 'i'), datum.sector) || test(regexp(search_text, 'i'), datum.impact) || test(regexp(search_text, 'i'), datum.recipients))"
+    },
+    {
+      "joinaggregate": [{"op": "count", "as": "total_matches"}]
+    },
+    {
+      "window": [{"op": "rank", "as": "rank"}],
+      "sort": [{"field": "disrupted", "order": "descending"}]
+    },
+    {
+      "calculate": "datum.total_matches <= 40 ? 'Showing all ' + datum.total_matches + ' matches' : 'Showing the top 40 of ' + datum.total_matches + ' matches'",
+      "as": "count_label"
+    },
+    {
+      "filter": "datum.rank <= 40"
+    }
+  ],
+  "layer": [
+    {
+      "transform": [{"filter": "datum.rank == 1"}],
+      "mark": {"type": "text", "align": "left", "fontSize": 11, "fontStyle": "italic", "font": "Inter, sans-serif", "color": "#6B6B6B"},
+      "encoding": {
+        "y": {"value": -8},
+        "x": {"value": 0},
+        "text": {"field": "count_label", "type": "nominal"}
+      }
+    },
+    {
+      "mark": {"type": "point", "shape": "circle", "size": 40, "filled": true},
+      "encoding": {
+        "y": {"field": "rank", "type": "ordinal", "title": null, "axis": null, "sort": "ascending", "scale": {"rangeStep": 20}},
+        "x": {"value": 0},
+        "color": {
+          "field": "archetype", "type": "nominal",
+          "scale": {
+            "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
+            "range": ["#2E7D6B", "#1F3A52", "#6B6B6B"]
+          },
+          "legend": {"title": "Disruption type", "orient": "bottom", "direction": "horizontal", "columns": 3}
+        }
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 10, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A", "cursor": "pointer"},
+      "encoding": {
+        "y": {"field": "rank", "type": "ordinal", "sort": "ascending", "scale": {"rangeStep": 20}},
+        "x": {"value": 5},
+        "text": {"field": "display", "type": "nominal"},
+        "href": {"field": "link", "type": "nominal"},
+        "tooltip": [
+          {"field": "impact", "type": "nominal", "title": "Impact"},
+          {"field": "state", "type": "nominal", "title": "State"},
+          {"field": "sector", "type": "nominal", "title": "Sector"},
+          {"field": "disrupted", "type": "quantitative", "title": "$ Disrupted", "format": "$,.0f"},
+          {"field": "archetype", "type": "nominal", "title": "Type"},
+          {"field": "recipients", "type": "nominal", "title": "Affects"},
+          {"field": "litigation", "type": "nominal", "title": "Litigation"},
+          {"field": "source", "type": "nominal", "title": "Reported by"}
+        ]
+      }
+    }
+  ],
+  "resolve": {"scale": {"y": "shared"}},
+  "config": {
+    "font": "Inter, sans-serif",
+    "view": {"stroke": null}
+  }
+}
