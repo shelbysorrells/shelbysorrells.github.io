@@ -296,7 +296,7 @@
                 </div>
                 <div id="territoriesView" style="display: none;">
                     <div class="chart-title">Disrupted Funding by Territory</div>
-                    <div class="chart-subtitle">Share of each territory's expected federal funding that was disrupted. Standard US map shapes don't include territories, so they're shown here instead.</div>
+                    <div class="chart-subtitle">Each territory by disruption rate (x-axis) and total dollars disrupted (y-axis). Standard US map shapes don't include territories, so they're shown here instead.</div>
                     <div class="chart-block">
                         <figure id="chartLocation7"></figure>
                     </div>
@@ -425,7 +425,8 @@
     embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_search.vl.json?v=3");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=2");
 
-
+    // Map and state-sector chart are linked: picking a state in the
+    // dropdown also highlights it on the map, via a shared signal.
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json?v=2"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
