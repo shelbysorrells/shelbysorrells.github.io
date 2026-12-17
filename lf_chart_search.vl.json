@@ -12,6 +12,11 @@
         "name": "Search: ",
         "placeholder": "e.g. California, Head Start, disaster relief..."
       }
+    },
+    {
+      "name": "archetype_select",
+      "select": {"type": "point", "fields": ["archetype"]},
+      "bind": "legend"
     }
   ],
   "data": {
@@ -58,6 +63,10 @@
             "range": ["#2E7D6B", "#1F3A52", "#6B6B6B"]
           },
           "legend": {"title": "Disruption type", "orient": "bottom", "direction": "horizontal", "columns": 3}
+        },
+        "opacity": {
+          "condition": {"param": "archetype_select", "value": 1},
+          "value": 0.15
         }
       }
     },
@@ -68,6 +77,10 @@
         "x": {"value": 5},
         "text": {"field": "display", "type": "nominal"},
         "href": {"field": "link", "type": "nominal"},
+        "opacity": {
+          "condition": {"param": "archetype_select", "value": 1},
+          "value": 0.15
+        },
         "tooltip": [
           {"field": "impact", "type": "nominal", "title": "Impact"},
           {"field": "state", "type": "nominal", "title": "State"},
