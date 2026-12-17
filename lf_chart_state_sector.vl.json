@@ -1,0 +1,50 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 320,
+  "background": "transparent",
+  "params": [
+    {
+      "name": "state_select",
+      "value": "CA",
+      "bind": {
+        "input": "select",
+        "options": ["AL","AK","AZ","AR","CA","CO","CT","DE","DC","FL","GA","HI","ID","IL","IN","IA","KS","KY","LA","ME","MD","MA","MI","MN","MS","MO","MT","NE","NV","NH","NJ","NM","NY","NC","ND","OH","OK","OR","PA","PR","RI","SC","SD","TN","TX","UT","VT","VA","WA","WV","WI","WY"],
+        "name": "Select a state: "
+      }
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json"
+  },
+  "transform": [
+    {"filter": "datum.state == state_select"},
+    {"filter": "datum.total_disrupted > 0"}
+  ],
+  "layer": [
+    {
+      "mark": {"type": "bar", "color": "#1F3A52", "cornerRadiusEnd": 3},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": "-x"},
+        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
+        "tooltip": [
+          {"field": "sector", "type": "nominal", "title": "Sector"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "sort": "-x"},
+        "x": {"field": "total_disrupted", "type": "quantitative"},
+        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "view": {"stroke": null}
+  }
+}
