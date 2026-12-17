@@ -1,31 +1,22 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "title": {
-    "text": "How the Money Was Cut Off",
-    "subtitle": "Total disrupted funding, by type of disruption",
-    "font": "Tinos, serif",
-    "fontSize": 16,
-    "subtitleFontSize": 12,
-    "color": "#2B2A24",
-    "subtitleColor": "#6B6459"
-  },
   "width": "container",
-  "height": 220,
-  "background": "#FFFFFF",
+  "height": 180,
+  "background": "transparent",
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_archetype.json"
   },
   "layer": [
     {
-      "mark": {"type": "bar", "cornerRadiusEnd": 3},
+      "mark": {"type": "bar"},
       "encoding": {
         "y": {"field": "archetype", "type": "nominal", "title": null, "sort": "-x"},
-        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)"},
+        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
         "color": {
           "field": "archetype", "type": "nominal",
           "scale": {
             "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
-            "range": ["#A8763E", "#3D5A45", "#3E5C6B"]
+            "range": ["#D97A4D", "#1F3A52", "#6B6B6B"]
           },
           "legend": null
         },
@@ -37,7 +28,7 @@
       }
     },
     {
-      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 12, "fontWeight": "bold", "font": "Tinos, serif", "color": "#2B2A24"},
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 12, "fontWeight": "bold", "font": "Tinos, serif", "color": "#1A1A1A"},
       "encoding": {
         "y": {"field": "archetype", "type": "nominal", "sort": "-x"},
         "x": {"field": "total_disrupted", "type": "quantitative"},
@@ -47,7 +38,7 @@
   ],
   "config": {
     "font": "Inter, sans-serif",
-    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#D4CDB8", "tickColor": "#D4CDB8", "gridColor": "#EFE9DB"},
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
     "view": {"stroke": null}
   }
 }
