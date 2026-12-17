@@ -15,7 +15,7 @@
         "color": {
           "field": "status", "type": "nominal",
           "scale": {
-            "domain": ["No known litigation", "permanently restored", "temporarily lost", "temporarily restored", "in litigation", "restored outside of litigation", "permanently lost"],
+            "domain": ["no known litigation", "permanently restored", "temporarily lost", "temporarily restored", "in litigation", "restored outside of litigation", "permanently lost"],
             "range": ["#6B6B6B", "#2E7D6B", "#1F3A52", "#1F3A52", "#1F3A52", "#1F3A52", "#1F3A52"]
           },
           "legend": null
