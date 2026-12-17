@@ -1,0 +1,37 @@
+[
+  {
+    "status": "No known litigation",
+    "count": 2022,
+    "total_disrupted": 95398255618.0
+  },
+  {
+    "status": "permanently restored",
+    "count": 143,
+    "total_disrupted": 25548071302.0
+  },
+  {
+    "status": "temporarily lost",
+    "count": 48,
+    "total_disrupted": 11070279194.0
+  },
+  {
+    "status": "temporarily restored",
+    "count": 105,
+    "total_disrupted": 9235629570.0
+  },
+  {
+    "status": "in litigation",
+    "count": 52,
+    "total_disrupted": 1874951600.0
+  },
+  {
+    "status": "restored outside of litigation",
+    "count": 21,
+    "total_disrupted": 1807403705.0
+  },
+  {
+    "status": "permanently lost",
+    "count": 17,
+    "total_disrupted": 302839569.0
+  }
+]
