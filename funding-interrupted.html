@@ -127,6 +127,17 @@
             width: 100%;
         }
 
+        .zoom-to-row {
+            font-size: 0.95rem;
+            margin: 24px 0 0 0;
+        }
+
+        .zoom-to-row select {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            padding: 2px 6px;
+        }
+
         .chart-pair {
             display: flex;
             gap: 32px;
@@ -266,12 +277,29 @@
                 map.
             </p>
         </div>
+        <div class="zoom-to-row">
+            <label for="zoomToSelect">Zoom to: </label>
+            <select id="zoomToSelect">
+                <option value="states">All 50 states</option>
+                <option value="territories">U.S. territories only</option>
+            </select>
+        </div>
+
         <div class="chart-pair">
             <div class="map-col">
-                <div class="chart-title">Disrupted Funding by State</div>
-                <div class="chart-subtitle">Share of each state's expected federal funding that was disrupted</div>
-                <div class="chart-block">
-                    <figure id="chartLocation2"></figure>
+                <div id="statesView">
+                    <div class="chart-title">Disrupted Funding by State</div>
+                    <div class="chart-subtitle">Share of each state's expected federal funding that was disrupted</div>
+                    <div class="chart-block">
+                        <figure id="chartLocation2"></figure>
+                    </div>
+                </div>
+                <div id="territoriesView" style="display: none;">
+                    <div class="chart-title">Disrupted Funding by Territory</div>
+                    <div class="chart-subtitle">Share of each territory's expected federal funding that was disrupted. Standard US map shapes don't include territories, so they're shown here instead.</div>
+                    <div class="chart-block">
+                        <figure id="chartLocation7"></figure>
+                    </div>
                 </div>
             </div>
             <div class="sector-col">
@@ -284,25 +312,8 @@
         </div>
         <details>
             <summary>Notes for replication</summary>
-            <p>Rate = total disrupted ÷ total expected funding, per state, from the Lost Funds dataset. Where only a national funding level exists, Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors (population, highway miles, etc.). Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights it on the map, via a shared signal between the two charts.</p>
+            <p>Rate = total disrupted ÷ total expected funding, per state, from the Lost Funds dataset. Where only a national funding level exists, Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors (population, highway miles, etc.). Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights it on the map, via a shared signal between the two charts. Territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
         </details>
-
-        <div class="section-body" style="margin-top: 32px;">
-            <p>
-                The five U.S. territories don't appear on the map above,
-                standard US map shapes don't include them, but they carry
-                the highest disruption rates in this entire dataset.
-            </p>
-        </div>
-        <div class="chart-title">Disrupted Funding by Territory</div>
-        <div class="chart-subtitle">Share of each territory's expected federal funding that was disrupted</div>
-        <div class="chart-block">
-            <figure id="chartLocation7"></figure>
-            <details>
-                <summary>Notes for replication</summary>
-                <p>Same rate calculation as the state map (disrupted ÷ expected), limited to the five populated U.S. territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
-            </details>
-        </div>
 
         <h2>Cut, frozen, or just... slowed</h2>
         <div class="section-body">
@@ -389,13 +400,32 @@
         if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
     }
 
+    var territoriesEmbedded = false;
+    var zoomToSelect = document.getElementById('zoomToSelect');
+    if (zoomToSelect) {
+        zoomToSelect.addEventListener('change', function () {
+            var statesView = document.getElementById('statesView');
+            var territoriesView = document.getElementById('territoriesView');
+            if (zoomToSelect.value === 'territories') {
+                statesView.style.display = 'none';
+                territoriesView.style.display = 'block';
+                if (!territoriesEmbedded) {
+                    territoriesEmbedded = true;
+                    embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json");
+                }
+            } else {
+                statesView.style.display = 'block';
+                territoriesView.style.display = 'none';
+            }
+        });
+    }
+
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
-    embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json");
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_archetype.vl.json");
     embedChart('#chartLocation4', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_search.vl.json?v=3");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=2");
 
-   
+
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json?v=2"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
