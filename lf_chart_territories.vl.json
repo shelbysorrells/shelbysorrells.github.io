@@ -1,0 +1,36 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 320,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories.json"
+  },
+  "layer": [
+    {
+      "mark": {"type": "point", "filled": true, "size": 220, "color": "#1F3A52"},
+      "encoding": {
+        "x": {"field": "disruption_rate_pct", "type": "quantitative", "title": "% of expected funding disrupted", "scale": {"domain": [0, 100]}, "axis": {"grid": true, "gridColor": "#E2E2E4"}},
+        "y": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": true, "gridColor": "#E2E2E4"}},
+        "tooltip": [
+          {"field": "name", "type": "nominal", "title": "Territory"},
+          {"field": "disruption_rate_pct", "type": "quantitative", "title": "% disrupted", "format": ".1f"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 10, "dy": 2, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
+      "encoding": {
+        "x": {"field": "disruption_rate_pct", "type": "quantitative"},
+        "y": {"field": "total_disrupted", "type": "quantitative"},
+        "text": {"field": "name", "type": "nominal"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4"},
+    "view": {"stroke": null}
+  }
+}
