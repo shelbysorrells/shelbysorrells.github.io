@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "width": "container",
-  "height": 480,
+  "height": 560,
   "background": "transparent",
   "data": {
     "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/us-10m.json",
@@ -244,10 +244,11 @@
       }
     }
   ],
+  "params": [
+    {"name": "highlighted_state", "value": "CA"}
+  ],
   "mark": {
-    "type": "geoshape",
-    "stroke": "#F2F0E6",
-    "strokeWidth": 0.5
+    "type": "geoshape"
   },
   "projection": {
     "type": "albersUsa"
@@ -261,8 +262,17 @@
       },
       "legend": {
         "title": "% of expected funding disrupted",
-        "format": ".0f"
+        "format": ".0f",
+        "orient": "left"
       }
+    },
+    "stroke": {
+      "condition": {"test": "datum.state == highlighted_state", "value": "#CC3333"},
+      "value": "#F2F0E6"
+    },
+    "strokeWidth": {
+      "condition": {"test": "datum.state == highlighted_state", "value": 3.5},
+      "value": 0.5
     },
     "tooltip": [
       {
