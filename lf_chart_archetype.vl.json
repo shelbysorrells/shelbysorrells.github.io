@@ -16,7 +16,7 @@
           "field": "archetype", "type": "nominal",
           "scale": {
             "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
-            "range": ["#D97A4D", "#1F3A52", "#6B6B6B"]
+            "range": ["#2E7D6B", "#1F3A52", "#6B6B6B"]
           },
           "legend": null
         },
