@@ -452,9 +452,8 @@
         <h2>Search the damage yourself</h2>
         <div class="section-body">
             <p>
-                2,408 documented funding disruptions, each with its own
-                description, litigation status, and press coverage. Type a
-                state, a sector, or any keyword to search. Click any result
+                2,408 documented funding disruptions. Type a
+                state, a sector, or any keyword to search. Click a result
                 to read the original coverage.
             </p>
         </div>
@@ -544,12 +543,9 @@
 
         matches.sort(function (a, b) { return b.disrupted - a.disrupted; });
 
-        var shown = matches.slice(0, 40);
-        countEl.textContent = matches.length <= 40
-            ? 'Showing all ' + matches.length + ' matches'
-            : 'Showing the top 40 of ' + matches.length + ' matches';
+        countEl.textContent = 'Showing all ' + matches.length + ' matches';
 
-        shown.forEach(function (d) {
+        matches.forEach(function (d) {
             var row = document.createElement(d.link ? 'a' : 'div');
             row.className = 'search-result';
             if (d.link) {
@@ -614,7 +610,7 @@
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_archetype.vl.json");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=2");
 
- 
+   
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json?v=2"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
