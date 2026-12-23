@@ -8,7 +8,7 @@
   },
   "layer": [
     {
-      "mark": {"type": "bar", "color": "#1F3A52"},
+      "mark": {"type": "bar", "color": "#2E7D6B"},
       "encoding": {
         "y": {"field": "sector", "type": "nominal", "title": null, "sort": "-x"},
         "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
