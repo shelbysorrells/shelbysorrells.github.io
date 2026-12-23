@@ -1,7 +1,7 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "width": "container",
-  "height": 260,
+  "height": 320,
   "background": "transparent",
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_litigation.json"
@@ -10,35 +10,36 @@
     {
       "mark": {"type": "bar"},
       "encoding": {
-        "y": {"field": "status", "type": "nominal", "title": null, "sort": "-x"},
-        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
+        "x": {"field": "status", "type": "nominal", "title": null, "sort": "-y", "axis": {"labelAngle": -30, "labelLimit": 140}},
+        "y": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
         "color": {
           "field": "status", "type": "nominal",
           "scale": {
-            "domain": ["no known litigation", "permanently restored", "temporarily lost", "temporarily restored", "in litigation", "restored outside of litigation", "permanently lost"],
-            "range": ["#6B6B6B", "#2E7D6B", "#1F3A52", "#1F3A52", "#1F3A52", "#1F3A52", "#1F3A52"]
+            "domain": ["no known litigation", "in litigation", "permanently restored", "temporarily restored", "restored outside of litigation", "temporarily lost", "permanently lost"],
+            "range": ["#C9C9C9", "#6B6B6B", "#2E7D6B", "#5FA393", "#8FC3B6", "#3E5870", "#1F3A52"]
           },
-          "legend": null
+          "legend": {"title": "Outcome", "orient": "bottom", "columns": 2, "labelFontSize": 10}
         },
         "tooltip": [
-          {"field": "status", "type": "nominal", "title": "Current status"},
-          {"field": "count", "type": "quantitative", "title": "# of impacts"},
-          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+          {"field": "status", "type": "nominal", "title": "Status"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"},
+          {"field": "count", "type": "quantitative", "title": "# of impacts"}
         ]
       }
     },
     {
-      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
+      "mark": {"type": "text", "align": "center", "dy": -8, "fontSize": 10, "font": "Inter, sans-serif", "color": "#1A1A1A"},
       "encoding": {
-        "y": {"field": "status", "type": "nominal", "sort": "-x"},
-        "x": {"field": "total_disrupted", "type": "quantitative"},
-        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
+        "x": {"field": "status", "type": "nominal", "sort": "-y"},
+        "y": {"field": "total_disrupted", "type": "quantitative"},
+        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$.2s"}
       }
     }
   ],
   "config": {
     "font": "Inter, sans-serif",
     "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "legend": {"labelFont": "Inter, sans-serif"},
     "view": {"stroke": null}
   }
 }
