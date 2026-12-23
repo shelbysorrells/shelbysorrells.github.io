@@ -99,36 +99,41 @@
 
         .toc {
             margin: 0 0 56px 0;
-            padding: 20px 24px;
-            background: #EFEFF1;
-            border-radius: 4px;
+            padding: 0 0 20px 0;
+            border-bottom: 2px solid var(--ink);
         }
 
         .toc-title {
-            font-size: 0.85rem;
+            font-size: 0.75rem;
             font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.08em;
             color: var(--grey);
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
-        .toc ol {
+        .toc-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            list-style: none;
             margin: 0;
-            padding-left: 20px;
+            padding: 0;
         }
 
-        .toc li {
-            margin-bottom: 4px;
-        }
-
-        .toc a {
+        .toc-chips a {
+            display: inline-block;
             color: var(--navy);
             text-decoration: none;
+            font-size: 0.85rem;
+            padding: 5px 12px;
+            border: 1px solid var(--navy);
+            border-radius: 999px;
         }
 
-        .toc a:hover {
-            text-decoration: underline;
+        .toc-chips a:hover {
+            background: var(--navy);
+            color: #FFFFFF;
         }
 
         h2 {
@@ -194,6 +199,34 @@
             flex: 1 1 320px;
         }
 
+        .conclusions-box {
+            background: var(--navy);
+            color: #FFFFFF;
+            padding: 32px 36px;
+            border-radius: 6px;
+            margin: 20px 0 0 0;
+        }
+
+        .conclusions-box p {
+            font-size: 1.1rem;
+            color: #FFFFFF;
+        }
+
+        .conclusions-box p.limits {
+            font-size: 0.9rem;
+            color: #C9D4DD;
+            margin-top: 16px;
+        }
+
+        .key-insight {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin: 20px 0;
+            padding-left: 16px;
+            border-left: 4px solid var(--orange);
+        }
+
         .big-fact {
             display: flex;
             align-items: baseline;
@@ -204,8 +237,8 @@
         .big-fact .number {
             font-family: 'Tinos', serif;
             font-weight: 700;
-            font-size: 3.2rem;
-            color: var(--navy);
+            font-size: 4.8rem;
+            color: var(--orange);
             line-height: 1;
         }
 
@@ -374,22 +407,23 @@
         </div>
 
         <p class="lede">
-            Since January 2025, the federal government has canceled, frozen,
-            or slowed tens of billions of dollars across nearly every policy
-            area. Search the documented damage by state, sector, or keyword.
+            Since January 2025, the federal government has canceled,
+            frozen, or quietly slowed tens of billions of dollars across
+            nearly every policy area. Search what happened, by state,
+            sector, or keyword.
         </p>
 
         <div class="toc">
-            <div class="toc-title">On this page</div>
-            <ol>
-                <li><a href="#how-much-is-gone">How much is gone?</a></li>
-                <li><a href="#by-state">Puerto Rico lost a bigger share than any state</a></li>
-                <li><a href="#disruption-type">Cut, frozen, or just... slowed</a></li>
-                <li><a href="#litigation">What happens when it goes to court</a></li>
-                <li><a href="#search">Search the damage yourself</a></li>
+            <div class="toc-title">Jump to a section</div>
+            <ul class="toc-chips">
+                <li><a href="#how-much-is-gone">Scale</a></li>
+                <li><a href="#by-state">By State</a></li>
+                <li><a href="#disruption-type">Disruption Type</a></li>
+                <li><a href="#litigation">Litigation</a></li>
+                <li><a href="#search">Search</a></li>
                 <li><a href="#conclusions">Conclusions</a></li>
                 <li><a href="#tools">Tools</a></li>
-            </ol>
+            </ul>
         </div>
 
         <h2 id="how-much-is-gone">How much is gone?</h2>
@@ -421,11 +455,17 @@
         <h2 id="by-state">Puerto Rico lost a bigger share than any state</h2>
         <div class="section-body">
             <p>
-                Raw dollar totals favor big states with more federal money
-                overall. Looking instead at each place's share disrupted
-                tells a different story: Puerto Rico lost nearly 70%, far
-                higher than any mainland state. Pick a state on the right to
-                see its breakdown and watch it light up on the map.
+                Raw dollar totals favor big states, simply because they
+                expect more federal money overall.
+            </p>
+            <p class="key-insight">
+                Measuring by the share of expected funding lost instead
+                tells a very different story.
+            </p>
+            <p>
+                By that measure, Puerto Rico lost nearly 70%, far higher
+                than any mainland state. Pick a state on the right to see
+                its breakdown and watch it light up on the map.
             </p>
         </div>
         <div class="zoom-to-row">
@@ -478,13 +518,14 @@
             <p>Rate = total disrupted ÷ total expected funding, per state, from the Lost Funds dataset. Where only a national funding level exists, Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors (population, highway miles, etc.). Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights it on the map, via a shared signal between the two charts. Territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
         </details>
 
-        <h2 id="disruption-type">Cut, frozen, or just... slowed</h2>
+        <h2 id="disruption-type">Cut, frozen, or just... slowed?</h2>
         <div class="section-body">
             <p>
                 Most of the money, $96.3 billion, was never formally
-                canceled. It was simply slowed to a trickle, a category
-                that's easy for agencies to deny and hard to challenge in
-                court.
+                canceled. It was simply slowed to a trickle. Unlike a
+                cancellation, a slowdown leaves no single decision to
+                challenge in court, which may explain why so few of these
+                cases appear in litigation records below.
             </p>
         </div>
         <div class="chart-title">How the Money Was Disrupted</div>
@@ -553,16 +594,16 @@
         </div>
 
         <h2 id="conclusions">Conclusions</h2>
-        <div class="section-body">
+        <div class="conclusions-box">
             <p>
                 Most of this $145.2 billion was never formally canceled,
                 just slowed, a tactic nearly impossible to challenge in
                 court. Yet when money did reach a judge, courts restored it
                 80 times more often than they confirmed it gone for good.
-                Puerto Rico and American Samoa bore the
+                Puerto Rico and American Samoa, not any state, bore the
                 deepest cuts relative to what they expected.
             </p>
-            <p>
+            <p class="limits">
                 Limits: "expected" funding is Lost Funds' own estimate, and
                 "no known litigation" may mean no lawsuit yet, not safety.
                 Data extracted December 1, 2026.
@@ -714,10 +755,9 @@
 
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_archetype.vl.json");
-    embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=2");
+    embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=3");
 
-    // Map and state-sector chart are linked: picking a state in the
-    // dropdown also highlights it on the map, via a shared signal.
+   
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json?v=2"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
