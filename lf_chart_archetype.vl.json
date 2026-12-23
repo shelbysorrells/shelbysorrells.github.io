@@ -11,7 +11,7 @@
       "mark": {"type": "bar"},
       "encoding": {
         "y": {"field": "archetype", "type": "nominal", "title": null, "sort": "-x"},
-        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
+        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}, "scale": {"domain": [0, 112000000000]}},
         "color": {
           "field": "archetype", "type": "nominal",
           "scale": {
