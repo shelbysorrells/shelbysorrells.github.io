@@ -374,11 +374,9 @@
         </div>
 
         <p class="lede">
-            Since January 2025, the federal government has canceled, frozen, or
-            slowed tens of billions of dollars in grants and contracts across
-            nearly every policy area: health, education, disaster relief,
-            housing, science, and more. This project lets you search the
-            documented damage directly, by state, by sector, or by keyword.
+            Since January 2025, the federal government has canceled, frozen,
+            or slowed tens of billions of dollars across nearly every policy
+            area. Search the documented damage by state, sector, or keyword.
         </p>
 
         <div class="toc">
@@ -389,6 +387,8 @@
                 <li><a href="#disruption-type">Cut, frozen, or just... slowed</a></li>
                 <li><a href="#litigation">What happens when it goes to court</a></li>
                 <li><a href="#search">Search the damage yourself</a></li>
+                <li><a href="#conclusions">Conclusions</a></li>
+                <li><a href="#tools">Tools</a></li>
             </ol>
         </div>
 
@@ -421,14 +421,11 @@
         <h2 id="by-state">Puerto Rico lost a bigger share than any state</h2>
         <div class="section-body">
             <p>
-                Raw dollar totals favor big states just because they expect
-                more federal money overall. Looking instead at how much of
-                each place's expected funding actually came through tells a
-                different story: Puerto Rico lost nearly 70% of what it was
-                expecting, and American Samoa over 80%, far higher shares
-                than any mainland state. Pick a state on the right to see
-                its own breakdown by sector, and watch it light up on the
-                map.
+                Raw dollar totals favor big states with more federal money
+                overall. Looking instead at each place's share disrupted
+                tells a different story: Puerto Rico lost nearly 70%, far
+                higher than any mainland state. Pick a state on the right to
+                see its breakdown and watch it light up on the map.
             </p>
         </div>
         <div class="zoom-to-row">
@@ -484,11 +481,10 @@
         <h2 id="disruption-type">Cut, frozen, or just... slowed</h2>
         <div class="section-body">
             <p>
-                Most of the money, $96.3 billion, was never formally canceled
-                at all. It was simply slowed to a trickle, with fewer new
-                awards issued or dollars obligated than in prior years, a
-                category that's easy for agencies to deny and hard for
-                anyone to challenge in court.
+                Most of the money, $96.3 billion, was never formally
+                canceled. It was simply slowed to a trickle, a category
+                that's easy for agencies to deny and hard to challenge in
+                court.
             </p>
         </div>
         <div class="chart-title">How the Money Was Disrupted</div>
@@ -508,10 +504,9 @@
         <h2 id="litigation">What happens when it goes to court</h2>
         <div class="section-body">
             <p>
-                Most disrupted funding never faced a legal challenge at all.
-                But among the money that did, courts have permanently
-                restored $25.5 billion, over 80 times more than the $302
-                million confirmed permanently lost for good.
+                Most disrupted funding never faced a legal challenge. Among
+                the money that did, courts restored $25.5 billion, versus
+                just $302 million confirmed permanently lost.
             </p>
         </div>
         <div class="chart-title">Litigation Outcomes</div>
@@ -531,10 +526,9 @@
         <h2 id="search">Search the damage yourself</h2>
         <div class="section-body">
             <p>
-                2,408 documented funding disruptions, each with its own
-                description, litigation status, and press coverage. Type a
-                state, a sector, or any keyword to search. Click any result
-                to read the original coverage.
+                2,408 documented disruptions, each with litigation status
+                and press coverage. Search by state, sector, or keyword;
+                click any result for the original coverage.
             </p>
         </div>
         <div class="chart-title">Search Every Documented Funding Disruption</div>
@@ -556,6 +550,35 @@
                 <summary>Notes for replication</summary>
                 <p>Full Lost Funds dataset, filtered live in-browser. Litigation status reflects the procedural status of related court cases, not necessarily whether funding has actually been restored. Clicking a result links to the original press coverage Lost Funds compiled for each impact.</p>
             </details>
+        </div>
+
+        <h2 id="conclusions">Conclusions</h2>
+        <div class="section-body">
+            <p>
+                Most of this $145.2 billion was never formally canceled,
+                just slowed, a tactic nearly impossible to challenge in
+                court. Yet when money did reach a judge, courts restored it
+                80 times more often than they confirmed it gone for good.
+                Puerto Rico and American Samoa, not any state, bore the
+                deepest cuts relative to what they expected.
+            </p>
+            <p>
+                Limits: "expected" funding is Lost Funds' own estimate, and
+                "no known litigation" may mean no lawsuit yet, not safety.
+                Data extracted December 1, 2026.
+            </p>
+        </div>
+
+        <h2 id="tools">Tools</h2>
+        <div class="section-body">
+            <p>
+                Built with Python (pandas), Vega-Lite, and plain JavaScript,
+                hosted on GitHub Pages.
+            </p>
+            <p>
+                AI disclosure: Claude (Anthropic) assisted with code, data
+                cleaning, and drafting, per this course's AI-use guidelines.
+            </p>
         </div>
 
     </main>
