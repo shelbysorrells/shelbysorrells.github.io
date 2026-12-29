@@ -8,8 +8,16 @@
   },
   "transform": [
     {
-      "calculate": "(datum.w > 16 && datum.h > 10) ? datum.status : ''",
-      "as": "label"
+      "calculate": "min(datum.w, datum.h) * 1.1 + 6",
+      "as": "fontSizeCalc"
+    },
+    {
+      "calculate": "datum.fontSizeCalc > 13 ? 13 : (datum.fontSizeCalc < 7 ? 7 : datum.fontSizeCalc)",
+      "as": "fontSize"
+    },
+    {
+      "calculate": "datum.w < datum.h ? -90 : 0",
+      "as": "textAngle"
     }
   ],
   "layer": [
@@ -35,11 +43,13 @@
       }
     },
     {
-      "mark": {"type": "text", "font": "Inter, sans-serif", "fontSize": 10.5, "color": "#FFFFFF", "lineBreak": " "},
+      "mark": {"type": "text", "font": "Inter, sans-serif", "color": "#FFFFFF", "lineBreak": " "},
       "encoding": {
         "x": {"field": "cx", "type": "quantitative"},
         "y": {"field": "cy", "type": "quantitative"},
-        "text": {"field": "label", "type": "nominal"}
+        "text": {"field": "status", "type": "nominal"},
+        "size": {"field": "fontSize", "type": "quantitative"},
+        "angle": {"field": "textAngle", "type": "quantitative"}
       }
     }
   ],
