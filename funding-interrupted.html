@@ -7,7 +7,7 @@
     <title>Funding Interrupted: Tracking Federal Funding Cuts Since 2025</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Tinos:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Tinos:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
 
     <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
     <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.3"></script>
@@ -27,6 +27,16 @@
 
         html {
             scroll-behavior: smooth;
+        }
+
+        #scrollProgress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            width: 0%;
+            background: var(--orange);
+            z-index: 1000;
         }
 
         body {
@@ -408,6 +418,8 @@
 
 <body>
 
+    <div id="scrollProgress"></div>
+
     <header>
         <div class="site-name">Shelby Sorrells</div>
         <nav>
@@ -668,6 +680,19 @@
         var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
         if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
     }
+
+    // Scroll progress bar
+    function updateScrollProgress() {
+        var bar = document.getElementById('scrollProgress');
+        if (!bar) return;
+        var scrollTop = window.scrollY || document.documentElement.scrollTop;
+        var docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        var pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        bar.style.width = pct + '%';
+    }
+    window.addEventListener('scroll', updateScrollProgress);
+    window.addEventListener('resize', updateScrollProgress);
+    updateScrollProgress();
 
     // Fade-in reveal animation for section headings and chart blocks as they scroll into view.
     var revealTargets = document.querySelectorAll('h2, .chart-block');
