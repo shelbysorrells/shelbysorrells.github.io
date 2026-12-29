@@ -60,11 +60,11 @@
       "legend": {"title": "% of expected funding disrupted", "format": ".0f", "orient": "top", "direction": "horizontal", "gradientLength": 200}
     },
     "stroke": {
-      "condition": {"test": "datum.state == highlighted_state", "value": "#1A1A1A"},
-      "value": "#F2F0E6"
+      "condition": {"test": "datum.state == highlighted_state", "value": "#1F3A52"},
+      "value": "#E2E2E4"
     },
     "strokeWidth": {
-      "condition": {"test": "datum.state == highlighted_state", "value": 2.5},
+      "condition": {"test": "datum.state == highlighted_state", "value": 1.8},
       "value": 0.5
     },
     "tooltip": [
