@@ -219,15 +219,11 @@
         }
 
         .chart-pair .map-col {
-            flex: 2 1 480px;
-        }
-
-        .chart-pair .map-col .chart-block {
-            margin-top: -24px;
+            flex: 2 1 380px;
         }
 
         .chart-pair .sector-col {
-            flex: 1 1 320px;
+            flex: 1 1 280px;
         }
 
         .conclusions-box {
@@ -807,6 +803,12 @@
             if (zoomToSelect.value === 'territories') {
                 statesView.style.display = 'none';
                 territoriesView.style.display = 'block';
+                // The fade-in scroll animation's observer can never detect
+                // this element while it's hidden (display: none), so it
+                // never gets marked "revealed". Force it visible here.
+                territoriesView.querySelectorAll('.reveal').forEach(function (el) {
+                    el.classList.add('revealed');
+                });
                 if (!territoriesEmbedded) {
                     territoriesEmbedded = true;
                     embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json");
