@@ -208,6 +208,25 @@
             padding: 2px 6px;
         }
 
+        .section-layout {
+            display: flex;
+            gap: 40px;
+            align-items: flex-start;
+        }
+
+        .section-layout .text-col {
+            flex: 1 1 280px;
+        }
+
+        .section-layout .chart-col {
+            flex: 1.7 1 420px;
+            min-width: 0;
+        }
+
+        .section-layout h2 {
+            margin-top: 0;
+        }
+
         .chart-pair {
             display: flex;
             gap: 32px;
@@ -542,28 +561,35 @@
             <p>Rate = total disrupted ÷ total expected funding, per state, from the Lost Funds dataset. Where only a national funding level exists, Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors (population, highway miles, etc.). Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights it on the map, via a shared signal between the two charts. Territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
         </details>
 
-        <h2 id="disruption-type">Cut, frozen, or just... slowed?</h2>
-        <div class="section-body">
-            <p>
-                Most of the money, $96.3 billion, was never formally
-                canceled. It was simply slowed to a trickle. Unlike a
-                cancellation, a slowdown leaves no single decision to
-                challenge in court, which may explain why so few of these
-                cases appear in litigation records below.
-            </p>
-        </div>
-        <div class="chart-title">How the Money Was Disrupted</div>
-        <div class="chart-subtitle">Each square is 1% of the $145.2 billion, by type of disruption</div>
-        <div class="chart-block">
-            <figure id="chartLocation3"></figure>
-            <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_archetype_waffle.json" target="_blank">Data (JSON)</a>
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json" target="_blank">Chart specification</a>
+        <div class="section-layout">
+            <div class="text-col">
+                <h2 id="disruption-type">Cut, frozen, or just... slowed?</h2>
+                <div class="section-body">
+                    <p>
+                        Most of the money, $96.3 billion, was never
+                        formally canceled. It was simply slowed to a
+                        trickle. Unlike a cancellation, a slowdown leaves
+                        no single decision to challenge in court, which
+                        may explain why so few of these cases appear in
+                        litigation records below.
+                    </p>
+                </div>
             </div>
-            <details>
-                <summary>Notes for replication</summary>
-                <p>Lost Funds' "archetype" categories: Cut-off mid-program (formal cancellation), Funding slowdown (reduced pace of awards), Never meaningfully begun (funds never reached recipients). Each category's share of $145.2B is rounded to the nearest of the 100 squares shown.</p>
-            </details>
+            <div class="chart-col">
+                <div class="chart-title">How the Money Was Disrupted</div>
+                <div class="chart-subtitle">Each square is 1% of the $145.2 billion, by type of disruption</div>
+                <div class="chart-block">
+                    <figure id="chartLocation3"></figure>
+                    <div class="chart-downloads">
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_archetype_waffle.json" target="_blank">Data (JSON)</a>
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json" target="_blank">Chart specification</a>
+                    </div>
+                    <details>
+                        <summary>Notes for replication</summary>
+                        <p>Lost Funds' "archetype" categories: Cut-off mid-program (formal cancellation), Funding slowdown (reduced pace of awards), Never meaningfully begun (funds never reached recipients). Each category's share of $145.2B is rounded to the nearest of the 100 squares shown.</p>
+                    </details>
+                </div>
+            </div>
         </div>
 
         <h2 id="litigation">What happens when it goes to court</h2>
