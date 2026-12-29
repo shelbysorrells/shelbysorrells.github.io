@@ -30,7 +30,7 @@
     },
     {
       "transform": [
-        {"filter": "datum.status != 'permanently lost'"}
+        {"filter": "datum.status != 'permanently lost' && datum.status != 'in litigation' && datum.status != 'restored outside of litigation'"}
       ],
       "mark": {"type": "text", "font": "Inter, sans-serif", "fontSize": 9, "color": "#FFFFFF", "lineBreak": " "},
       "encoding": {
