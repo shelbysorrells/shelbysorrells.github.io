@@ -5,10 +5,7 @@
   "background": "transparent",
   "data": {
     "url": "https://cdn.jsdelivr.net/npm/vega-datasets@2/data/us-10m.json",
-    "format": {
-      "type": "topojson",
-      "feature": "states"
-    }
+    "format": {"type": "topojson", "feature": "states"}
   },
   "transform": [
     {
@@ -16,216 +13,27 @@
       "from": {
         "data": {
           "values": [
-            {
-              "id": 1,
-              "state": "AL"
-            },
-            {
-              "id": 2,
-              "state": "AK"
-            },
-            {
-              "id": 4,
-              "state": "AZ"
-            },
-            {
-              "id": 5,
-              "state": "AR"
-            },
-            {
-              "id": 6,
-              "state": "CA"
-            },
-            {
-              "id": 8,
-              "state": "CO"
-            },
-            {
-              "id": 9,
-              "state": "CT"
-            },
-            {
-              "id": 10,
-              "state": "DE"
-            },
-            {
-              "id": 11,
-              "state": "DC"
-            },
-            {
-              "id": 12,
-              "state": "FL"
-            },
-            {
-              "id": 13,
-              "state": "GA"
-            },
-            {
-              "id": 15,
-              "state": "HI"
-            },
-            {
-              "id": 16,
-              "state": "ID"
-            },
-            {
-              "id": 17,
-              "state": "IL"
-            },
-            {
-              "id": 18,
-              "state": "IN"
-            },
-            {
-              "id": 19,
-              "state": "IA"
-            },
-            {
-              "id": 20,
-              "state": "KS"
-            },
-            {
-              "id": 21,
-              "state": "KY"
-            },
-            {
-              "id": 22,
-              "state": "LA"
-            },
-            {
-              "id": 23,
-              "state": "ME"
-            },
-            {
-              "id": 24,
-              "state": "MD"
-            },
-            {
-              "id": 25,
-              "state": "MA"
-            },
-            {
-              "id": 26,
-              "state": "MI"
-            },
-            {
-              "id": 27,
-              "state": "MN"
-            },
-            {
-              "id": 28,
-              "state": "MS"
-            },
-            {
-              "id": 29,
-              "state": "MO"
-            },
-            {
-              "id": 30,
-              "state": "MT"
-            },
-            {
-              "id": 31,
-              "state": "NE"
-            },
-            {
-              "id": 32,
-              "state": "NV"
-            },
-            {
-              "id": 33,
-              "state": "NH"
-            },
-            {
-              "id": 34,
-              "state": "NJ"
-            },
-            {
-              "id": 35,
-              "state": "NM"
-            },
-            {
-              "id": 36,
-              "state": "NY"
-            },
-            {
-              "id": 37,
-              "state": "NC"
-            },
-            {
-              "id": 38,
-              "state": "ND"
-            },
-            {
-              "id": 39,
-              "state": "OH"
-            },
-            {
-              "id": 40,
-              "state": "OK"
-            },
-            {
-              "id": 41,
-              "state": "OR"
-            },
-            {
-              "id": 42,
-              "state": "PA"
-            },
-            {
-              "id": 44,
-              "state": "RI"
-            },
-            {
-              "id": 45,
-              "state": "SC"
-            },
-            {
-              "id": 46,
-              "state": "SD"
-            },
-            {
-              "id": 47,
-              "state": "TN"
-            },
-            {
-              "id": 48,
-              "state": "TX"
-            },
-            {
-              "id": 49,
-              "state": "UT"
-            },
-            {
-              "id": 50,
-              "state": "VT"
-            },
-            {
-              "id": 51,
-              "state": "VA"
-            },
-            {
-              "id": 53,
-              "state": "WA"
-            },
-            {
-              "id": 54,
-              "state": "WV"
-            },
-            {
-              "id": 55,
-              "state": "WI"
-            },
-            {
-              "id": 56,
-              "state": "WY"
-            }
+            {"id": 1, "state": "AL"}, {"id": 2, "state": "AK"}, {"id": 4, "state": "AZ"},
+            {"id": 5, "state": "AR"}, {"id": 6, "state": "CA"}, {"id": 8, "state": "CO"},
+            {"id": 9, "state": "CT"}, {"id": 10, "state": "DE"}, {"id": 11, "state": "DC"},
+            {"id": 12, "state": "FL"}, {"id": 13, "state": "GA"}, {"id": 15, "state": "HI"},
+            {"id": 16, "state": "ID"}, {"id": 17, "state": "IL"}, {"id": 18, "state": "IN"},
+            {"id": 19, "state": "IA"}, {"id": 20, "state": "KS"}, {"id": 21, "state": "KY"},
+            {"id": 22, "state": "LA"}, {"id": 23, "state": "ME"}, {"id": 24, "state": "MD"},
+            {"id": 25, "state": "MA"}, {"id": 26, "state": "MI"}, {"id": 27, "state": "MN"},
+            {"id": 28, "state": "MS"}, {"id": 29, "state": "MO"}, {"id": 30, "state": "MT"},
+            {"id": 31, "state": "NE"}, {"id": 32, "state": "NV"}, {"id": 33, "state": "NH"},
+            {"id": 34, "state": "NJ"}, {"id": 35, "state": "NM"}, {"id": 36, "state": "NY"},
+            {"id": 37, "state": "NC"}, {"id": 38, "state": "ND"}, {"id": 39, "state": "OH"},
+            {"id": 40, "state": "OK"}, {"id": 41, "state": "OR"}, {"id": 42, "state": "PA"},
+            {"id": 44, "state": "RI"}, {"id": 45, "state": "SC"}, {"id": 46, "state": "SD"},
+            {"id": 47, "state": "TN"}, {"id": 48, "state": "TX"}, {"id": 49, "state": "UT"},
+            {"id": 50, "state": "VT"}, {"id": 51, "state": "VA"}, {"id": 53, "state": "WA"},
+            {"id": 54, "state": "WV"}, {"id": 55, "state": "WI"}, {"id": 56, "state": "WY"}
           ]
         },
         "key": "id",
-        "fields": [
-          "state"
-        ]
+        "fields": ["state"]
       }
     },
     {
@@ -235,75 +43,39 @@
           "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_state.json"
         },
         "key": "state",
-        "fields": [
-          "total_disrupted",
-          "total_expected",
-          "impacts",
-          "disruption_rate_pct"
-        ]
+        "fields": ["total_disrupted", "total_expected", "impacts", "disruption_rate_pct"]
       }
     }
   ],
   "params": [
     {"name": "highlighted_state", "value": "CA"}
   ],
-  "mark": {
-    "type": "geoshape"
-  },
-  "projection": {
-    "type": "albersUsa"
-  },
+  "mark": {"type": "geoshape"},
+  "projection": {"type": "albersUsa"},
   "encoding": {
     "color": {
       "field": "disruption_rate_pct",
       "type": "quantitative",
-      "scale": {
-        "scheme": "blues"
-      },
-      "legend": {
-        "title": "% of expected funding disrupted",
-        "format": ".0f",
-        "orient": "top",
-        "direction": "horizontal",
-        "gradientLength": 200
-      }
+      "scale": {"scheme": "blues"},
+      "legend": {"title": "% of expected funding disrupted", "format": ".0f", "orient": "top", "direction": "horizontal", "gradientLength": 200}
     },
-    "stroke": {"value": "#F2F0E6"},
-    "strokeWidth": {"value": 0.5},
-    "opacity": {
-      "condition": {"test": "datum.state == highlighted_state", "value": 1},
-      "value": 0.3
+    "stroke": {
+      "condition": {"test": "datum.state == highlighted_state", "value": "#1A1A1A"},
+      "value": "#F2F0E6"
+    },
+    "strokeWidth": {
+      "condition": {"test": "datum.state == highlighted_state", "value": 2.5},
+      "value": 0.5
     },
     "tooltip": [
-      {
-        "field": "state",
-        "type": "nominal",
-        "title": "State"
-      },
-      {
-        "field": "disruption_rate_pct",
-        "type": "quantitative",
-        "title": "% disrupted",
-        "format": ".1f"
-      },
-      {
-        "field": "total_disrupted",
-        "type": "quantitative",
-        "title": "Disrupted",
-        "format": "$,.0f"
-      },
-      {
-        "field": "impacts",
-        "type": "quantitative",
-        "title": "# of impacts"
-      }
+      {"field": "state", "type": "nominal", "title": "State"},
+      {"field": "disruption_rate_pct", "type": "quantitative", "title": "% disrupted", "format": ".1f"},
+      {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"},
+      {"field": "impacts", "type": "quantitative", "title": "# of impacts"}
     ]
   },
   "config": {
     "font": "Inter, sans-serif",
-    "legend": {
-      "labelFont": "Inter, sans-serif",
-      "titleFont": "Tinos, serif"
-    }
+    "legend": {"labelFont": "Inter, sans-serif", "titleFont": "Tinos, serif"}
   }
 }
