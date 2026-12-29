@@ -1,0 +1,43 @@
+name: Update Lost Funds Data
+
+on:
+  schedule:
+    # Runs every Monday at 09:00 UTC. GitHub may delay scheduled runs by a
+    # few minutes to a few hours during high load; this is normal.
+    - cron: "0 9 * * 1"
+  workflow_dispatch: {}
+    # Lets you trigger this manually from the Actions tab on GitHub, to
+    # test it or force an update without waiting for the schedule.
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run data update script
+        run: python scripts/update_data.py
+
+      - name: Commit and push changes, if any
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add lf_by_sector.json lf_by_state.json lf_by_archetype.json lf_by_litigation.json lf_state_sector.json lf_territories.json lf_searchable.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Auto-update Lost Funds data ($(date -u +%Y-%m-%d))"
+            git push
+          fi
