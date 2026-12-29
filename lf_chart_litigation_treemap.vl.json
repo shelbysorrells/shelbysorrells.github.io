@@ -29,6 +29,9 @@
       }
     },
     {
+      "transform": [
+        {"filter": "datum.status != 'permanently lost'"}
+      ],
       "mark": {"type": "text", "font": "Inter, sans-serif", "fontSize": 9, "color": "#FFFFFF", "lineBreak": " "},
       "encoding": {
         "x": {"field": "cx", "type": "quantitative"},
