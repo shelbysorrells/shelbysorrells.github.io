@@ -14,7 +14,7 @@
       "field": "archetype", "type": "nominal",
       "scale": {
         "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
-        "range": ["#2E7D6B", "#1F3A52", "#C9A227"]
+        "range": ["#E8A33D", "#1F3A52", "#8E2D8E"]
       },
       "legend": {"title": "Each square = 1% of $145.2B", "orient": "bottom", "columns": 3, "labelFontSize": 10}
     },
