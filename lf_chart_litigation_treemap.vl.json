@@ -1,0 +1,51 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 360,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_litigation_treemap.json"
+  },
+  "transform": [
+    {
+      "calculate": "(datum.w > 16 && datum.h > 10) ? datum.status : ''",
+      "as": "label"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {"type": "rect", "stroke": "#F7F7F8", "strokeWidth": 2},
+      "encoding": {
+        "x": {"field": "x0", "type": "quantitative", "axis": null, "scale": {"domain": [0, 100]}},
+        "x2": {"field": "x1"},
+        "y": {"field": "y0", "type": "quantitative", "axis": null, "scale": {"domain": [0, 60]}},
+        "y2": {"field": "y1"},
+        "color": {
+          "field": "status", "type": "nominal",
+          "scale": {
+            "domain": ["no known litigation", "in litigation", "permanently restored", "temporarily restored", "restored outside of litigation", "temporarily lost", "permanently lost"],
+            "range": ["#C9C9C9", "#6B6B6B", "#2E7D6B", "#5FA393", "#8FC3B6", "#3E5870", "#1F3A52"]
+          },
+          "legend": {"title": "Outcome", "orient": "bottom", "columns": 2, "labelFontSize": 10}
+        },
+        "tooltip": [
+          {"field": "status", "type": "nominal", "title": "Status"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "font": "Inter, sans-serif", "fontSize": 10.5, "color": "#FFFFFF", "lineBreak": " "},
+      "encoding": {
+        "x": {"field": "cx", "type": "quantitative"},
+        "y": {"field": "cy", "type": "quantitative"},
+        "text": {"field": "label", "type": "nominal"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "legend": {"labelFont": "Inter, sans-serif"},
+    "view": {"stroke": null}
+  }
+}

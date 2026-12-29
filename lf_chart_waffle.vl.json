@@ -1,0 +1,30 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 260,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_archetype_waffle.json"
+  },
+  "mark": {"type": "square", "size": 180},
+  "encoding": {
+    "x": {"field": "col", "type": "ordinal", "title": null, "axis": null},
+    "y": {"field": "row", "type": "ordinal", "title": null, "axis": null, "sort": "descending"},
+    "color": {
+      "field": "archetype", "type": "nominal",
+      "scale": {
+        "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
+        "range": ["#2E7D6B", "#1F3A52", "#6B6B6B"]
+      },
+      "legend": {"title": "Each square = 1% of $145.2B", "orient": "bottom", "columns": 3, "labelFontSize": 10}
+    },
+    "tooltip": [
+      {"field": "archetype", "type": "nominal", "title": "Type"}
+    ]
+  },
+  "config": {
+    "font": "Inter, sans-serif",
+    "legend": {"labelFont": "Inter, sans-serif", "titleFont": "Inter, sans-serif", "titleFontSize": 11},
+    "view": {"stroke": null, "step": 20}
+  }
+}
