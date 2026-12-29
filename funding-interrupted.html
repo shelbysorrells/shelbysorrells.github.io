@@ -483,17 +483,19 @@
         <h2 id="by-state">Puerto Rico lost a bigger share than any state</h2>
         <div class="section-body">
             <p>
-                Raw dollar totals favor big states, simply because they
-                expect more federal money overall.
+                Raw dollar totals favor big states with more federal money
+                overall.
             </p>
             <p class="key-insight">
                 Measuring by the share of expected funding lost instead
                 tells a very different story.
             </p>
             <p>
-                By that measure, Puerto Rico lost nearly 70%, far higher
-                than any mainland state. Pick a state on the right to see
-                its breakdown and watch it light up on the map.
+                By that measure, Puerto Rico lost nearly 70%, higher than
+                any of the 50 states. Switch to "territories only" below
+                for a starker gap: American Samoa lost over 80%. Pick a
+                state on the right to see its breakdown and watch it light
+                up on the map.
             </p>
         </div>
         <div class="zoom-to-row">
@@ -557,16 +559,16 @@
             </p>
         </div>
         <div class="chart-title">How the Money Was Disrupted</div>
-        <div class="chart-subtitle">Total disrupted funding, by type of disruption</div>
+        <div class="chart-subtitle">Each square is 1% of the $145.2 billion, by type of disruption</div>
         <div class="chart-block">
             <figure id="chartLocation3"></figure>
             <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_archetype.json" target="_blank">Data (JSON)</a>
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_archetype.vl.json" target="_blank">Chart specification</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_archetype_waffle.json" target="_blank">Data (JSON)</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json" target="_blank">Chart specification</a>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>"Archetype" categories as defined by Lost Funds: Cut-off mid-program (formal cancellation), Funding slowdown (reduced pace of new awards/obligations vs. historical trend), Never meaningfully begun (funds never reached intended recipients at all).</p>
+                <p>Lost Funds' "archetype" categories: Cut-off mid-program (formal cancellation), Funding slowdown (reduced pace of awards), Never meaningfully begun (funds never reached recipients). Each category's share of $145.2B is rounded to the nearest of the 100 squares shown.</p>
             </details>
         </div>
 
@@ -579,24 +581,24 @@
             </p>
         </div>
         <div class="chart-title">Litigation Outcomes</div>
-        <div class="chart-subtitle">Total disrupted funding, by current legal status</div>
+        <div class="chart-subtitle">Total disrupted funding, by current legal status; area shows relative size</div>
         <div class="chart-block">
             <figure id="chartLocation5"></figure>
             <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_litigation.json" target="_blank">Data (JSON)</a>
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json" target="_blank">Chart specification</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_litigation_treemap.json" target="_blank">Data (JSON)</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json" target="_blank">Chart specification</a>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Each impact's litigation status can be a history of several stages (e.g. "temporarily lost; permanently restored"); this chart uses only the most recent stage listed for each impact. Data from the Lost Funds Project, cross-referenced with CourtListener case records.</p>
+                <p>Litigation status uses only each impact's most recent stage. Rectangle sizes use a squarified treemap algorithm, cross-referenced with CourtListener records.</p>
             </details>
         </div>
 
         <h2 id="search">Search the damage yourself</h2>
         <div class="section-body">
             <p>
-                2,408 documented disruptions, each with litigation status
-                and press coverage. Search by state, sector, or keyword.
+                2,408 documented disruptions, with litigation status and
+                press coverage. Search by state, sector, or keyword.
             </p>
         </div>
         <div class="chart-title">Search Every Documented Funding Disruption</div>
@@ -811,7 +813,7 @@
                 });
                 if (!territoriesEmbedded) {
                     territoriesEmbedded = true;
-                    embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json");
+                    embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json?v=2");
                 }
             } else {
                 statesView.style.display = 'block';
@@ -821,8 +823,8 @@
     }
 
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
-    embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_archetype.vl.json");
-    embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation.vl.json?v=3");
+    embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json");
+    embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json");
 
     // Map and state-sector chart are linked: picking a state in the
     // dropdown also highlights it on the map, via a shared signal.
