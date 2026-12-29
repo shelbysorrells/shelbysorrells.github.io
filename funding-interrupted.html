@@ -129,6 +129,58 @@
             margin-right: auto;
         }
 
+        .photo-split {
+            display: flex;
+            min-height: 320px;
+            margin: 56px -24px;
+        }
+
+        .photo-split .split-text {
+            flex: 1 1 40%;
+            display: flex;
+            align-items: center;
+            padding: 24px;
+            font-size: 1.05rem;
+        }
+
+        .photo-split .split-image {
+            flex: 1 1 60%;
+            position: relative;
+            min-height: 320px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .photo-split .split-caption {
+            position: absolute;
+            bottom: 16px;
+            left: 16px;
+            color: #FFFFFF;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+        }
+
+        .photo-split .split-caption .caption-title {
+            font-weight: 600;
+            font-size: 0.95rem;
+            display: block;
+        }
+
+        .photo-split .split-caption .caption-credit {
+            font-size: 0.78rem;
+            opacity: 0.9;
+            display: block;
+        }
+
+        @media (max-width: 700px) {
+            .photo-split {
+                flex-direction: column;
+                margin: 40px 0;
+            }
+            .photo-split .split-image {
+                min-height: 260px;
+            }
+        }
+
         .lede {
             font-size: 1.15rem;
             margin: 0 0 56px 0;
@@ -407,7 +459,7 @@
         .search-legend {
             display: flex;
             gap: 20px;
-            margin-top: 14px;
+            margin-bottom: 14px;
             font-size: 0.85rem;
             color: var(--grey);
         }
@@ -457,7 +509,7 @@
 
         <div class="narrative-photo">
             <img src="u-s-capitol.webp" alt="The United States Capitol building under a dramatic sky">
-            <p class="photo-caption">The U.S. Capitol. Photo: Douglas Rissing/Getty Images.</p>
+            <p class="photo-caption">The U.S. Capitol, where Congress appropriates the funding tracked here. Photo: Douglas Rissing/Getty Images.</p>
         </div>
 
         <div class="toc">
@@ -499,9 +551,19 @@
             </details>
         </div>
 
-        <div class="narrative-photo smaller">
-            <img src="stand-up-for-science-seattle.jpg" alt="Crowd at the Stand Up for Science rally in Seattle, March 2025, holding signs supporting federal research funding">
-            <p class="photo-caption">Stand Up for Science rally, Seattle, March 7, 2025. Rallies like this one took place nationwide to protest the disruptions tracked on this page. Photo: LivingBetterThroughChemistry, CC BY-SA 4.0, via Wikimedia Commons.</p>
+        <div class="photo-split">
+            <div class="split-text">
+                <p>
+                    Thousands gathered nationwide in March 2025 to protest
+                    the disruptions tracked on this page.
+                </p>
+            </div>
+            <div class="split-image" style="background-image: url('stand-up-for-science-seattle.jpg');" role="img" aria-label="Crowd at the Stand Up for Science rally in Seattle, March 2025, holding signs supporting federal research funding">
+                <div class="split-caption">
+                    <span class="caption-title">Stand Up for Science, Seattle, March 2025</span>
+                    <span class="caption-credit">LivingBetterThroughChemistry, CC BY-SA 4.0, via Wikimedia Commons</span>
+                </div>
+            </div>
         </div>
 
         <h2 id="by-state">Puerto Rico lost a bigger share than any state</h2>
@@ -523,9 +585,19 @@
             </p>
         </div>
 
-        <div class="narrative-photo smaller">
-            <img src="old-san-juan-street.jpg" alt="A colorful street in Old San Juan, Puerto Rico, lined with colonial-era houses">
-            <p class="photo-caption">Old San Juan. Photo: G. Edward Johnson, CC BY 4.0, via Wikimedia Commons.</p>
+        <div class="photo-split">
+            <div class="split-text">
+                <p>
+                    Puerto Rico has no voting representation in Congress,
+                    the body that controls the funding it depends on.
+                </p>
+            </div>
+            <div class="split-image" style="background-image: url('old-san-juan-street.jpg');" role="img" aria-label="A colorful street in Old San Juan, Puerto Rico, lined with colonial-era houses">
+                <div class="split-caption">
+                    <span class="caption-title">A street in Old San Juan</span>
+                    <span class="caption-credit">G. Edward Johnson, CC BY 4.0, via Wikimedia Commons</span>
+                </div>
+            </div>
         </div>
 
         <div class="zoom-to-row">
@@ -584,11 +656,10 @@
                 <div class="section-body">
                     <p>
                         Most of the money, $96.3 billion, was never
-                        formally canceled. It was simply slowed to a
-                        trickle. Unlike a cancellation, a slowdown leaves
-                        no single decision to challenge in court, which
-                        may explain why so few of these cases appear in
-                        litigation records below.
+                        formally canceled, just slowed to a trickle. A
+                        slowdown leaves no single decision to challenge in
+                        court, which may explain why so few of these cases
+                        appear in litigation records below.
                     </p>
                 </div>
             </div>
@@ -640,16 +711,16 @@
         </div>
         <div class="chart-title">Search Every Documented Funding Disruption</div>
         <div class="chart-block">
-            <div class="search-box">
-                <input type="text" id="searchInput" placeholder="e.g. California, Head Start, disaster relief..." value="Health">
-            </div>
-            <div class="search-count" id="searchCount"></div>
-            <div class="search-results" id="searchResults"></div>
             <div class="search-legend">
                 <span><span class="dot" style="background: #2E7D6B;"></span>Funding slowdown</span>
                 <span><span class="dot" style="background: #1F3A52;"></span>Cut-off mid-program</span>
                 <span><span class="dot" style="background: #C9A227;"></span>Never meaningfully begun</span>
             </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="e.g. California, Head Start, disaster relief..." value="Health">
+            </div>
+            <div class="search-count" id="searchCount"></div>
+            <div class="search-results" id="searchResults"></div>
             <div class="chart-downloads">
                 <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json" target="_blank">Data (JSON)</a>
             </div>
@@ -665,13 +736,13 @@
                 Most of this $145.2 billion was never formally canceled,
                 just slowed, a tactic nearly impossible to challenge in
                 court. Yet when money did reach a judge, courts restored it
-                80 times more often than they confirmed it gone for good.
-                Puerto Rico and American Samoa, not any state, bore the
-                deepest cuts relative to what they expected.
+                80 times more often than they confirmed it gone. Puerto
+                Rico and American Samoa, not any state, bore the deepest
+                cuts relative to what they expected.
             </p>
             <p class="limits">
-                Limits: "expected" funding is Lost Funds' own estimate, and
-                "no known litigation" may mean no lawsuit yet, not safety.
+                Limits: "expected" funding is Lost Funds' own estimate; "no
+                known litigation" may mean no lawsuit yet, not safety.
                 Data extracted December 1, 2026.
             </p>
         </div>
