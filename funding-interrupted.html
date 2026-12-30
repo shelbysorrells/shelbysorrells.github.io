@@ -721,25 +721,38 @@
                     </div>
                 </div>
                 <div id="territoriesView" style="display: none;">
-                    <div class="chart-title">Disrupted Funding by Territory</div>
-                    <div class="chart-subtitle">Ranked by disruption rate, since standard US maps omit them.</div>
+                    <div class="chart-title">Expected vs. Delivered, by Territory</div>
+                    <div class="chart-subtitle">Grey = 100% expected; navy = share actually delivered</div>
                     <div class="chart-block">
                         <figure id="chartLocation7"></figure>
-                        <div class="chart-downloads" style="margin-top: 60px;">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories.json" target="_blank">Data (JSON)</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json" target="_blank">Chart specification</a>
+                        <div class="chart-downloads">
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json" target="_blank">Data (JSON)</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json" target="_blank">Chart specification</a>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="sector-col">
-                <div class="chart-title">Disrupted Funding by Sector, by State</div>
-                <div class="chart-subtitle">Pick a state to see its own breakdown</div>
-                <div class="chart-block">
-                    <figure id="chartLocation6"></figure>
-                    <div class="chart-downloads">
-                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json" target="_blank">Data (JSON)</a>
-                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json" target="_blank">Chart specification</a>
+                <div id="stateSectorView">
+                    <div class="chart-title">Disrupted Funding by Sector, by State</div>
+                    <div class="chart-subtitle">Pick a state to see its own breakdown</div>
+                    <div class="chart-block">
+                        <figure id="chartLocation6"></figure>
+                        <div class="chart-downloads">
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json" target="_blank">Data (JSON)</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json" target="_blank">Chart specification</a>
+                        </div>
+                    </div>
+                </div>
+                <div id="territorySectorView" style="display: none;">
+                    <div class="chart-title">Disrupted Funding by Sector, by Territory</div>
+                    <div class="chart-subtitle">Pick a territory to see its own breakdown</div>
+                    <div class="chart-block">
+                        <figure id="chartLocation8"></figure>
+                        <div class="chart-downloads">
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territory_sector.json" target="_blank">Data (JSON)</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json" target="_blank">Chart specification</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1043,22 +1056,43 @@
         zoomToSelect.addEventListener('change', function () {
             var statesView = document.getElementById('statesView');
             var territoriesView = document.getElementById('territoriesView');
+            var stateSectorView = document.getElementById('stateSectorView');
+            var territorySectorView = document.getElementById('territorySectorView');
             if (zoomToSelect.value === 'territories') {
                 statesView.style.display = 'none';
                 territoriesView.style.display = 'block';
+                stateSectorView.style.display = 'none';
+                territorySectorView.style.display = 'block';
                 // The fade-in scroll animation's observer can never detect
                 // this element while it's hidden (display: none), so it
                 // never gets marked "revealed". Force it visible here.
                 territoriesView.querySelectorAll('.reveal').forEach(function (el) {
                     el.classList.add('revealed');
                 });
+                territorySectorView.querySelectorAll('.reveal').forEach(function (el) {
+                    el.classList.add('revealed');
+                });
                 if (!territoriesEmbedded) {
                     territoriesEmbedded = true;
-                    embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories.vl.json?v=2");
+                    Promise.all([
+                        embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json"),
+                        embedChart('#chartLocation8', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json")
+                    ]).then(function (results) {
+                        var territoryMapResult = results[0];
+                        var territorySectorResult = results[1];
+                        if (!territoryMapResult || !territorySectorResult) return;
+                        var territoryMapView = territoryMapResult.view;
+                        var territorySectorView2 = territorySectorResult.view;
+                        territorySectorView2.addSignalListener('territory_select', function (name, value) {
+                            territoryMapView.signal('highlighted_state', value).runAsync();
+                        });
+                    }).catch(function (err) { console.error('Territory chart linking failed:', err); });
                 }
             } else {
                 statesView.style.display = 'block';
                 territoriesView.style.display = 'none';
+                stateSectorView.style.display = 'block';
+                territorySectorView.style.display = 'none';
             }
         });
     }
