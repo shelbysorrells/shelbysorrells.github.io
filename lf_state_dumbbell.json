@@ -1,0 +1,410 @@
+[
+  {
+    "state": "ID",
+    "expected_pct": 100.0,
+    "delivered_pct": 20.7,
+    "disruption_rate_pct": 79.3,
+    "total_disrupted": 694332586.0,
+    "total_expected": 875699868.0
+  },
+  {
+    "state": "ND",
+    "expected_pct": 100.0,
+    "delivered_pct": 33.9,
+    "disruption_rate_pct": 66.1,
+    "total_disrupted": 453000715.0,
+    "total_expected": 685165430.0
+  },
+  {
+    "state": "FL",
+    "expected_pct": 100.0,
+    "delivered_pct": 35.6,
+    "disruption_rate_pct": 64.4,
+    "total_disrupted": 3623451704.0,
+    "total_expected": 5624315170.0
+  },
+  {
+    "state": "AK",
+    "expected_pct": 100.0,
+    "delivered_pct": 37.6,
+    "disruption_rate_pct": 62.4,
+    "total_disrupted": 1804029548.0,
+    "total_expected": 2891333993.0
+  },
+  {
+    "state": "WY",
+    "expected_pct": 100.0,
+    "delivered_pct": 40.0,
+    "disruption_rate_pct": 60.0,
+    "total_disrupted": 409028209.0,
+    "total_expected": 681944878.0
+  },
+  {
+    "state": "VT",
+    "expected_pct": 100.0,
+    "delivered_pct": 45.1,
+    "disruption_rate_pct": 54.9,
+    "total_disrupted": 611715219.0,
+    "total_expected": 1114077143.0
+  },
+  {
+    "state": "WA",
+    "expected_pct": 100.0,
+    "delivered_pct": 46.2,
+    "disruption_rate_pct": 53.8,
+    "total_disrupted": 2538368541.0,
+    "total_expected": 4721581085.0
+  },
+  {
+    "state": "KY",
+    "expected_pct": 100.0,
+    "delivered_pct": 47.2,
+    "disruption_rate_pct": 52.8,
+    "total_disrupted": 835580649.0,
+    "total_expected": 1582880403.0
+  },
+  {
+    "state": "OR",
+    "expected_pct": 100.0,
+    "delivered_pct": 47.6,
+    "disruption_rate_pct": 52.4,
+    "total_disrupted": 1491539549.0,
+    "total_expected": 2847325236.0
+  },
+  {
+    "state": "NJ",
+    "expected_pct": 100.0,
+    "delivered_pct": 49.2,
+    "disruption_rate_pct": 50.8,
+    "total_disrupted": 2610229200.0,
+    "total_expected": 5136571846.0
+  },
+  {
+    "state": "WV",
+    "expected_pct": 100.0,
+    "delivered_pct": 49.7,
+    "disruption_rate_pct": 50.3,
+    "total_disrupted": 494854422.0,
+    "total_expected": 983833107.0
+  },
+  {
+    "state": "UT",
+    "expected_pct": 100.0,
+    "delivered_pct": 50.3,
+    "disruption_rate_pct": 49.7,
+    "total_disrupted": 1213525329.0,
+    "total_expected": 2442186121.0
+  },
+  {
+    "state": "NC",
+    "expected_pct": 100.0,
+    "delivered_pct": 50.6,
+    "disruption_rate_pct": 49.4,
+    "total_disrupted": 8258474376.0,
+    "total_expected": 16714576310.0
+  },
+  {
+    "state": "NE",
+    "expected_pct": 100.0,
+    "delivered_pct": 51.3,
+    "disruption_rate_pct": 48.7,
+    "total_disrupted": 1001448455.0,
+    "total_expected": 2054959729.0
+  },
+  {
+    "state": "NH",
+    "expected_pct": 100.0,
+    "delivered_pct": 52.5,
+    "disruption_rate_pct": 47.5,
+    "total_disrupted": 515811559.0,
+    "total_expected": 1085120374.0
+  },
+  {
+    "state": "MD",
+    "expected_pct": 100.0,
+    "delivered_pct": 52.6,
+    "disruption_rate_pct": 47.4,
+    "total_disrupted": 1199306752.0,
+    "total_expected": 2531993761.0
+  },
+  {
+    "state": "CO",
+    "expected_pct": 100.0,
+    "delivered_pct": 53.8,
+    "disruption_rate_pct": 46.2,
+    "total_disrupted": 2885387330.0,
+    "total_expected": 6246229636.0
+  },
+  {
+    "state": "ME",
+    "expected_pct": 100.0,
+    "delivered_pct": 54.4,
+    "disruption_rate_pct": 45.6,
+    "total_disrupted": 772251118.0,
+    "total_expected": 1692663879.0
+  },
+  {
+    "state": "AL",
+    "expected_pct": 100.0,
+    "delivered_pct": 54.8,
+    "disruption_rate_pct": 45.2,
+    "total_disrupted": 3366377019.0,
+    "total_expected": 7447207787.0
+  },
+  {
+    "state": "MT",
+    "expected_pct": 100.0,
+    "delivered_pct": 54.8,
+    "disruption_rate_pct": 45.2,
+    "total_disrupted": 531697429.0,
+    "total_expected": 1177181783.0
+  },
+  {
+    "state": "PA",
+    "expected_pct": 100.0,
+    "delivered_pct": 54.8,
+    "disruption_rate_pct": 45.2,
+    "total_disrupted": 2235669084.0,
+    "total_expected": 4946687373.0
+  },
+  {
+    "state": "IL",
+    "expected_pct": 100.0,
+    "delivered_pct": 56.1,
+    "disruption_rate_pct": 43.9,
+    "total_disrupted": 8959029195.0,
+    "total_expected": 20411724826.0
+  },
+  {
+    "state": "AR",
+    "expected_pct": 100.0,
+    "delivered_pct": 56.4,
+    "disruption_rate_pct": 43.6,
+    "total_disrupted": 1152995468.0,
+    "total_expected": 2647083848.0
+  },
+  {
+    "state": "OK",
+    "expected_pct": 100.0,
+    "delivered_pct": 56.8,
+    "disruption_rate_pct": 43.2,
+    "total_disrupted": 2670120710.0,
+    "total_expected": 6180332629.0
+  },
+  {
+    "state": "NV",
+    "expected_pct": 100.0,
+    "delivered_pct": 58.6,
+    "disruption_rate_pct": 41.4,
+    "total_disrupted": 1658560768.0,
+    "total_expected": 4001691198.0
+  },
+  {
+    "state": "NM",
+    "expected_pct": 100.0,
+    "delivered_pct": 58.8,
+    "disruption_rate_pct": 41.2,
+    "total_disrupted": 1643337797.0,
+    "total_expected": 3988128910.0
+  },
+  {
+    "state": "SD",
+    "expected_pct": 100.0,
+    "delivered_pct": 58.9,
+    "disruption_rate_pct": 41.1,
+    "total_disrupted": 407452743.0,
+    "total_expected": 992012700.0
+  },
+  {
+    "state": "TX",
+    "expected_pct": 100.0,
+    "delivered_pct": 58.9,
+    "disruption_rate_pct": 41.1,
+    "total_disrupted": 13726630788.0,
+    "total_expected": 33391447699.0
+  },
+  {
+    "state": "AZ",
+    "expected_pct": 100.0,
+    "delivered_pct": 59.4,
+    "disruption_rate_pct": 40.6,
+    "total_disrupted": 2914908665.0,
+    "total_expected": 7186865594.0
+  },
+  {
+    "state": "LA",
+    "expected_pct": 100.0,
+    "delivered_pct": 59.5,
+    "disruption_rate_pct": 40.5,
+    "total_disrupted": 4050031198.0,
+    "total_expected": 9994791956.0
+  },
+  {
+    "state": "MS",
+    "expected_pct": 100.0,
+    "delivered_pct": 59.8,
+    "disruption_rate_pct": 40.2,
+    "total_disrupted": 1147131246.0,
+    "total_expected": 2850783487.0
+  },
+  {
+    "state": "RI",
+    "expected_pct": 100.0,
+    "delivered_pct": 59.9,
+    "disruption_rate_pct": 40.1,
+    "total_disrupted": 942317650.0,
+    "total_expected": 2349374403.0
+  },
+  {
+    "state": "DC",
+    "expected_pct": 100.0,
+    "delivered_pct": 60.1,
+    "disruption_rate_pct": 39.9,
+    "total_disrupted": 1021998071.0,
+    "total_expected": 2563574474.0
+  },
+  {
+    "state": "IN",
+    "expected_pct": 100.0,
+    "delivered_pct": 60.3,
+    "disruption_rate_pct": 39.7,
+    "total_disrupted": 2215370657.0,
+    "total_expected": 5581020135.0
+  },
+  {
+    "state": "KS",
+    "expected_pct": 100.0,
+    "delivered_pct": 60.7,
+    "disruption_rate_pct": 39.3,
+    "total_disrupted": 925802687.0,
+    "total_expected": 2358718541.0
+  },
+  {
+    "state": "MA",
+    "expected_pct": 100.0,
+    "delivered_pct": 61.6,
+    "disruption_rate_pct": 38.4,
+    "total_disrupted": 4970770592.0,
+    "total_expected": 12943944173.0
+  },
+  {
+    "state": "DE",
+    "expected_pct": 100.0,
+    "delivered_pct": 62.2,
+    "disruption_rate_pct": 37.8,
+    "total_disrupted": 434285008.0,
+    "total_expected": 1149208379.0
+  },
+  {
+    "state": "SC",
+    "expected_pct": 100.0,
+    "delivered_pct": 62.5,
+    "disruption_rate_pct": 37.5,
+    "total_disrupted": 1882410109.0,
+    "total_expected": 5024854699.0
+  },
+  {
+    "state": "CT",
+    "expected_pct": 100.0,
+    "delivered_pct": 62.7,
+    "disruption_rate_pct": 37.3,
+    "total_disrupted": 1344444153.0,
+    "total_expected": 3603358379.0
+  },
+  {
+    "state": "HI",
+    "expected_pct": 100.0,
+    "delivered_pct": 66.0,
+    "disruption_rate_pct": 34.0,
+    "total_disrupted": 1038358654.0,
+    "total_expected": 3051361912.0
+  },
+  {
+    "state": "OH",
+    "expected_pct": 100.0,
+    "delivered_pct": 66.4,
+    "disruption_rate_pct": 33.6,
+    "total_disrupted": 3916575162.0,
+    "total_expected": 11648814499.0
+  },
+  {
+    "state": "IA",
+    "expected_pct": 100.0,
+    "delivered_pct": 66.8,
+    "disruption_rate_pct": 33.2,
+    "total_disrupted": 899454606.0,
+    "total_expected": 2709786752.0
+  },
+  {
+    "state": "WI",
+    "expected_pct": 100.0,
+    "delivered_pct": 67.0,
+    "disruption_rate_pct": 33.0,
+    "total_disrupted": 1877906816.0,
+    "total_expected": 5693726340.0
+  },
+  {
+    "state": "MO",
+    "expected_pct": 100.0,
+    "delivered_pct": 68.4,
+    "disruption_rate_pct": 31.6,
+    "total_disrupted": 1669429502.0,
+    "total_expected": 5285416170.0
+  },
+  {
+    "state": "VA",
+    "expected_pct": 100.0,
+    "delivered_pct": 69.4,
+    "disruption_rate_pct": 30.6,
+    "total_disrupted": 2461170293.0,
+    "total_expected": 8055473909.0
+  },
+  {
+    "state": "NY",
+    "expected_pct": 100.0,
+    "delivered_pct": 71.3,
+    "disruption_rate_pct": 28.7,
+    "total_disrupted": 10612230107.0,
+    "total_expected": 37009324525.0
+  },
+  {
+    "state": "GA",
+    "expected_pct": 100.0,
+    "delivered_pct": 73.4,
+    "disruption_rate_pct": 26.6,
+    "total_disrupted": 3027508376.0,
+    "total_expected": 11388620982.0
+  },
+  {
+    "state": "MI",
+    "expected_pct": 100.0,
+    "delivered_pct": 74.9,
+    "disruption_rate_pct": 25.1,
+    "total_disrupted": 2676818908.0,
+    "total_expected": 10659530852.0
+  },
+  {
+    "state": "TN",
+    "expected_pct": 100.0,
+    "delivered_pct": 76.5,
+    "disruption_rate_pct": 23.5,
+    "total_disrupted": 1298916323.0,
+    "total_expected": 5532678014.0
+  },
+  {
+    "state": "MN",
+    "expected_pct": 100.0,
+    "delivered_pct": 89.4,
+    "disruption_rate_pct": 10.6,
+    "total_disrupted": 2832357365.0,
+    "total_expected": 26827788970.0
+  },
+  {
+    "state": "CA",
+    "expected_pct": 100.0,
+    "delivered_pct": 93.9,
+    "disruption_rate_pct": 6.1,
+    "total_disrupted": 14616888070.0,
+    "total_expected": 239057698039.0
+  }
+]

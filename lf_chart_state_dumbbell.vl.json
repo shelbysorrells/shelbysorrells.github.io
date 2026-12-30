@@ -1,0 +1,77 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 900,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_dumbbell.json"
+  },
+  "params": [
+    {"name": "highlighted_state", "value": "CA"}
+  ],
+  "layer": [
+    {
+      "mark": {"type": "rule", "strokeWidth": 2},
+      "encoding": {
+        "y": {"field": "state", "type": "nominal", "title": null, "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "expected_pct", "type": "quantitative", "title": "% of expected funding delivered", "scale": {"domain": [0, 100]}, "axis": {"grid": false}},
+        "x2": {"field": "delivered_pct"},
+        "opacity": {
+          "condition": {"test": "datum.state == highlighted_state", "value": 1},
+          "value": 0.35
+        },
+        "color": {"value": "#8E2D8E"}
+      }
+    },
+    {
+      "mark": {"type": "point", "filled": true, "size": 50, "color": "#A8ACB0"},
+      "encoding": {
+        "y": {"field": "state", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "expected_pct", "type": "quantitative"},
+        "opacity": {
+          "condition": {"test": "datum.state == highlighted_state", "value": 1},
+          "value": 0.35
+        },
+        "tooltip": [
+          {"field": "state", "type": "nominal", "title": "State"},
+          {"field": "total_expected", "type": "quantitative", "title": "Expected", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "point", "filled": true, "size": 50, "color": "#1F3A52"},
+      "encoding": {
+        "y": {"field": "state", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "delivered_pct", "type": "quantitative"},
+        "opacity": {
+          "condition": {"test": "datum.state == highlighted_state", "value": 1},
+          "value": 0.35
+        },
+        "tooltip": [
+          {"field": "state", "type": "nominal", "title": "State"},
+          {"field": "delivered_pct", "type": "quantitative", "title": "% Delivered", "format": ".1f"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "rule", "strokeDash": [4, 3], "color": "#1A1A1A", "strokeWidth": 1.5},
+      "encoding": {
+        "x": {"datum": 57.6}
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "fontWeight": "bold", "color": "#1A1A1A"},
+      "encoding": {
+        "x": {"datum": 57.6},
+        "y": {"value": 8},
+        "text": {"value": "Avg across states: 57.6% delivered"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 10, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "view": {"stroke": null}
+  }
+}
