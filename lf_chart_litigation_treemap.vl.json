@@ -18,7 +18,7 @@
           "field": "status", "type": "nominal",
           "scale": {
             "domain": ["permanently restored", "temporarily restored", "restored outside of litigation", "in litigation", "temporarily lost", "permanently lost"],
-            "range": ["#2E7D6B", "#2E7D6B", "#2E7D6B", "#6B6B6B", "#8B2E2E", "#8B2E2E"]
+            "range": ["#E8A33D", "#E8A33D", "#E8A33D", "#1F3A52", "#8E2D8E", "#8E2D8E"]
           },
           "legend": {"title": "Outcome", "orient": "bottom", "columns": 2, "labelFontSize": 10}
         },
