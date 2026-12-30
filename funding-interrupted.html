@@ -134,6 +134,98 @@
             text-shadow: 0 1px 4px rgba(0,0,0,0.6);
         }
 
+        .hero-carousel {
+            position: relative;
+            margin: 0 0 40px 0;
+            border-radius: 4px;
+            overflow: hidden;
+            height: 420px;
+        }
+
+        .hero-carousel .carousel-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            pointer-events: none;
+        }
+
+        .hero-carousel .carousel-slide.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .hero-carousel .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hero-carousel .carousel-caption {
+            position: absolute;
+            bottom: 12px;
+            left: 14px;
+            color: #FFFFFF;
+            text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+            font-size: 0.72rem;
+            opacity: 0.85;
+        }
+
+        .hero-carousel .carousel-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0,0,0,0.4);
+            color: #FFFFFF;
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.1rem;
+            cursor: pointer;
+            z-index: 5;
+        }
+
+        .hero-carousel .carousel-arrow:hover {
+            background: rgba(0,0,0,0.65);
+        }
+
+        .hero-carousel .carousel-arrow.prev { left: 12px; }
+        .hero-carousel .carousel-arrow.next { right: 12px; }
+
+        .hero-carousel .carousel-dots {
+            position: absolute;
+            bottom: 12px;
+            right: 14px;
+            display: flex;
+            gap: 6px;
+            z-index: 5;
+        }
+
+        .hero-carousel .carousel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.5);
+            border: none;
+            cursor: pointer;
+            padding: 0;
+        }
+
+        .hero-carousel .carousel-dot.active {
+            background: #FFFFFF;
+        }
+
+        @media (max-width: 700px) {
+            .hero-carousel {
+                height: 260px;
+            }
+        }
+
         .narrative-photo.smaller {
             max-width: 480px;
             margin-left: auto;
@@ -519,9 +611,36 @@
         <h1>Funding Interrupted</h1>
         <p class="subtitle">A tracker of the federal funding the Trump administration has cut, frozen, or slowed since January 2025</p>
 
-        <div class="narrative-photo">
-            <img src="u-s-capitol.webp" alt="The United States Capitol building under a dramatic sky">
-            <p class="photo-caption overlay">The U.S. Capitol. Photo: Douglas Rissing/Getty Images.</p>
+        <div class="hero-carousel" id="heroCarousel">
+            <div class="carousel-slide active">
+                <img src="u-s-capitol.webp" alt="The United States Capitol building under a dramatic sky">
+                <p class="carousel-caption">Getty Images / Douglas Rissing</p>
+            </div>
+            <div class="carousel-slide">
+                <img src="nih-uaw-rally.jpg" alt="Demonstrators with UAW and NIH signs rallying near the U.S. Capitol">
+                <p class="carousel-caption">AP Photo / John McDonnell</p>
+            </div>
+            <div class="carousel-slide">
+                <img src="hands-off-rally.jpg" alt="Crowd marching with large yellow 'Hands Off!' hand signs in New York City">
+                <p class="carousel-caption">AP Photo / Andres Kudacki</p>
+            </div>
+            <div class="carousel-slide">
+                <img src="education-funding-rally.jpg" alt="Marchers carrying signs reading Fund Our Schools and People Over Profit">
+                <p class="carousel-caption">Lucy Gellman Photos</p>
+            </div>
+            <div class="carousel-slide">
+                <img src="pepfar-cuts-rally.jpg" alt="Banners reading Cuts Equal Death and Stop the Cuts outside the U.S. Capitol">
+                <p class="carousel-caption">Liz Highleyman</p>
+            </div>
+            <button class="carousel-arrow prev" aria-label="Previous photo" onclick="moveCarousel(-1)">&#8249;</button>
+            <button class="carousel-arrow next" aria-label="Next photo" onclick="moveCarousel(1)">&#8250;</button>
+            <div class="carousel-dots">
+                <button class="carousel-dot active" onclick="goToSlide(0)" aria-label="Photo 1"></button>
+                <button class="carousel-dot" onclick="goToSlide(1)" aria-label="Photo 2"></button>
+                <button class="carousel-dot" onclick="goToSlide(2)" aria-label="Photo 3"></button>
+                <button class="carousel-dot" onclick="goToSlide(3)" aria-label="Photo 4"></button>
+                <button class="carousel-dot" onclick="goToSlide(4)" aria-label="Photo 5"></button>
+            </div>
         </div>
 
         <div class="toc">
@@ -723,7 +842,7 @@
                 cuts relative to what they expected.
             </p>
             <p class="limits">
-                Limits: "expected" funding is Lost Funds' own estimate; "no
+                Limits: "expected" funding is Lost Funds' estimate; "no
                 known litigation" may mean no lawsuit yet, not safety.
                 Data extracted December 1, 2026.
             </p>
@@ -753,6 +872,41 @@
     </footer>
 
     <script>
+    (function () {
+        var slides = document.querySelectorAll('#heroCarousel .carousel-slide');
+        var dots = document.querySelectorAll('#heroCarousel .carousel-dot');
+        var current = 0;
+        var autoTimer = null;
+
+        function showSlide(index) {
+            if (!slides.length) return;
+            current = (index + slides.length) % slides.length;
+            slides.forEach(function (slide, i) {
+                slide.classList.toggle('active', i === current);
+            });
+            dots.forEach(function (dot, i) {
+                dot.classList.toggle('active', i === current);
+            });
+        }
+
+        window.moveCarousel = function (direction) {
+            showSlide(current + direction);
+            resetAutoAdvance();
+        };
+
+        window.goToSlide = function (index) {
+            showSlide(index);
+            resetAutoAdvance();
+        };
+
+        function resetAutoAdvance() {
+            if (autoTimer) clearInterval(autoTimer);
+            autoTimer = setInterval(function () { showSlide(current + 1); }, 6000);
+        }
+
+        resetAutoAdvance();
+    })();
+
     function embedChart(selector, spec) {
         var frame = document.querySelector(selector);
         if (!frame || !spec || typeof vegaEmbed === 'undefined') return Promise.resolve(null);
