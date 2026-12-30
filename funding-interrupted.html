@@ -613,10 +613,6 @@
 
         <div class="hero-carousel" id="heroCarousel">
             <div class="carousel-slide active">
-                <img src="u-s-capitol.webp" alt="The United States Capitol building under a dramatic sky">
-                <p class="carousel-caption">Getty Images / Douglas Rissing</p>
-            </div>
-            <div class="carousel-slide">
                 <img src="nih-uaw-rally.jpg" alt="Demonstrators with UAW and NIH signs rallying near the U.S. Capitol">
                 <p class="carousel-caption">AP Photo / John McDonnell</p>
             </div>
@@ -639,7 +635,6 @@
                 <button class="carousel-dot" onclick="goToSlide(1)" aria-label="Photo 2"></button>
                 <button class="carousel-dot" onclick="goToSlide(2)" aria-label="Photo 3"></button>
                 <button class="carousel-dot" onclick="goToSlide(3)" aria-label="Photo 4"></button>
-                <button class="carousel-dot" onclick="goToSlide(4)" aria-label="Photo 5"></button>
             </div>
         </div>
 
@@ -901,7 +896,7 @@
 
         function resetAutoAdvance() {
             if (autoTimer) clearInterval(autoTimer);
-            autoTimer = setInterval(function () { showSlide(current + 1); }, 6000);
+            autoTimer = setInterval(function () { showSlide(current + 1); }, 3500);
         }
 
         resetAutoAdvance();
