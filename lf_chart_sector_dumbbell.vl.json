@@ -1,0 +1,42 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 380,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json"
+  },
+  "layer": [
+    {
+      "mark": {"type": "bar", "color": "#1F3A52"},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"datum": 0, "type": "quantitative", "title": "% of expected funding", "scale": {"domain": [0, 100]}, "axis": {"grid": false}},
+        "x2": {"field": "delivered_pct"},
+        "tooltip": [
+          {"field": "sector", "type": "nominal", "title": "Sector"},
+          {"field": "delivered_pct", "type": "quantitative", "title": "% Delivered", "format": ".1f"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "bar", "color": "#E8A33D"},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "delivered_pct", "type": "quantitative"},
+        "x2": {"datum": 100},
+        "tooltip": [
+          {"field": "sector", "type": "nominal", "title": "Sector"},
+          {"field": "disruption_rate_pct", "type": "quantitative", "title": "% Disrupted", "format": ".1f"},
+          {"field": "total_expected", "type": "quantitative", "title": "Expected", "format": "$,.0f"}
+        ]
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "view": {"stroke": null}
+  }
+}
