@@ -575,10 +575,11 @@
             </p>
             <p>
                 By that measure, Puerto Rico lost nearly 70%, higher than
-                any of the 50 states. Switch to "territories only" below
-                for a starker gap: American Samoa lost over 80%. Pick a
-                state on the right to see its breakdown and watch it light
-                up on the map.
+                any of the 50 states, and far below the states' own
+                average of 57.6% delivered. Switch to "territories only"
+                below for a starker gap: American Samoa lost over 80%.
+                Pick a state on the right to see its breakdown and watch
+                it highlight on the chart.
             </p>
         </div>
 
@@ -593,13 +594,13 @@
         <div class="chart-pair">
             <div class="map-col">
                 <div id="statesView">
-                    <div class="chart-title">Disrupted Funding by State</div>
-                    <div class="chart-subtitle">Share of each state's expected federal funding that was disrupted</div>
+                    <div class="chart-title">Expected vs. Delivered, by State</div>
+                    <div class="chart-subtitle">Grey = 100% expected; navy = share actually delivered</div>
                     <div class="chart-block">
                         <figure id="chartLocation2"></figure>
                         <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_state.json" target="_blank">Data (JSON)</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json" target="_blank">Chart specification</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_dumbbell.json" target="_blank">Data (JSON)</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json" target="_blank">Chart specification</a>
                         </div>
                     </div>
                 </div>
@@ -629,7 +630,7 @@
         </div>
         <details>
             <summary>Notes for replication</summary>
-            <p>Rate = total disrupted ÷ total expected funding, per state, from the Lost Funds dataset. Where only a national funding level exists, Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors (population, highway miles, etc.). Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights it on the map, via a shared signal between the two charts. Territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
+            <p>Each state's grey dot sits at 100% (expected); the navy dot shows the share actually delivered (100% minus the disruption rate). The dashed line marks the simple average "% delivered" across all 50 states + DC (57.6%), not weighted by dollar size, consistent with this page's rate-based framing elsewhere. Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors where no state-level baseline exists. Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state in the dropdown also highlights its row in the chart, via a shared signal between the two charts. Territories: Puerto Rico, American Samoa, Guam, the U.S. Virgin Islands, and the Northern Mariana Islands.</p>
         </details>
 
         <div class="section-layout" id="disruption-type">
@@ -918,7 +919,7 @@
     // Map and state-sector chart are linked: picking a state in the
     // dropdown also highlights it on the map, via a shared signal.
     Promise.all([
-        embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_map.vl.json?v=2"),
+        embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json")
     ]).then(function (results) {
         var mapResult = results[0];
