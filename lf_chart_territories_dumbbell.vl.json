@@ -1,0 +1,64 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 260,
+  "padding": {"top": 20, "bottom": 0, "left": 0, "right": 0},
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json"
+  },
+  "params": [
+    {"name": "highlighted_state", "value": "PR"}
+  ],
+  "layer": [
+    {
+      "mark": {"type": "rule", "strokeWidth": 2},
+      "encoding": {
+        "y": {"field": "state_name", "type": "nominal", "title": null, "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "expected_pct", "type": "quantitative", "title": "% of expected funding delivered", "scale": {"domain": [0, 100]}, "axis": {"grid": false}},
+        "x2": {"field": "delivered_pct"},
+        "opacity": {
+          "condition": {"test": "datum.state == highlighted_state", "value": 1},
+          "value": 0.35
+        },
+        "color": {"value": "#8E2D8E"}
+      }
+    },
+    {
+      "mark": {"type": "point", "filled": true, "size": 70, "color": "#A8ACB0"},
+      "encoding": {
+        "y": {"field": "state_name", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "expected_pct", "type": "quantitative"},
+        "opacity": {
+          "condition": {"test": "datum.state == highlighted_state", "value": 1},
+          "value": 0.35
+        },
+        "tooltip": [
+          {"field": "state_name", "type": "nominal", "title": "Territory"},
+          {"field": "total_expected", "type": "quantitative", "title": "Expected", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "point", "filled": true, "size": 70, "color": "#1F3A52"},
+      "encoding": {
+        "y": {"field": "state_name", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "x": {"field": "delivered_pct", "type": "quantitative"},
+        "opacity": {
+          "condition": {"test": "datum.state == highlighted_state", "value": 1},
+          "value": 0.35
+        },
+        "tooltip": [
+          {"field": "state_name", "type": "nominal", "title": "Territory"},
+          {"field": "delivered_pct", "type": "quantitative", "title": "% Delivered", "format": ".1f"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "view": {"stroke": null}
+  }
+}

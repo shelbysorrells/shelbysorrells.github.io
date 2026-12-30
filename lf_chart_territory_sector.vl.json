@@ -1,0 +1,51 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 320,
+  "background": "transparent",
+  "params": [
+    {
+      "name": "territory_select",
+      "value": "PR",
+      "bind": {
+        "input": "select",
+        "options": ["AS", "FM", "GU", "MH", "MP", "PR", "PW", "VI"],
+        "labels": ["American Samoa", "Micronesia", "Guam", "Marshall Islands", "N. Mariana Islands", "Puerto Rico", "Palau", "U.S. Virgin Islands"],
+        "name": "Select a territory: "
+      }
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territory_sector.json"
+  },
+  "transform": [
+    {"filter": "datum.state == territory_select"},
+    {"filter": "datum.total_disrupted > 0"}
+  ],
+  "layer": [
+    {
+      "mark": {"type": "bar", "color": "#1F3A52", "cornerRadiusEnd": 3},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": "-x"},
+        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
+        "tooltip": [
+          {"field": "sector", "type": "nominal", "title": "Sector"},
+          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
+      "encoding": {
+        "y": {"field": "sector", "type": "nominal", "sort": "-x"},
+        "x": {"field": "total_disrupted", "type": "quantitative"},
+        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "view": {"stroke": null}
+  }
+}
