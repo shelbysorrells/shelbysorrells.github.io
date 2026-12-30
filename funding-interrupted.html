@@ -401,10 +401,12 @@
 
         .chart-pair .map-col {
             flex: 2 1 380px;
+            order: 2;
         }
 
         .chart-pair .sector-col {
             flex: 1 1 280px;
+            order: 1;
         }
 
         .conclusions-box {
@@ -707,7 +709,7 @@
 
         <div class="chart-pair">
             <div class="map-col">
-                <div id="statesView">
+                <div id="statesView" style="margin-top: -8px;">
                     <div class="chart-title">Expected vs. Delivered, by State</div>
                     <div class="chart-subtitle">Grey = 100% expected; navy = share actually delivered</div>
                     <div class="chart-block">
