@@ -25,7 +25,7 @@
       }
     },
     {
-      "mark": {"type": "point", "filled": true, "size": 70, "color": "#A8ACB0"},
+      "mark": {"type": "point", "filled": true, "size": 70, "color": "#E8A33D"},
       "encoding": {
         "y": {"field": "state_name", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
         "x": {"field": "expected_pct", "type": "quantitative"},
