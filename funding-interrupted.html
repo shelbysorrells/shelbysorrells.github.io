@@ -660,19 +660,34 @@
                 <span class="number">$145.2B</span>
                 <span class="label">in federal funding disrupted since January 2025.</span>
             </div>
-           
         </div>
         <div class="chart-title">Disrupted Funding by Sector</div>
-        <div class="chart-subtitle">Total federal funding disrupted, by sector</div>
+        <div class="chart-subtitle" id="sectorChartSubtitle">Total federal funding disrupted, by sector</div>
+        <div class="zoom-to-row">
+            <label for="sectorViewSelect">View: </label>
+            <select id="sectorViewSelect">
+                <option value="total">Total disrupted</option>
+                <option value="expected">Expected vs. delivered</option>
+            </select>
+        </div>
         <div class="chart-block">
-            <figure id="chartLocation1"></figure>
-            <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_sector.json" target="_blank">Data (JSON)</a>
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json" target="_blank">Chart specification</a>
+            <div id="sectorTotalView">
+                <figure id="chartLocation1"></figure>
+                <div class="chart-downloads">
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_sector.json" target="_blank">Data (JSON)</a>
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json" target="_blank">Chart specification</a>
+                </div>
+            </div>
+            <div id="sectorDumbbellView" style="display: none;">
+                <figure id="chartLocation9"></figure>
+                <div class="chart-downloads">
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json" target="_blank">Data (JSON)</a>
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json" target="_blank">Chart specification</a>
+                </div>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Data from the Lost Funds Project (lostfunds.org), a joint project of States United Democracy Center and Grant Witness. Figures drawn primarily from USAspending.gov, supplemented by agency communications, litigation filings, and press coverage. Figures current as of December 1, 2026.</p>
+                <p>Data from the Lost Funds Project (lostfunds.org), a joint project of States United Democracy Center and Grant Witness. Figures drawn from USAspending.gov, supplemented by agency communications, litigation filings, and press coverage. Figures current as of December 1, 2026. "Expected vs. delivered" excludes Employment and Labor: several impacts show $0 expected, making its rate meaningless.</p>
             </details>
         </div>
 
@@ -849,9 +864,8 @@
                 cuts relative to what they expected.
             </p>
             <p class="limits">
-                Limits: "expected" funding is Lost Funds' estimate; "no
-                known litigation" may mean no lawsuit yet, not safety.
-                Data extracted December 1, 2026.
+                Limits: "expected" funding is Lost Funds' estimate. Data
+                extracted December 1, 2026.
             </p>
         </div>
 
@@ -863,8 +877,8 @@
                 week via a scheduled GitHub Actions workflow.
             </p>
             <p>
-                AI disclosure: Claude (Anthropic) assisted with code and data
-                cleaning, per this course's AI-use guidelines.
+                AI disclosure: Claude (Anthropic) assisted with code and
+                data cleaning, per this course's AI-use guidelines.
             </p>
         </div>
 
@@ -1065,6 +1079,29 @@
     var searchInputEl = document.getElementById('searchInput');
     if (searchInputEl) {
         searchInputEl.addEventListener('input', renderSearchResults);
+    }
+
+    var sectorDumbbellEmbedded = false;
+    var sectorViewSelect = document.getElementById('sectorViewSelect');
+    if (sectorViewSelect) {
+        sectorViewSelect.addEventListener('change', function () {
+            var totalView = document.getElementById('sectorTotalView');
+            var dumbbellView = document.getElementById('sectorDumbbellView');
+            var subtitle = document.getElementById('sectorChartSubtitle');
+            if (sectorViewSelect.value === 'expected') {
+                totalView.style.display = 'none';
+                dumbbellView.style.display = 'block';
+                subtitle.textContent = 'Navy = share delivered; amber = share disrupted, by sector';
+                if (!sectorDumbbellEmbedded) {
+                    sectorDumbbellEmbedded = true;
+                    embedChart('#chartLocation9', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json");
+                }
+            } else {
+                totalView.style.display = 'block';
+                dumbbellView.style.display = 'none';
+                subtitle.textContent = 'Total federal funding disrupted, by sector';
+            }
+        });
     }
 
     var territoriesEmbedded = false;
