@@ -27,7 +27,7 @@
     {
       "mark": {"type": "bar", "color": "#1F3A52", "cornerRadiusEnd": 3},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "title": null, "sort": "-x"},
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "total_disrupted", "order": "descending"}},
         "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
         "tooltip": [
           {"field": "sector", "type": "nominal", "title": "Sector"},
@@ -39,7 +39,7 @@
       "transform": [{"filter": "!datum.label_inside"}],
       "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": "-x"},
+        "y": {"field": "sector", "type": "nominal", "sort": {"field": "total_disrupted", "order": "descending"}},
         "x": {"field": "total_disrupted", "type": "quantitative"},
         "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
       }
@@ -48,7 +48,7 @@
       "transform": [{"filter": "datum.label_inside"}],
       "mark": {"type": "text", "align": "right", "dx": -6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#FFFFFF"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": "-x"},
+        "y": {"field": "sector", "type": "nominal", "sort": {"field": "total_disrupted", "order": "descending"}},
         "x": {"field": "total_disrupted", "type": "quantitative"},
         "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
       }
