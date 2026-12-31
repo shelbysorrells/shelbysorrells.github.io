@@ -65,7 +65,7 @@
       "mark": {"type": "text", "align": "left", "fontSize": 13, "fontWeight": "bold", "color": "#1A1A1A"},
       "encoding": {
         "x": {"value": 0},
-        "y": {"value": 8},
+        "y": {"value": -12},
         "text": {"value": "Avg across territories: 43.0% delivered"}
       }
     }
