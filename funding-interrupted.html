@@ -957,10 +957,16 @@
     }
 
     function fitSvg(frame) {
-        var svg = frame.querySelector('svg');
-        if (!svg || svg.getAttribute('viewBox')) return;
-        var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
-        if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+        // Wait a frame so the browser's layout has fully settled to its
+        // final width before we measure and lock in the SVG's size.
+        // Measuring too early can lock in a too-small size, which CSS
+        // then stretches larger, pixelating all the chart's text.
+        requestAnimationFrame(function () {
+            var svg = frame.querySelector('svg');
+            if (!svg || svg.getAttribute('viewBox')) return;
+            var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
+            if (w && h) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+        });
     }
 
     // Scroll progress bar
