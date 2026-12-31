@@ -23,7 +23,7 @@
     {"filter": "datum.total_disrupted > 0"},
     {"calculate": "datum.total_disrupted", "as": "sort_key"},
     {"joinaggregate": [{"op": "max", "field": "total_disrupted", "as": "row_max"}]},
-    {"calculate": "datum.total_disrupted > datum.row_max * 0.5", "as": "label_inside"}
+    {"calculate": "datum.total_disrupted > datum.row_max * 0.2", "as": "label_inside"}
   ],
   "layer": [
     {
