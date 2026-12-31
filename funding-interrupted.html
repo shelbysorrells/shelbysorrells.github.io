@@ -689,6 +689,10 @@
                 </div>
             </div>
             <div id="sectorDumbbellView" style="display: none;">
+                <div class="search-legend">
+                    <span><span class="dot" style="background: #E8A33D;"></span>Expected</span>
+                    <span><span class="dot" style="background: #1F3A52;"></span>Delivered</span>
+                </div>
                 <figure id="chartLocation9"><div class="chart-loading">Loading chart…</div></figure>
                 <div class="chart-downloads">
                     <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json" target="_blank">Data (JSON)</a>
@@ -722,18 +726,23 @@
         </div>
 
         <div class="zoom-to-row">
-            <label for="zoomToSelect">Zoom to: </label>
+            <label for="zoomToSelect">Filter by: </label>
             <select id="zoomToSelect">
                 <option value="states">All 50 states</option>
                 <option value="territories">U.S. territories only</option>
             </select>
         </div>
+        <div id="stateSelectContainer" class="zoom-to-row"></div>
+        <div id="territorySelectContainer" class="zoom-to-row" style="display: none;"></div>
 
         <div class="chart-pair">
             <div class="map-col">
                 <div id="statesView">
                     <div class="chart-title">Expected vs. Delivered, by State</div>
-                    <div class="chart-subtitle">Amber = 100% expected; navy = share actually delivered</div>
+                    <div class="search-legend">
+                        <span><span class="dot" style="background: #E8A33D;"></span>Expected</span>
+                        <span><span class="dot" style="background: #1F3A52;"></span>Delivered</span>
+                    </div>
                     <div class="chart-block">
                         <figure id="chartLocation2"></figure>
                         <div class="chart-downloads">
@@ -744,7 +753,10 @@
                 </div>
                 <div id="territoriesView" style="display: none;">
                     <div class="chart-title">Expected vs. Delivered, by Territory</div>
-                    <div class="chart-subtitle">Amber = 100% expected; navy = share actually delivered</div>
+                    <div class="search-legend">
+                        <span><span class="dot" style="background: #E8A33D;"></span>Expected</span>
+                        <span><span class="dot" style="background: #1F3A52;"></span>Delivered</span>
+                    </div>
                     <div class="chart-block">
                         <figure id="chartLocation7"><div class="chart-loading">Loading chart…</div></figure>
                         <div class="chart-downloads">
@@ -816,9 +828,8 @@
         <h2 id="litigation">What happens when it goes to court</h2>
         <div class="section-body">
             <p>
-                Most disrupted funding never faced a legal challenge.
-                Courts restored $25.5 billion, versus just $302 million
-                confirmed permanently lost.
+                Most disrupted funding never faced a legal challenge. Of
+                the $49.8 billion that did, courts restored $25.5 billion.
             </p>
         </div>
         <div class="chart-title">Litigation Outcomes</div>
@@ -870,7 +881,7 @@
                 just slowed, a tactic nearly impossible to challenge in
                 court. Yet when money did reach a judge, courts restored it
                 80 times more often than they confirmed it gone. Puerto
-                Rico and American Samoa, not any state, bore the deepest
+                Rico and American Samoa bore the deepest
                 cuts relative to what they expected.
             </p>
             <p class="limits">
@@ -1105,7 +1116,7 @@
             if (sectorViewSelect.value === 'expected') {
                 totalView.style.display = 'none';
                 dumbbellView.style.display = 'block';
-                subtitle.textContent = 'Navy = share delivered; amber = share disrupted, by sector';
+                subtitle.textContent = 'Share of expected funding delivered vs. disrupted, by sector';
                 if (!sectorDumbbellEmbedded) {
                     sectorDumbbellEmbedded = true;
                     embedChart('#chartLocation9', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json");
@@ -1126,11 +1137,15 @@
             var territoriesView = document.getElementById('territoriesView');
             var stateSectorView = document.getElementById('stateSectorView');
             var territorySectorView = document.getElementById('territorySectorView');
+            var stateSelectContainer = document.getElementById('stateSelectContainer');
+            var territorySelectContainer = document.getElementById('territorySelectContainer');
             if (zoomToSelect.value === 'territories') {
                 statesView.style.display = 'none';
                 territoriesView.style.display = 'block';
                 stateSectorView.style.display = 'none';
                 territorySectorView.style.display = 'block';
+                stateSelectContainer.style.display = 'none';
+                territorySelectContainer.style.display = 'block';
                 // The fade-in scroll animation's observer can never detect
                 // this element while it's hidden (display: none), so it
                 // never gets marked "revealed". Force it visible here.
@@ -1161,6 +1176,8 @@
                 territoriesView.style.display = 'none';
                 stateSectorView.style.display = 'block';
                 territorySectorView.style.display = 'none';
+                stateSelectContainer.style.display = 'block';
+                territorySelectContainer.style.display = 'none';
             }
         });
     }
@@ -1169,6 +1186,8 @@
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json?v=2");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json");
 
+    // Map and state-sector chart are linked: picking a state in the
+    // dropdown also highlights it on the map, via a shared signal.
     Promise.all([
         embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json?v=2"),
         embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json?v=6")
