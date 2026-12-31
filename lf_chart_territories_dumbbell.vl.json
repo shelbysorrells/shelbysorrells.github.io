@@ -54,6 +54,20 @@
           {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
         ]
       }
+    },
+    {
+      "mark": {"type": "rule", "strokeDash": [4, 3], "color": "#1A1A1A", "strokeWidth": 1.5},
+      "encoding": {
+        "x": {"datum": 43.0}
+      }
+    },
+    {
+      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 13, "fontWeight": "bold", "color": "#1A1A1A"},
+      "encoding": {
+        "x": {"datum": 43.0},
+        "y": {"value": 8},
+        "text": {"value": "Avg across territories: 43.0% delivered"}
+      }
     }
   ],
   "config": {
