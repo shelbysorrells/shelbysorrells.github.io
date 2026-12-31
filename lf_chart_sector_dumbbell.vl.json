@@ -13,7 +13,7 @@
     {
       "mark": {"type": "bar", "color": "#1F3A52"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "sort_key", "order": "descending"}},
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "sort_key", "op": "max", "order": "descending"}},
         "x": {"field": "zero", "type": "quantitative", "title": "% of expected funding", "scale": {"domain": [0, 100]}, "axis": {"grid": false}},
         "x2": {"field": "delivered_pct"},
         "tooltip": [
@@ -26,7 +26,7 @@
     {
       "mark": {"type": "bar", "color": "#E8A33D"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": {"field": "sort_key", "order": "descending"}},
+        "y": {"field": "sector", "type": "nominal", "sort": {"field": "sort_key", "op": "max", "order": "descending"}},
         "x": {"field": "delivered_pct", "type": "quantitative"},
         "x2": {"field": "hundred"},
         "tooltip": [
