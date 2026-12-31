@@ -11,7 +11,8 @@
         "input": "select",
         "options": ["AS", "FM", "GU", "MH", "MP", "PR", "PW", "VI"],
         "labels": ["American Samoa", "Micronesia", "Guam", "Marshall Islands", "N. Mariana Islands", "Puerto Rico", "Palau", "U.S. Virgin Islands"],
-        "name": "Select a territory: "
+        "name": "Select a territory: ",
+        "element": "#territorySelectContainer"
       }
     }
   ],
