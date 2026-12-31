@@ -358,6 +358,16 @@
             width: 100%;
         }
 
+        .chart-loading {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+            color: var(--grey);
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
         .zoom-to-row {
             font-size: 0.95rem;
             margin: 24px 0 0 0;
@@ -679,7 +689,7 @@
                 </div>
             </div>
             <div id="sectorDumbbellView" style="display: none;">
-                <figure id="chartLocation9"></figure>
+                <figure id="chartLocation9"><div class="chart-loading">Loading chart…</div></figure>
                 <div class="chart-downloads">
                     <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json" target="_blank">Data (JSON)</a>
                     <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json" target="_blank">Chart specification</a>
@@ -736,7 +746,7 @@
                     <div class="chart-title">Expected vs. Delivered, by Territory</div>
                     <div class="chart-subtitle">Amber = 100% expected; navy = share actually delivered</div>
                     <div class="chart-block">
-                        <figure id="chartLocation7"></figure>
+                        <figure id="chartLocation7"><div class="chart-loading">Loading chart…</div></figure>
                         <div class="chart-downloads">
                             <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json" target="_blank">Data (JSON)</a>
                             <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json" target="_blank">Chart specification</a>
@@ -760,7 +770,7 @@
                     <div class="chart-title">Disrupted Funding by Sector, by Territory</div>
                     <div class="chart-subtitle">Pick a territory to see its own breakdown</div>
                     <div class="chart-block">
-                        <figure id="chartLocation8"></figure>
+                        <figure id="chartLocation8"><div class="chart-loading">Loading chart…</div></figure>
                         <div class="chart-downloads">
                             <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territory_sector.json" target="_blank">Data (JSON)</a>
                             <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json" target="_blank">Chart specification</a>
@@ -1159,11 +1169,9 @@
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json?v=2");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json");
 
-    // Map and state-sector chart are linked: picking a state in the
-    // dropdown also highlights it on the map, via a shared signal.
     Promise.all([
-        embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json"),
-        embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json?v=4")
+        embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json?v=2"),
+        embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json?v=6")
     ]).then(function (results) {
         var mapResult = results[0];
         var stateSectorResult = results[1];
