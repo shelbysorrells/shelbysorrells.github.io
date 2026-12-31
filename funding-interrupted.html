@@ -840,7 +840,7 @@
                 <span><span class="dot" style="background: #8E2D8E;"></span>Never meaningfully begun</span>
             </div>
             <div class="search-box">
-                <input type="text" id="searchInput" placeholder="e.g. California, Head Start, disaster relief..." value="Health">
+                <input type="text" id="searchInput" placeholder="e.g. California, Energy" value="Health">
             </div>
             <div class="search-count" id="searchCount"></div>
             <div class="search-results" id="searchResults"></div>
@@ -849,7 +849,7 @@
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Full Lost Funds dataset, filtered live in-browser. Litigation status reflects the procedural status of related court cases, not necessarily whether funding has actually been restored. Clicking a result links to the original press coverage Lost Funds compiled for each impact.</p>
+                <p>Full Lost Funds dataset, filtered live in-browser. Separate comma-separated terms (e.g. "California, Energy") to narrow results to rows matching all terms. Litigation status reflects the procedural status of related court cases, not necessarily whether funding has actually been restored. Clicking a result links to the original press coverage Lost Funds compiled for each impact.</p>
             </details>
         </div>
 
@@ -1019,21 +1019,25 @@
         var resultsEl = document.getElementById('searchResults');
         if (!input || !countEl || !resultsEl) return;
 
-        var query = input.value.trim().toLowerCase();
+        var rawQuery = input.value.trim().toLowerCase();
         resultsEl.innerHTML = '';
 
-        if (!query) {
+        if (!rawQuery) {
             countEl.textContent = '';
             return;
         }
 
+        var terms = rawQuery.split(',').map(function (t) { return t.trim(); }).filter(function (t) { return t.length > 0; });
+
         var matches = searchData.filter(function (d) {
             var fullName = d.state && stateNames[d.state] ? stateNames[d.state].toLowerCase() : '';
-            return (d.state && d.state.toLowerCase().indexOf(query) !== -1) ||
-                   (fullName && fullName.indexOf(query) !== -1) ||
-                   (d.sector && d.sector.toLowerCase().indexOf(query) !== -1) ||
-                   (d.impact && d.impact.toLowerCase().indexOf(query) !== -1) ||
-                   (d.recipients && d.recipients.toLowerCase().indexOf(query) !== -1);
+            return terms.every(function (term) {
+                return (d.state && d.state.toLowerCase().indexOf(term) !== -1) ||
+                       (fullName && fullName.indexOf(term) !== -1) ||
+                       (d.sector && d.sector.toLowerCase().indexOf(term) !== -1) ||
+                       (d.impact && d.impact.toLowerCase().indexOf(term) !== -1) ||
+                       (d.recipients && d.recipients.toLowerCase().indexOf(term) !== -1);
+            });
         });
 
         matches.sort(function (a, b) { return b.disrupted - a.disrupted; });
