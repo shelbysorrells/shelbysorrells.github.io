@@ -22,9 +22,17 @@
     {"filter": "datum.state == territory_select"},
     {"filter": "datum.total_disrupted > 0"},
     {"calculate": "datum.total_disrupted", "as": "sort_key"},
-    {"calculate": "datum.total_disrupted >= 1000000000 ? '$' + format(datum.total_disrupted / 1000000000, '.2f') + 'B' : datum.total_disrupted >= 1000000 ? '$' + format(datum.total_disrupted / 1000000, '.1f') + 'M' : '$' + format(datum.total_disrupted / 1000, '.0f') + 'K'", "as": "short_label"}
+    {"calculate": "datum.total_disrupted >= 1000000000 ? '$' + format(datum.total_disrupted / 1000000000, '.2f') + 'B' : datum.total_disrupted >= 1000000 ? '$' + format(datum.total_disrupted / 1000000, '.1f') + 'M' : '$' + format(datum.total_disrupted / 1000, '.0f') + 'K'", "as": "short_label"},
+    {"joinaggregate": [{"op": "max", "field": "total_disrupted", "as": "row_max"}]},
+    {"calculate": "datum.row_max * 1.18", "as": "padding_point"}
   ],
   "layer": [
+    {
+      "mark": {"type": "point", "opacity": 0},
+      "encoding": {
+        "x": {"field": "padding_point", "type": "quantitative"}
+      }
+    },
     {
       "mark": {"type": "bar", "color": "#1F3A52", "cornerRadiusEnd": 3},
       "encoding": {
