@@ -62,9 +62,9 @@
       }
     },
     {
-      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 13, "fontWeight": "bold", "color": "#1A1A1A"},
+      "mark": {"type": "text", "align": "left", "fontSize": 13, "fontWeight": "bold", "color": "#1A1A1A"},
       "encoding": {
-        "x": {"datum": 57.6},
+        "x": {"value": 0},
         "y": {"value": -8},
         "text": {"value": "Avg across states: 57.6% delivered"}
       }
