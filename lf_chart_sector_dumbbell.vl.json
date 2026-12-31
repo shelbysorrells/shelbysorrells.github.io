@@ -6,12 +6,15 @@
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json"
   },
+  "transform": [
+    {"calculate": "datum.disruption_rate_pct", "as": "sort_key"}
+  ],
   "layer": [
     {
       "mark": {"type": "bar", "color": "#1F3A52"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "disruption_rate_pct", "order": "descending"}},
-        "x": {"datum": 0, "type": "quantitative", "title": "% of expected funding", "scale": {"domain": [0, 100]}, "axis": {"grid": false}},
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "sort_key", "order": "descending"}},
+        "x": {"field": "zero", "type": "quantitative", "title": "% of expected funding", "scale": {"domain": [0, 100]}, "axis": {"grid": false}},
         "x2": {"field": "delivered_pct"},
         "tooltip": [
           {"field": "sector", "type": "nominal", "title": "Sector"},
@@ -23,9 +26,9 @@
     {
       "mark": {"type": "bar", "color": "#E8A33D"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": {"field": "disruption_rate_pct", "order": "descending"}},
+        "y": {"field": "sector", "type": "nominal", "sort": {"field": "sort_key", "order": "descending"}},
         "x": {"field": "delivered_pct", "type": "quantitative"},
-        "x2": {"datum": 100},
+        "x2": {"field": "hundred"},
         "tooltip": [
           {"field": "sector", "type": "nominal", "title": "Sector"},
           {"field": "disruption_rate_pct", "type": "quantitative", "title": "% Disrupted", "format": ".1f"},
