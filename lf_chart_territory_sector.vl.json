@@ -24,7 +24,7 @@
     {"calculate": "datum.total_disrupted", "as": "sort_key"},
     {"calculate": "datum.total_disrupted >= 1000000000 ? '$' + format(datum.total_disrupted / 1000000000, '.2f') + 'B' : datum.total_disrupted >= 1000000 ? '$' + format(datum.total_disrupted / 1000000, '.1f') + 'M' : '$' + format(datum.total_disrupted / 1000, '.0f') + 'K'", "as": "short_label"},
     {"joinaggregate": [{"op": "max", "field": "total_disrupted", "as": "row_max"}]},
-    {"calculate": "datum.row_max * 1.18", "as": "padding_point"}
+    {"calculate": "datum.row_max * 1.35", "as": "padding_point"}
   ],
   "layer": [
     {
