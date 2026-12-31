@@ -21,7 +21,7 @@
     {"filter": "datum.state == state_select"},
     {"filter": "datum.total_disrupted > 0"},
     {"joinaggregate": [{"op": "max", "field": "total_disrupted", "as": "row_max"}]},
-    {"calculate": "datum.total_disrupted > datum.row_max * 0.75", "as": "label_inside"},
+    {"calculate": "datum.total_disrupted > datum.row_max * 0.5", "as": "label_inside"},
     {"calculate": "datum.total_disrupted", "as": "sort_key"}
   ],
   "layer": [
