@@ -22,8 +22,7 @@
     {"filter": "datum.state == territory_select"},
     {"filter": "datum.total_disrupted > 0"},
     {"calculate": "datum.total_disrupted", "as": "sort_key"},
-    {"joinaggregate": [{"op": "max", "field": "total_disrupted", "as": "row_max"}]},
-    {"calculate": "datum.total_disrupted > datum.row_max * 0.2", "as": "label_inside"}
+    {"calculate": "datum.total_disrupted >= 1000000000 ? '$' + format(datum.total_disrupted / 1000000000, '.2f') + 'B' : datum.total_disrupted >= 1000000 ? '$' + format(datum.total_disrupted / 1000000, '.1f') + 'M' : '$' + format(datum.total_disrupted / 1000, '.0f') + 'K'", "as": "short_label"}
   ],
   "layer": [
     {
@@ -38,21 +37,11 @@
       }
     },
     {
-      "transform": [{"filter": "!datum.label_inside"}],
       "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
       "encoding": {
         "y": {"field": "sector", "type": "nominal", "sort": {"field": "sort_key", "op": "max", "order": "descending"}},
         "x": {"field": "total_disrupted", "type": "quantitative"},
-        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
-      }
-    },
-    {
-      "transform": [{"filter": "datum.label_inside"}],
-      "mark": {"type": "text", "align": "right", "dx": -6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#FFFFFF"},
-      "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": {"field": "sort_key", "op": "max", "order": "descending"}},
-        "x": {"field": "total_disrupted", "type": "quantitative"},
-        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
+        "text": {"field": "short_label", "type": "nominal"}
       }
     }
   ],
