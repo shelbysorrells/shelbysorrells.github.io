@@ -1,0 +1,162 @@
+[
+  {
+    "sector": "Commerce",
+    "expected_pct": 100.0,
+    "delivered_pct": 4.6,
+    "disruption_rate_pct": 95.4,
+    "total_disrupted": 7139408408.0,
+    "total_expected": 7480276193.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Environment",
+    "expected_pct": 100.0,
+    "delivered_pct": 5.5,
+    "disruption_rate_pct": 94.5,
+    "total_disrupted": 19563871329.0,
+    "total_expected": 20694472681.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Housing",
+    "expected_pct": 100.0,
+    "delivered_pct": 7.2,
+    "disruption_rate_pct": 92.8,
+    "total_disrupted": 1295111221.0,
+    "total_expected": 1395830777.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Energy",
+    "expected_pct": 100.0,
+    "delivered_pct": 12.2,
+    "disruption_rate_pct": 87.8,
+    "total_disrupted": 7445064666.0,
+    "total_expected": 8476169144.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Transportation",
+    "expected_pct": 100.0,
+    "delivered_pct": 24.8,
+    "disruption_rate_pct": 75.2,
+    "total_disrupted": 7844406285.0,
+    "total_expected": 10433222631.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Agriculture",
+    "expected_pct": 100.0,
+    "delivered_pct": 29.3,
+    "disruption_rate_pct": 70.7,
+    "total_disrupted": 768290685.0,
+    "total_expected": 1087357652.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Science and Technology",
+    "expected_pct": 100.0,
+    "delivered_pct": 33.5,
+    "disruption_rate_pct": 66.5,
+    "total_disrupted": 7279444125.0,
+    "total_expected": 10944989813.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Economic Development",
+    "expected_pct": 100.0,
+    "delivered_pct": 34.8,
+    "disruption_rate_pct": 65.2,
+    "total_disrupted": 88958529.0,
+    "total_expected": 136338063.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Natural Resources",
+    "expected_pct": 100.0,
+    "delivered_pct": 36.6,
+    "disruption_rate_pct": 63.4,
+    "total_disrupted": 8007793.0,
+    "total_expected": 12623934.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Education",
+    "expected_pct": 100.0,
+    "delivered_pct": 39.8,
+    "disruption_rate_pct": 60.2,
+    "total_disrupted": 2897283790.0,
+    "total_expected": 4812773633.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Disaster Relief",
+    "expected_pct": 100.0,
+    "delivered_pct": 50.0,
+    "disruption_rate_pct": 50.0,
+    "total_disrupted": 24734504350.0,
+    "total_expected": 49447121495.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Justice and Legal",
+    "expected_pct": 100.0,
+    "delivered_pct": 61.6,
+    "disruption_rate_pct": 38.4,
+    "total_disrupted": 961241391.0,
+    "total_expected": 2503420684.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Social Services",
+    "expected_pct": 100.0,
+    "delivered_pct": 62.9,
+    "disruption_rate_pct": 37.1,
+    "total_disrupted": 1448213545.0,
+    "total_expected": 3901341706.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Food and Nutrition",
+    "expected_pct": 100.0,
+    "delivered_pct": 81.3,
+    "disruption_rate_pct": 18.7,
+    "total_disrupted": 31788289366.0,
+    "total_expected": 170095762712.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Health",
+    "expected_pct": 100.0,
+    "delivered_pct": 89.0,
+    "disruption_rate_pct": 11.0,
+    "total_disrupted": 31660880037.0,
+    "total_expected": 288602983598.0,
+    "zero": 0,
+    "hundred": 100
+  },
+  {
+    "sector": "Culture",
+    "expected_pct": 100.0,
+    "delivered_pct": 97.0,
+    "disruption_rate_pct": 3.0,
+    "total_disrupted": 4712620.0,
+    "total_expected": 159485035.0,
+    "zero": 0,
+    "hundred": 100
+  }
+]
