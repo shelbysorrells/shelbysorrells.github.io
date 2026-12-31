@@ -20,13 +20,14 @@
   },
   "transform": [
     {"filter": "datum.state == territory_select"},
-    {"filter": "datum.total_disrupted > 0"}
+    {"filter": "datum.total_disrupted > 0"},
+    {"calculate": "datum.total_disrupted", "as": "sort_key"}
   ],
   "layer": [
     {
       "mark": {"type": "bar", "color": "#1F3A52", "cornerRadiusEnd": 3},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "total_disrupted", "order": "descending"}},
+        "y": {"field": "sector", "type": "nominal", "title": null, "sort": {"field": "sort_key", "order": "descending"}},
         "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}},
         "tooltip": [
           {"field": "sector", "type": "nominal", "title": "Sector"},
@@ -37,7 +38,7 @@
     {
       "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": {"field": "total_disrupted", "order": "descending"}},
+        "y": {"field": "sector", "type": "nominal", "sort": {"field": "sort_key", "order": "descending"}},
         "x": {"field": "total_disrupted", "type": "quantitative"},
         "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
       }
