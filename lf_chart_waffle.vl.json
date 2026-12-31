@@ -16,7 +16,7 @@
         "domain": ["Funding slowdown", "Cut-off mid-program", "Never meaningfully begun"],
         "range": ["#E8A33D", "#1F3A52", "#8E2D8E"]
       },
-      "legend": {"title": "Each square = 1% of $145.2B", "orient": "bottom", "columns": 3, "labelFontSize": 10}
+      "legend": {"title": "Each square = 1% of $145.2B", "orient": "top", "direction": "horizontal", "columns": 3, "labelFontSize": 10}
     },
     "tooltip": [
       {"field": "archetype", "type": "nominal", "title": "Type"}
