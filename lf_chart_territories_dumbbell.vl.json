@@ -2,7 +2,7 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "width": "container",
   "height": 260,
-  "padding": {"top": 20, "bottom": 0, "left": 0, "right": 0},
+  "padding": {"top": 36, "bottom": 0, "left": 0, "right": 0},
   "background": "transparent",
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json"
