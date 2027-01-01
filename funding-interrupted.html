@@ -762,7 +762,7 @@
                 <li><a href="#litigation">Litigation</a></li>
                 <li><a href="#search">Search</a></li>
                 <li><a href="#conclusions">Conclusions</a></li>
-                <li><a href="#tools">Tools</a></li>
+                <li><a href="#tools-and-challenges">Tools & Challenges</a></li>
             </ul>
         </div>
 
@@ -772,8 +772,7 @@
                 This project measures how much federal funding has been
                 disrupted since January 2025, which states, territories,
                 and sectors were hit hardest relative to what they
-                expected, how that money was disrupted (formally canceled
-                versus merely slowed), and how often litigation has
+                expected, how that money was disrupted, and how often litigation has
                 reversed these disruptions.
             </p>
         </div>
@@ -814,7 +813,7 @@
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Data from the Lost Funds Project (lostfunds.org), a joint project of States United Democracy Center and Grant Witness, downloaded directly as a CSV export from their public data page (no API or scraping). <code>scripts/update_data.py</code> re-downloads it and rebuilds every JSON file this page reads from. Figures drawn from USAspending.gov, supplemented by agency communications, litigation filings, and press coverage. "Expected vs. delivered" excludes Employment and Labor: several impacts show $0 expected, making its rate meaningless.</p>
+                <p>Data from the Lost Funds Project (lostfunds.org), a joint project of States United Democracy Center and Grant Witness, downloaded as a CSV export from their public data page. <code>scripts/update_data.py</code> re-downloads it and rebuilds every JSON file this page reads from. Figures drawn from USAspending.gov, supplemented by agency communications, litigation filings, and press coverage. "Expected vs. delivered" excludes Employment and Labor: several impacts show $0 expected, making its rate meaningless.</p>
             </details>
         </div>
 
@@ -901,7 +900,7 @@
         </div>
         <details>
             <summary>Notes for replication</summary>
-            <p>Each state's amber dot sits at 100% (expected); the navy dot shows the share actually delivered (100% minus the disruption rate). The dashed line marks the simple average "% delivered" across all 50 states + DC (57.6%), not weighted by dollar size. The territories chart uses the same approach with its own average (43.0%). Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors where no state-level baseline exists. Selecting a state or territory in the dropdown also highlights its row in the chart. </p>
+            <p>Each state's amber dot sits at 100% (expected); the navy dot shows the share actually delivered (100% minus the disruption rate). The dashed line marks the average "% delivered" across all 50 states + DC (57.6%), not weighted by dollar size. The territories chart uses the same approach with its own average (43.0%). Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors where no state-level baseline exists. </p>
         </details>
 
         <h2 id="size-vs-rate">What else lines up with higher disruption?</h2>
@@ -939,8 +938,7 @@
                     <p>
                         Most of the money, $96.3 billion, was never
                         formally canceled, just slowed. A slowdown leaves
-                        no single decision to challenge in court, explaining
-                        the sparse litigation records below.
+                        no single decision to challenge in court.
                     </p>
                 </div>
             </div>
@@ -1015,8 +1013,7 @@
             <p>
                 Most of the $145.2 billion was slowed, not canceled
                 outright. By dollar value, funding recorded as permanently
-                restored outweighs funding confirmed permanently lost by a
-                factor of roughly 84 to 1. Puerto Rico and American Samoa
+                restored outweighs funding confirmed permanently lost by roughly 84 to 1. Puerto Rico and American Samoa
                 bore the deepest cuts relative to what they expected.
             </p>
             <p class="limits">
@@ -1043,9 +1040,7 @@
                 The biggest cleaning challenge was the press-coverage
                 field: some rows cited multiple sources joined into one
                 string, producing broken links when used directly; the fix
-                keeps only the first source per row. A second challenge
-                was matching state abbreviations to full names for search,
-                solved with a lookup table.
+                keeps only the first source per row.
             </p>
             <p>
                 <a href="https://github.com/shelbysorrells/shelbysorrells.github.io" target="_blank">Full repository</a> &middot;
@@ -1054,7 +1049,7 @@
                 <a href="https://github.com/shelbysorrells/shelbysorrells.github.io/blob/main/README.md" target="_blank">README</a>
             </p>
             <p>
-                Claude (Anthropic) assisted with code and
+                Claude assisted with code and
                 data cleaning, per this course's AI-use guidelines.
             </p>
         </div>
