@@ -1,0 +1,157 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Scatter plot of US states on the first two principal components of the sector mix of their disrupted funding, coloured and shaped by k-means cluster. Rebuilt weekly by scripts/update_data.py.",
+  "width": "container",
+  "height": 420,
+  "background": "transparent",
+  "padding": {
+    "top": 10,
+    "bottom": 0,
+    "left": 0,
+    "right": 14
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_clusters.json"
+  },
+  "encoding": {
+    "x": {
+      "field": "pc1",
+      "type": "quantitative",
+      "title": "Principal component 1",
+      "axis": {
+        "grid": false
+      }
+    },
+    "y": {
+      "field": "pc2",
+      "type": "quantitative",
+      "title": "Principal component 2",
+      "axis": {
+        "grid": false
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 90,
+        "opacity": 0.9
+      },
+      "encoding": {
+        "color": {
+          "field": "cluster_name",
+          "type": "nominal",
+          "title": "Cluster",
+          "scale": {
+            "range": [
+              "#1F4D3A",
+              "#B8781F",
+              "#1F3A52",
+              "#8E2D8E",
+              "#5B6670",
+              "#3E7B5E"
+            ]
+          },
+          "legend": {
+            "orient": "top",
+            "labelFontSize": 11,
+            "titleFontSize": 11,
+            "labelLimit": 260,
+            "titleLimit": 120
+          }
+        },
+        "shape": {
+          "field": "cluster_name",
+          "type": "nominal",
+          "legend": null,
+          "scale": {
+            "range": [
+              "circle",
+              "square",
+              "triangle-up",
+              "diamond",
+              "cross",
+              "triangle-down"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "state",
+            "type": "nominal",
+            "title": "State"
+          },
+          {
+            "field": "cluster_name",
+            "type": "nominal",
+            "title": "Cluster"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dx": 9,
+        "dy": -7,
+        "fontSize": 9,
+        "align": "left",
+        "color": "#1F2933"
+      },
+      "encoding": {
+        "text": {
+          "field": "state",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "max",
+              "field": "silhouette",
+              "as": "sil"
+            }
+          ]
+        },
+        {
+          "calculate": "'Silhouette score: ' + format(datum.sil, '.2f') + ' (range -1 to 1; higher = clearer clusters)'",
+          "as": "sil_label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "right",
+        "baseline": "bottom",
+        "fontSize": 10,
+        "color": "#5B6670"
+      },
+      "encoding": {
+        "x": {
+          "value": "width"
+        },
+        "y": {
+          "value": "height"
+        },
+        "text": {
+          "field": "sil_label",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {
+      "labelFont": "Inter, sans-serif",
+      "titleFont": "Inter, sans-serif"
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}
