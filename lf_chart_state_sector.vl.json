@@ -6,7 +6,7 @@
   "params": [
     {
       "name": "state_select",
-      "value": "AK",
+      "value": "AL",
       "bind": {
         "input": "select",
         "options": [
@@ -109,7 +109,11 @@
       "encoding": {
         "x": {
           "field": "padding_point",
-          "type": "quantitative"
+          "type": "quantitative",
+          "axis": {
+            "grid": false,
+            "labelExpr": "datum.value >= 1000000000 ? format(datum.value / 1000000000, '.1f') + 'B' : datum.value >= 1000000 ? format(datum.value / 1000000, '.0f') + 'M' : datum.value >= 1000 ? format(datum.value / 1000, '.0f') + 'K' : datum.value"
+          }
         }
       }
     },
@@ -175,7 +179,11 @@
         },
         "x": {
           "field": "total_disrupted",
-          "type": "quantitative"
+          "type": "quantitative",
+          "axis": {
+            "grid": false,
+            "labelExpr": "datum.value >= 1000000000 ? format(datum.value / 1000000000, '.1f') + 'B' : datum.value >= 1000000 ? format(datum.value / 1000000, '.0f') + 'M' : datum.value >= 1000 ? format(datum.value / 1000, '.0f') + 'K' : datum.value"
+          }
         },
         "text": {
           "field": "short_label",
