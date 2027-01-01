@@ -4,7 +4,7 @@ A tracker of federal funding the Trump administration has cut, frozen, or
 slowed since January 2025, built for LSE PP434 (Automated Data Visualisation
 for Policymaking).
 
-**Live site:** https://shelbysorrells.github.io/funding-interrupted.html
+**Live site:** https://shelbysorrells.github.io/funding-disrupted.html
 
 ## Data source
 
