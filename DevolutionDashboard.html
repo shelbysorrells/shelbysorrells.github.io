@@ -16,14 +16,14 @@
         }
 
         body {
-            background-color: #C9B6E4;
+            background-color: var(--page-bg);
             max-width: 1100px;
             margin: 0 auto;
             padding: 40px 20px;
         }
 
         .challenge {
-            background-color: #F5F0FA;
+            background-color: var(--card-bg);
             border-radius: 16px;
             box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
             padding: 40px;
@@ -130,7 +130,7 @@
                     "url": baseUrl + region + ".json",
                     "format": { "type": "json", "property": "data.data" }
                 },
-                "mark": { "type": "line", "color": "#4B2E83" },
+                "mark": { "type": "line", "color": "#1F4D3A" },
                 "encoding": {
                     "x": { "field": "from", "type": "temporal", "title": null },
                     "y": { "field": "intensity.forecast", "type": "quantitative", "title": "gCO2/kWh" },
