@@ -1,7 +1,9 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Horizontal bar chart showing total disrupted funding by sector for a single selected state.",
   "width": "container",
   "height": 320,
+  "padding": {"top": 10, "bottom": 10, "left": 10, "right": 30},
   "background": "transparent",
   "params": [
     {
