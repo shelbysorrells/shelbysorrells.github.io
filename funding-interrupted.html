@@ -706,7 +706,7 @@
         <nav>
             <a href="index.html">Portfolio</a>
             <a href="https://www.linkedin.com/in/shelby-sorrells/">LinkedIn</a>
-            <a href="https://www.github.com/shelbysorrells">GitHub</a>
+            <a href="https://github.com/shelbysorrells/shelbysorrells.github.io">GitHub</a>
         </nav>
     </header>
 
@@ -754,6 +754,7 @@
             </button>
             <div class="toc-title">Jump to a section</div>
             <ul class="toc-panel-links">
+                <li><a href="#aims">Aims</a></li>
                 <li><a href="#how-much-is-gone">Scale</a></li>
                 <li><a href="#by-state">By State</a></li>
                 <li><a href="#size-vs-rate">Size vs. Rate</a></li>
@@ -763,6 +764,18 @@
                 <li><a href="#conclusions">Conclusions</a></li>
                 <li><a href="#tools">Tools</a></li>
             </ul>
+        </div>
+
+        <h2 id="aims">Aims</h2>
+        <div class="section-body">
+            <p>
+                This project measures how much federal funding has been
+                disrupted since January 2025, which states, territories,
+                and sectors were hit hardest relative to what they
+                expected, how that money was disrupted (formally canceled
+                versus merely slowed), and how often litigation has
+                reversed these disruptions.
+            </p>
         </div>
 
         <h2 id="how-much-is-gone">How much is gone?</h2>
@@ -784,8 +797,8 @@
             <div id="sectorTotalView">
                 <figure id="chartLocation1"></figure>
                 <div class="chart-downloads">
-                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_sector.json" target="_blank">Data (JSON)</a>
-                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json" target="_blank">Chart specification</a>
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_by_sector.json" target="_blank">JSON</a>
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json" target="_blank">Spec</a>
                 </div>
             </div>
             <div id="sectorDumbbellView" style="display: none;">
@@ -795,13 +808,13 @@
                 </div>
                 <figure id="chartLocation9"><div class="chart-loading">Loading chart…</div></figure>
                 <div class="chart-downloads">
-                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json" target="_blank">Data (JSON)</a>
-                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json" target="_blank">Chart specification</a>
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_sector_dumbbell.json" target="_blank">JSON</a>
+                    <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json" target="_blank">Spec</a>
                 </div>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Data from the Lost Funds Project (lostfunds.org), a joint project of States United Democracy Center and Grant Witness. Figures drawn from USAspending.gov, supplemented by agency communications, litigation filings, and press coverage. Figures current as of December 1, 2026. "Expected vs. delivered" excludes Employment and Labor: several impacts show $0 expected, making its rate meaningless.</p>
+                <p>Data from the Lost Funds Project (lostfunds.org), a joint project of States United Democracy Center and Grant Witness, downloaded directly as a CSV export from their public data page (no API or scraping). <code>scripts/update_data.py</code> re-downloads it and rebuilds every JSON file this page reads from. Figures drawn from USAspending.gov, supplemented by agency communications, litigation filings, and press coverage. "Expected vs. delivered" excludes Employment and Labor: several impacts show $0 expected, making its rate meaningless.</p>
             </details>
         </div>
 
@@ -811,14 +824,12 @@
                 Raw dollar totals are larger for big states with more federal money overall.
             </p>
             <p class="key-insight">
-                Measuring by the share of expected funding lost instead
-                tells a very different story.
+                Measuring by share lost instead tells a different story.
             </p>
             <p>
-                By that measure, Idaho lost nearly 80%, far above the
-                states' average of 57.6% delivered. Some territories fared even worse. Pick a
-                state or territory below to see its breakdown and watch it
-                highlight on the chart.
+                Idaho lost nearly 80%, far above the 42.4% state
+                average &mdash; some territories fared worse. Pick a state or
+                territory below to see its breakdown.
             </p>
         </div>
 
@@ -843,8 +854,8 @@
                     <div class="chart-block">
                         <figure id="chartLocation2"></figure>
                         <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_dumbbell.json" target="_blank">Data (JSON)</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json" target="_blank">Chart specification</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_dumbbell.json" target="_blank">JSON</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json" target="_blank">Spec</a>
                         </div>
                     </div>
                 </div>
@@ -857,8 +868,8 @@
                     <div class="chart-block">
                         <figure id="chartLocation7"><div class="chart-loading">Loading chart…</div></figure>
                         <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json" target="_blank">Data (JSON)</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json" target="_blank">Chart specification</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json" target="_blank">JSON</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json" target="_blank">Spec</a>
                         </div>
                     </div>
                 </div>
@@ -866,23 +877,23 @@
             <div class="sector-col">
                 <div id="stateSectorView">
                     <div class="chart-title">Disrupted Funding by Sector, by State</div>
-                    <div class="chart-subtitle">Pick a state to see its breakdown</div>
+
                     <div class="chart-block">
                         <figure id="chartLocation6"></figure>
                         <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json" target="_blank">Data (JSON)</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json" target="_blank">Chart specification</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json" target="_blank">JSON</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json" target="_blank">Spec</a>
                         </div>
                     </div>
                 </div>
                 <div id="territorySectorView" style="display: none;">
                     <div class="chart-title">Disrupted Funding by Sector, by Territory</div>
-                    <div class="chart-subtitle">Pick a territory to see its breakdown</div>
+
                     <div class="chart-block">
                         <figure id="chartLocation8"><div class="chart-loading">Loading chart…</div></figure>
                         <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territory_sector.json" target="_blank">Data (JSON)</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json" target="_blank">Chart specification</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territory_sector.json" target="_blank">JSON</a>
+                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json" target="_blank">Spec</a>
                         </div>
                     </div>
                 </div>
@@ -890,19 +901,14 @@
         </div>
         <details>
             <summary>Notes for replication</summary>
-            <p>Each state's amber dot sits at 100% (expected); the navy dot shows the share actually delivered (100% minus the disruption rate). The dashed line marks the simple average "% delivered" across all 50 states + DC (57.6%), not weighted by dollar size, consistent with this page's rate-based framing elsewhere. The territories chart uses the same approach with its own average (43.0%). Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors where no state-level baseline exists. Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state or territory in the dropdown also highlights its row in the chart. </p>
+            <p>Each state's amber dot sits at 100% (expected); the navy dot shows the share actually delivered (100% minus the disruption rate). The dashed line marks the simple average "% delivered" across all 50 states + DC (57.6%), not weighted by dollar size. The territories chart uses the same approach with its own average (43.0%). Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors where no state-level baseline exists. Selecting a state or territory in the dropdown also highlights its row in the chart. </p>
         </details>
 
         <h2 id="size-vs-rate">What else lines up with higher disruption?</h2>
         <div class="section-body">
             <p>
-                Grouping states by population, by which candidate they
-                voted for in the 2024 presidential election, or by Census
-                region reveals uneven patterns. States that voted for
-                Trump saw 44.3% of their expected funding disrupted on
-                average, against 39.3% for states that voted for Harris.
-                By region, the West saw the highest average disruption
-                rate (47.1%) and the Midwest the lowest (37.2%).
+                Grouping states by population, 2024 presidential vote, or
+                Census region reveals uneven patterns.
             </p>
         </div>
         <div class="chart-title">Disruption Rate, by State Characteristic</div>
@@ -918,12 +924,12 @@
         <div class="chart-block">
             <figure id="chartLocation10"></figure>
             <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_compare.json" target="_blank">Data (JSON)</a>
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json" target="_blank">Chart specification</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_compare.json" target="_blank">JSON</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json" target="_blank">Spec</a>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Population: 2024 U.S. Census Bureau state estimates. 2024 presidential election winner: certified state-level results. Census region: standard four-region Census Bureau classification (DC grouped with South). These are associations, not causal claims: political lean, population, and region all correlate with many other factors (urban/rural mix, which sectors dominate a state's economy, etc.) not isolated here.</p>
+                <p>Population: 2024 U.S. Census Bureau state estimates. 2024 presidential election winner: certified state-level results. Census region: standard four-region Census Bureau classification (DC grouped with South). These are associations, not causal claims: political lean, population, and region all correlate with many other factors (urban/rural mix, economic structure, etc.) not isolated here.</p>
             </details>
         </div>
 
@@ -932,10 +938,9 @@
                 <div class="section-body">
                     <p>
                         Most of the money, $96.3 billion, was never
-                        formally canceled, just slowed. A
-                        slowdown leaves no single decision to challenge in
-                        court, which may explain why so few of these cases
-                        appear in litigation records below.
+                        formally canceled, just slowed. A slowdown leaves
+                        no single decision to challenge in court, explaining
+                        the sparse litigation records below.
                     </p>
                 </div>
             </div>
@@ -944,8 +949,8 @@
                 <div class="chart-block">
                     <figure id="chartLocation3"></figure>
                     <div class="chart-downloads">
-                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_archetype_waffle.json" target="_blank">Data (JSON)</a>
-                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json" target="_blank">Chart specification</a>
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_archetype_waffle.json" target="_blank">JSON</a>
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json" target="_blank">Spec</a>
                     </div>
                     <details>
                         <summary>Notes for replication</summary>
@@ -958,21 +963,22 @@
         <h2 id="litigation">What happens when it goes to court?</h2>
         <div class="section-body">
             <p>
-                Most disrupted funding never faced a legal challenge. Of
-                the $49.8 billion that did, courts restored $25.5 billion.
+                Most disrupted funding never went to court. Of the $49.8
+                billion that did, outcomes record $25.5 billion permanently
+                restored versus $302 million permanently lost.
             </p>
         </div>
         <div class="chart-title">Litigation Outcomes</div>
-        <div class="chart-subtitle">The $49.8 billion that actually went to court, by outcome; area shows relative size</div>
+        <div class="chart-subtitle">The $49.8 billion that actually went to court, by outcome</div>
         <div class="chart-block">
             <figure id="chartLocation5"></figure>
             <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_litigation_treemap.json" target="_blank">Data (JSON)</a>
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json" target="_blank">Chart specification</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_litigation_treemap.json" target="_blank">JSON</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json" target="_blank">Spec</a>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Litigation status uses only each impact's most recent stage. Rectangle sizes use a squarified treemap algorithm, cross-referenced with CourtListener records.</p>
+                <p>Litigation status reflects each impact's most recent stage. Rectangle sizes use a squarified treemap algorithm, cross-referenced with CourtListener records.</p>
             </details>
         </div>
 
@@ -996,34 +1002,37 @@
             <div class="search-count" id="searchCount"></div>
             <div class="search-results" id="searchResults"></div>
             <div class="chart-downloads">
-                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json" target="_blank">Data (JSON)</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json" target="_blank">JSON</a>
             </div>
             <details>
                 <summary>Notes for replication</summary>
-                <p>Full Lost Funds dataset, filtered live in-browser. Separate comma-separated terms (e.g. "California, Energy") to narrow results to rows matching all terms. Litigation status reflects the procedural status of related court cases, not necessarily whether funding has actually been restored. Clicking a result links to the original press coverage Lost Funds compiled for each impact.</p>
+                <p>Full Lost Funds dataset, filtered live in-browser. Separate comma-separated terms (e.g. "California, Energy") to narrow results to rows matching all terms. Litigation status reflects the procedural status of related court cases, not necessarily whether funding has actually been restored.</p>
             </details>
         </div>
 
         <h2 id="conclusions">Conclusions</h2>
         <div class="conclusions-box">
             <p>
-                Most of this $145.2 billion was never formally canceled,
-                just slowed, a tactic nearly impossible to challenge in
-                court. Yet when money did reach a judge, courts restored it
-                80 times more often than they confirmed it gone. Puerto
-                Rico and American Samoa bore the deepest
-                cuts relative to what they expected.
-            </p>
-            <p>
-                Because the underlying data refreshes automatically each week, this tracker will keep reflecting new disruptions and restorations as they happen.
+                Most of the $145.2 billion was slowed, not canceled
+                outright. By dollar value, funding recorded as permanently
+                restored outweighs funding confirmed permanently lost by a
+                factor of roughly 84 to 1. Puerto Rico and American Samoa
+                bore the deepest cuts relative to what they expected.
             </p>
             <p class="limits">
-                Limits: "expected" funding is Lost Funds' estimate. Data
-                extracted December 1, 2026.
+                Limits: "disrupted" covers any cut, freeze, clawback, or
+                documented slowdown; "expected" is Lost Funds' own
+                estimate, not an official federal figure. Lost Funds is
+                produced by States United Democracy Center and Grant
+                Witness, both advocacy groups opposed to these cuts, which
+                may shape how disruptions are classified. Charts refresh
+                weekly; the dollar figures in this page's text are a fixed
+                snapshot as of the extraction date below and do not update
+                automatically. Data extracted December 1, 2026.
             </p>
         </div>
 
-        <h2 id="tools">Tools</h2>
+        <h2 id="tools">Tools &amp; Challenges</h2>
         <div class="section-body">
             <p>
                 Built with Python (pandas), Vega-Lite, and plain JavaScript,
@@ -1031,7 +1040,21 @@
                 week via a scheduled GitHub Actions workflow.
             </p>
             <p>
-                AI disclosure: Claude (Anthropic) assisted with code and
+                The biggest cleaning challenge was the press-coverage
+                field: some rows cited multiple sources joined into one
+                string, producing broken links when used directly; the fix
+                keeps only the first source per row. A second challenge
+                was matching state abbreviations to full names for search,
+                solved with a lookup table.
+            </p>
+            <p>
+                <a href="https://github.com/shelbysorrells/shelbysorrells.github.io" target="_blank">Full repository</a> &middot;
+                <a href="https://github.com/shelbysorrells/shelbysorrells.github.io/blob/main/scripts/update_data.py" target="_blank">Update script</a> &middot;
+                <a href="https://github.com/shelbysorrells/shelbysorrells.github.io/blob/main/.github/workflows/update-data.yml" target="_blank">Workflow file</a> &middot;
+                <a href="https://github.com/shelbysorrells/shelbysorrells.github.io/blob/main/README.md" target="_blank">README</a>
+            </p>
+            <p>
+                Claude (Anthropic) assisted with code and
                 data cleaning, per this course's AI-use guidelines.
             </p>
         </div>
