@@ -289,10 +289,71 @@
             margin: 0 0 56px 0;
         }
 
-        .toc {
-            margin: 0 0 56px 0;
+        .toc-tab {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 200;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--navy);
+            color: #FFFFFF;
+            border: none;
+            border-radius: 6px;
+            padding: 9px 14px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        .toc-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(26,26,26,0.35);
+            z-index: 199;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease;
+        }
+
+        .toc-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .toc-panel {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 240px;
+            background: #FFFFFF;
+            z-index: 200;
+            padding: 24px 20px;
+            box-sizing: border-box;
+            box-shadow: 4px 0 20px rgba(0,0,0,0.12);
+            transform: translateX(-100%);
+            transition: transform 0.2s ease;
+            overflow-y: auto;
+        }
+
+        .toc-panel.open {
+            transform: translateX(0);
+        }
+
+        .toc-panel-close {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: none;
+            border: none;
+            color: var(--navy);
+            font-family: 'Inter', sans-serif;
+            font-size: 0.88rem;
+            cursor: pointer;
             padding: 0 0 20px 0;
-            border-bottom: 2px solid var(--ink);
         }
 
         .toc-title {
@@ -304,28 +365,26 @@
             margin-bottom: 12px;
         }
 
-        .toc-chips {
+        .toc-panel-links {
             display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
+            flex-direction: column;
+            gap: 4px;
             list-style: none;
             margin: 0;
             padding: 0;
         }
 
-        .toc-chips a {
-            display: inline-block;
+        .toc-panel-links a {
+            display: block;
             color: var(--navy);
             text-decoration: none;
-            font-size: 0.85rem;
-            padding: 5px 12px;
-            border: 1px solid var(--navy);
-            border-radius: 999px;
+            font-size: 0.9rem;
+            padding: 8px 12px;
+            border-radius: 6px;
         }
 
-        .toc-chips a:hover {
-            background: var(--navy);
-            color: #FFFFFF;
+        .toc-panel-links a:hover {
+            background: #EFEFF1;
         }
 
         h2 {
@@ -683,9 +742,18 @@
             </div>
         </div>
 
-        <div class="toc">
+        <button type="button" class="toc-tab" id="tocTab" aria-expanded="false" aria-controls="tocPanel">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4H14M2 8H14M2 12H14" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/></svg>
+            Sections
+        </button>
+        <div class="toc-overlay" id="tocOverlay"></div>
+        <div class="toc-panel" id="tocPanel">
+            <button type="button" class="toc-panel-close" id="tocClose">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 3L5 8L12 13" stroke="#1F3A52" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Close
+            </button>
             <div class="toc-title">Jump to a section</div>
-            <ul class="toc-chips">
+            <ul class="toc-panel-links">
                 <li><a href="#how-much-is-gone">Scale</a></li>
                 <li><a href="#by-state">By State</a></li>
                 <li><a href="#size-vs-rate">Size vs. Rate</a></li>
@@ -758,7 +826,7 @@
             Filter by:
             <div class="toggle-group" id="zoomToToggle">
                 <button type="button" data-value="states" class="active">All 50 states</button>
-                <button type="button" data-value="territories">U.S. territories</button>
+                <button type="button" data-value="territories">U.S. territories only</button>
             </div>
         </div>
         <div id="stateSelectContainer" class="zoom-to-row"></div>
@@ -1047,6 +1115,33 @@
     window.addEventListener('scroll', updateScrollProgress);
     window.addEventListener('resize', updateScrollProgress);
     updateScrollProgress();
+
+    // Collapsed "Sections" nav tab: opens/closes the slide-out panel.
+    (function () {
+        var tab = document.getElementById('tocTab');
+        var panel = document.getElementById('tocPanel');
+        var overlay = document.getElementById('tocOverlay');
+        var closeBtn = document.getElementById('tocClose');
+        if (!tab || !panel || !overlay) return;
+
+        function openPanel() {
+            panel.classList.add('open');
+            overlay.classList.add('open');
+            tab.setAttribute('aria-expanded', 'true');
+        }
+        function closePanel() {
+            panel.classList.remove('open');
+            overlay.classList.remove('open');
+            tab.setAttribute('aria-expanded', 'false');
+        }
+
+        tab.addEventListener('click', openPanel);
+        overlay.addEventListener('click', closePanel);
+        if (closeBtn) closeBtn.addEventListener('click', closePanel);
+        panel.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', closePanel);
+        });
+    })();
 
     // Fade-in reveal animation for section headings and chart blocks as they scroll into view.
     var revealTargets = document.querySelectorAll('h2, .chart-block');
