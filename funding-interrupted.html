@@ -656,6 +656,7 @@
             <ul class="toc-chips">
                 <li><a href="#how-much-is-gone">Scale</a></li>
                 <li><a href="#by-state">By State</a></li>
+                <li><a href="#size-vs-rate">Size vs. Rate</a></li>
                 <li><a href="#disruption-type">Disruption Type</a></li>
                 <li><a href="#litigation">Litigation</a></li>
                 <li><a href="#search">Search</a></li>
@@ -791,6 +792,32 @@
             <summary>Notes for replication</summary>
             <p>Each state's amber dot sits at 100% (expected); the navy dot shows the share actually delivered (100% minus the disruption rate). The dashed line marks the simple average "% delivered" across all 50 states + DC (57.6%), not weighted by dollar size, consistent with this page's rate-based framing elsewhere. The territories chart uses the same approach with its own average (43.0%). Lost Funds estimates each state's expected share using historical spending or program-specific allocation factors where no state-level baseline exists. Sector breakdown uses the same dataset, cross-tabulated by state and sector. Selecting a state or territory in the dropdown also highlights its row in the chart. </p>
         </details>
+
+        <h2 id="size-vs-rate">What else lines up with higher disruption?</h2>
+        <div class="section-body">
+            <p>
+                Grouping states by population, by which candidate they
+                voted for in the 2024 presidential election, or by Census
+                region reveals uneven patterns. States that voted for
+                Trump saw 44.3% of their expected funding disrupted on
+                average, against 39.3% for states that voted for Harris.
+                By region, the West saw the highest average disruption
+                rate (47.1%) and the Midwest the lowest (37.2%).
+            </p>
+        </div>
+        <div class="chart-title">Disruption Rate, by State Characteristic</div>
+        <div class="chart-subtitle">Each dot is one state; the purple tick marks each group's average</div>
+        <div class="chart-block">
+            <figure id="chartLocation10"></figure>
+            <div class="chart-downloads">
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_compare.json" target="_blank">Data (JSON)</a>
+                <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json" target="_blank">Chart specification</a>
+            </div>
+            <details>
+                <summary>Notes for replication</summary>
+                <p>Population: 2024 U.S. Census Bureau state estimates. 2024 presidential election winner: certified state-level results. Census region: standard four-region Census Bureau classification (DC grouped with South). These are associations, not causal claims: political lean, population, and region all correlate with many other factors (urban/rural mix, which sectors dominate a state's economy, etc.) not isolated here.</p>
+            </details>
+        </div>
 
         <div class="section-layout" id="disruption-type">
             <div class="text-col">
@@ -1187,6 +1214,7 @@
     }
 
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
+    embedChart('#chartLocation10', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json");
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json?v=2");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json");
 
