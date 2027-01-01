@@ -1,4 +1,4 @@
-# Funding Interrupted
+# Funding Disrupted
 
 A tracker of federal funding the Trump administration has cut, frozen, or
 slowed since January 2025, built for LSE PP434 (Automated Data Visualisation
