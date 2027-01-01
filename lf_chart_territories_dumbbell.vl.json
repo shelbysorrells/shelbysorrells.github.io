@@ -8,7 +8,7 @@
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json"
   },
   "params": [
-    {"name": "highlighted_state", "value": "PR"}
+    {"name": "highlighted_state", "value": "AS"}
   ],
   "layer": [
     {
