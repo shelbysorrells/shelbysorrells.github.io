@@ -1,0 +1,257 @@
+{
+ "AK": {
+  "population_millions": 0.74,
+  "election_2024": "R",
+  "region": "West"
+ },
+ "AL": {
+  "population_millions": 5.16,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "AR": {
+  "population_millions": 3.09,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "AZ": {
+  "population_millions": 7.58,
+  "election_2024": "R",
+  "region": "West"
+ },
+ "CA": {
+  "population_millions": 39.43,
+  "election_2024": "D",
+  "region": "West"
+ },
+ "CO": {
+  "population_millions": 5.96,
+  "election_2024": "D",
+  "region": "West"
+ },
+ "CT": {
+  "population_millions": 3.68,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "DC": {
+  "population_millions": 0.7,
+  "election_2024": "D",
+  "region": "South"
+ },
+ "DE": {
+  "population_millions": 1.05,
+  "election_2024": "D",
+  "region": "South"
+ },
+ "FL": {
+  "population_millions": 23.37,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "GA": {
+  "population_millions": 11.18,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "HI": {
+  "population_millions": 1.45,
+  "election_2024": "D",
+  "region": "West"
+ },
+ "IA": {
+  "population_millions": 3.24,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "ID": {
+  "population_millions": 2.0,
+  "election_2024": "R",
+  "region": "West"
+ },
+ "IL": {
+  "population_millions": 12.71,
+  "election_2024": "D",
+  "region": "Midwest"
+ },
+ "IN": {
+  "population_millions": 6.92,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "KS": {
+  "population_millions": 2.97,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "KY": {
+  "population_millions": 4.59,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "LA": {
+  "population_millions": 4.6,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "MA": {
+  "population_millions": 7.14,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "MD": {
+  "population_millions": 6.26,
+  "election_2024": "D",
+  "region": "South"
+ },
+ "ME": {
+  "population_millions": 1.41,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "MI": {
+  "population_millions": 10.14,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "MN": {
+  "population_millions": 5.79,
+  "election_2024": "D",
+  "region": "Midwest"
+ },
+ "MO": {
+  "population_millions": 6.25,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "MS": {
+  "population_millions": 2.94,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "MT": {
+  "population_millions": 1.14,
+  "election_2024": "R",
+  "region": "West"
+ },
+ "NC": {
+  "population_millions": 11.05,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "ND": {
+  "population_millions": 0.8,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "NE": {
+  "population_millions": 2.01,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "NH": {
+  "population_millions": 1.41,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "NJ": {
+  "population_millions": 9.5,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "NM": {
+  "population_millions": 2.13,
+  "election_2024": "D",
+  "region": "West"
+ },
+ "NV": {
+  "population_millions": 3.27,
+  "election_2024": "R",
+  "region": "West"
+ },
+ "NY": {
+  "population_millions": 19.87,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "OH": {
+  "population_millions": 11.88,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "OK": {
+  "population_millions": 4.1,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "OR": {
+  "population_millions": 4.27,
+  "election_2024": "D",
+  "region": "West"
+ },
+ "PA": {
+  "population_millions": 13.08,
+  "election_2024": "R",
+  "region": "Northeast"
+ },
+ "RI": {
+  "population_millions": 1.11,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "SC": {
+  "population_millions": 5.48,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "SD": {
+  "population_millions": 0.92,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "TN": {
+  "population_millions": 7.23,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "TX": {
+  "population_millions": 31.29,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "UT": {
+  "population_millions": 3.5,
+  "election_2024": "R",
+  "region": "West"
+ },
+ "VA": {
+  "population_millions": 8.81,
+  "election_2024": "D",
+  "region": "South"
+ },
+ "VT": {
+  "population_millions": 0.65,
+  "election_2024": "D",
+  "region": "Northeast"
+ },
+ "WA": {
+  "population_millions": 7.96,
+  "election_2024": "D",
+  "region": "West"
+ },
+ "WI": {
+  "population_millions": 5.96,
+  "election_2024": "R",
+  "region": "Midwest"
+ },
+ "WV": {
+  "population_millions": 1.77,
+  "election_2024": "R",
+  "region": "South"
+ },
+ "WY": {
+  "population_millions": 0.59,
+  "election_2024": "R",
+  "region": "West"
+ }
+}

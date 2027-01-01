@@ -835,65 +835,37 @@
         <div class="zoom-to-row">
             Filter by:
             <div class="toggle-group" id="zoomToToggle">
-                <button type="button" data-value="states" class="active">All 50 states</button>
-                <button type="button" data-value="territories">U.S. territories only</button>
+                <button type="button" data-value="state" class="active">All 50 states</button>
+                <button type="button" data-value="territory">U.S. territories only</button>
             </div>
         </div>
-        <div id="stateSelectContainer" class="zoom-to-row"></div>
-        <div id="territorySelectContainer" class="zoom-to-row" style="display: none;"></div>
+        <div class="zoom-to-row">
+            <label for="areaSelect" id="areaSelectLabel">Select a state: </label>
+            <select id="areaSelect"></select>
+        </div>
 
         <div class="chart-pair">
             <div class="map-col">
-                <div id="statesView">
-                    <div class="chart-title">Expected vs. Delivered, by State</div>
-                    <div class="search-legend">
-                        <span><span class="dot" style="background: #1F3A52;"></span>Delivered</span>
-                        <span><span class="dot" style="background: #E8A33D;"></span>Expected</span>
-                    </div>
-                    <div class="chart-block">
-                        <figure id="chartLocation2"></figure>
-                        <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_dumbbell.json" target="_blank">JSON</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json" target="_blank">Spec</a>
-                        </div>
-                    </div>
+                <div class="chart-title" id="areaDumbbellTitle">Expected vs. Delivered, by State</div>
+                <div class="search-legend">
+                    <span><span class="dot" style="background: #1F3A52;"></span>Delivered</span>
+                    <span><span class="dot" style="background: #E8A33D;"></span>Expected</span>
                 </div>
-                <div id="territoriesView" style="display: none;">
-                    <div class="chart-title">Expected vs. Delivered, by Territory</div>
-                    <div class="search-legend">
-                        <span><span class="dot" style="background: #1F3A52;"></span>Delivered</span>
-                        <span><span class="dot" style="background: #E8A33D;"></span>Expected</span>
-                    </div>
-                    <div class="chart-block">
-                        <figure id="chartLocation7"><div class="chart-loading">Loading chart…</div></figure>
-                        <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territories_dumbbell.json" target="_blank">JSON</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json" target="_blank">Spec</a>
-                        </div>
+                <div class="chart-block">
+                    <figure id="chartLocation2"><div class="chart-loading">Loading chart…</div></figure>
+                    <div class="chart-downloads">
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_area_dumbbell.json" target="_blank">JSON</a>
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_area_dumbbell.vl.json" target="_blank">Spec</a>
                     </div>
                 </div>
             </div>
             <div class="sector-col">
-                <div id="stateSectorView">
-                    <div class="chart-title">Disrupted Funding by Sector, by State</div>
-
-                    <div class="chart-block">
-                        <figure id="chartLocation6"></figure>
-                        <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json" target="_blank">JSON</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json" target="_blank">Spec</a>
-                        </div>
-                    </div>
-                </div>
-                <div id="territorySectorView" style="display: none;">
-                    <div class="chart-title">Disrupted Funding by Sector, by Territory</div>
-
-                    <div class="chart-block">
-                        <figure id="chartLocation8"><div class="chart-loading">Loading chart…</div></figure>
-                        <div class="chart-downloads">
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_territory_sector.json" target="_blank">JSON</a>
-                            <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json" target="_blank">Spec</a>
-                        </div>
+                <div class="chart-title" id="areaSectorTitle">Disrupted Funding by Sector, by State</div>
+                <div class="chart-block">
+                    <figure id="chartLocation6"><div class="chart-loading">Loading chart…</div></figure>
+                    <div class="chart-downloads">
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json" target="_blank">JSON</a>
+                        <a href="https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_area_sector.vl.json" target="_blank">Spec</a>
                     </div>
                 </div>
             </div>
@@ -1317,62 +1289,126 @@
         });
     }
 
-    var territoriesEmbedded = false;
+    // ---- State / territory explorer ----
+    // One dumbbell chart and one sector chart serve both groups. The group
+    // toggle and the dropdown drive both charts; each chart's spec filters
+    // the same data file on its `area_group` / `area_select` parameter.
+    var RAW_BASE = "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/";
+    var areaCopy = {
+        state: {
+            dumbbellTitle: 'Expected vs. Delivered, by State',
+            sectorTitle: 'Disrupted Funding by Sector, by State',
+            selectLabel: 'Select a state: '
+        },
+        territory: {
+            dumbbellTitle: 'Expected vs. Delivered, by Territory',
+            sectorTitle: 'Disrupted Funding by Sector, by Territory',
+            selectLabel: 'Select a territory: '
+        }
+    };
+    var areaGroup = 'state';
+    var areaSelected = { state: 'AL', territory: 'AS' };   // remembered per group
+    var areaRows = [];
+    var areaSpecs = {};
+    var areaViews = { dumbbell: null, sector: null };
+    var areaEmbedToken = 0;
+    var areaSelectEl = document.getElementById('areaSelect');
+
+    function loadAreaSpec(name) {
+        if (areaSpecs[name]) return Promise.resolve(JSON.parse(JSON.stringify(areaSpecs[name])));
+        return fetch(RAW_BASE + name)
+            .then(function (res) { return res.json(); })
+            .then(function (spec) {
+                areaSpecs[name] = spec;
+                return JSON.parse(JSON.stringify(spec));
+            });
+    }
+
+    function setSpecParam(spec, name, value) {
+        (spec.params || []).forEach(function (p) { if (p.name === name) p.value = value; });
+    }
+
+    function fillAreaSelect() {
+        var rows = areaRows
+            .filter(function (r) { return r.group === areaGroup; })
+            .sort(function (a, b) { return a.area_name.localeCompare(b.area_name); });
+        areaSelectEl.innerHTML = '';
+        rows.forEach(function (r) {
+            var opt = document.createElement('option');
+            opt.value = r.area;
+            opt.textContent = r.area_name;
+            areaSelectEl.appendChild(opt);
+        });
+        areaSelectEl.value = areaSelected[areaGroup];
+        if (!areaSelectEl.value && rows.length) {
+            areaSelected[areaGroup] = rows[0].area;
+            areaSelectEl.value = rows[0].area;
+        }
+    }
+
+    function embedAreaCharts() {
+        var token = ++areaEmbedToken;
+        var group = areaGroup;              // capture now: areaGroup can change before the fetches finish
+        var place = areaSelected[group];
+        return Promise.all([
+            loadAreaSpec('lf_chart_area_dumbbell.vl.json'),
+            loadAreaSpec('lf_chart_area_sector.vl.json')
+        ]).then(function (specs) {
+            setSpecParam(specs[0], 'area_group', group);
+            setSpecParam(specs[0], 'highlighted_area', place);
+            setSpecParam(specs[1], 'area_select', place);
+            return Promise.all([
+                embedChart('#chartLocation2', specs[0]),
+                embedChart('#chartLocation6', specs[1])
+            ]);
+        }).then(function (results) {
+            var views = results.map(function (r) { return r ? r.view : null; });
+            if (token !== areaEmbedToken) {
+                // A newer toggle click has already replaced these charts.
+                views.forEach(function (v) { if (v) v.finalize(); });
+                return;
+            }
+            ['dumbbell', 'sector'].forEach(function (k) {
+                if (areaViews[k]) areaViews[k].finalize();
+            });
+            areaViews.dumbbell = views[0];
+            areaViews.sector = views[1];
+        }).catch(function (err) { console.error('State/territory charts failed:', err); });
+    }
+
+    function showAreaGroup(group) {
+        areaGroup = group;
+        document.getElementById('areaDumbbellTitle').textContent = areaCopy[group].dumbbellTitle;
+        document.getElementById('areaSectorTitle').textContent = areaCopy[group].sectorTitle;
+        document.getElementById('areaSelectLabel').textContent = areaCopy[group].selectLabel;
+        fillAreaSelect();
+        return embedAreaCharts();
+    }
+
     var zoomToToggle = document.getElementById('zoomToToggle');
     if (zoomToToggle) {
         zoomToToggle.querySelectorAll('button').forEach(function (btn) {
             btn.addEventListener('click', function () {
                 zoomToToggle.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
                 btn.classList.add('active');
-                var statesView = document.getElementById('statesView');
-                var territoriesView = document.getElementById('territoriesView');
-                var stateSectorView = document.getElementById('stateSectorView');
-                var territorySectorView = document.getElementById('territorySectorView');
-                var stateSelectContainer = document.getElementById('stateSelectContainer');
-                var territorySelectContainer = document.getElementById('territorySelectContainer');
-                if (btn.dataset.value === 'territories') {
-                    statesView.style.display = 'none';
-                    territoriesView.style.display = 'block';
-                    stateSectorView.style.display = 'none';
-                    territorySectorView.style.display = 'block';
-                    stateSelectContainer.style.display = 'none';
-                    territorySelectContainer.style.display = 'block';
-                    // The fade-in scroll animation's observer can never detect
-                    // this element while it's hidden (display: none), so it
-                    // never gets marked "revealed". Force it visible here.
-                    territoriesView.querySelectorAll('.reveal').forEach(function (el) {
-                        el.classList.add('revealed');
-                    });
-                    territorySectorView.querySelectorAll('.reveal').forEach(function (el) {
-                        el.classList.add('revealed');
-                    });
-                    if (!territoriesEmbedded) {
-                        territoriesEmbedded = true;
-                        Promise.all([
-                            embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json"),
-                            embedChart('#chartLocation8', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json")
-                        ]).then(function (results) {
-                            var territoryMapResult = results[0];
-                            var territorySectorResult = results[1];
-                            if (!territoryMapResult || !territorySectorResult) return;
-                            var territoryMapView = territoryMapResult.view;
-                            var territorySectorView2 = territorySectorResult.view;
-                            territorySectorView2.addSignalListener('territory_select', function (name, value) {
-                                territoryMapView.signal('highlighted_state', value).runAsync();
-                            });
-                        }).catch(function (err) { console.error('Territory chart linking failed:', err); });
-                    }
-                } else {
-                    statesView.style.display = 'block';
-                    territoriesView.style.display = 'none';
-                    stateSectorView.style.display = 'block';
-                    territorySectorView.style.display = 'none';
-                    stateSelectContainer.style.display = 'block';
-                    territorySelectContainer.style.display = 'none';
-                }
+                showAreaGroup(btn.dataset.value);
             });
         });
     }
+
+    if (areaSelectEl) {
+        areaSelectEl.addEventListener('change', function () {
+            var place = areaSelectEl.value;
+            areaSelected[areaGroup] = place;
+            if (areaViews.dumbbell) areaViews.dumbbell.signal('highlighted_area', place).runAsync();
+            if (areaViews.sector) areaViews.sector.signal('area_select', place).runAsync();
+        });
+    }
+
+    fetch(RAW_BASE + 'lf_area_dumbbell.json')
+        .then(function (res) { return res.json(); })
+        .then(function (rows) { areaRows = rows; return showAreaGroup('state'); })
+        .catch(function (err) { console.error('Failed to load state/territory data:', err); });
 
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
     embedChart('#chartLocation10', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json")
@@ -1392,22 +1428,6 @@
         .catch(function (err) { console.error('Compare-by chart button wiring failed:', err); });
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json?v=2");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json");
-
-    // Map and state-sector chart are linked: picking a state in the
-    // dropdown also highlights it on the map, via a shared signal.
-    Promise.all([
-        embedChart('#chartLocation2', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_dumbbell.vl.json?v=2"),
-        embedChart('#chartLocation6', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_sector.vl.json?v=6")
-    ]).then(function (results) {
-        var mapResult = results[0];
-        var stateSectorResult = results[1];
-        if (!mapResult || !stateSectorResult) return;
-        var mapView = mapResult.view;
-        var stateSectorView = stateSectorResult.view;
-        stateSectorView.addSignalListener('state_select', function (name, value) {
-            mapView.signal('highlighted_state', value).runAsync();
-        });
-    }).catch(function (err) { console.error('Chart linking failed:', err); });
     </script>
 
 </body>

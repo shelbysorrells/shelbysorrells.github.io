@@ -1,0 +1,15 @@
+Files that are no longer used by the page and can be deleted from the repo
+(after you've pushed the new files):
+
+lf_state_dumbbell.json
+lf_territories_dumbbell.json
+lf_territory_sector.json
+lf_chart_state_dumbbell.vl.json
+lf_chart_territories_dumbbell.vl.json
+lf_chart_territory_sector.vl.json
+lf_chart_state_sector.vl.json
+
+Optional tidy-up of older leftovers from earlier versions of the page
+(nothing on the page reads them): lf_chart_map.vl.json, lf_chart_territories.vl.json,
+lf_chart_archetype.vl.json, lf_chart_litigation.vl.json, lf_chart_search.vl.json,
+"lf_chart_search.vl (2).json"

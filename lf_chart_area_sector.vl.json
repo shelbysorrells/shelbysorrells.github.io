@@ -1,0 +1,156 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Horizontal bar chart of total disrupted funding by sector for one selected state or territory. The page sets area_select (same value as highlighted_area in the dumbbell chart).",
+  "width": "container",
+  "height": 320,
+  "padding": {
+    "top": 10,
+    "bottom": 10,
+    "left": 10,
+    "right": 30
+  },
+  "background": "transparent",
+  "params": [
+    {
+      "name": "area_select",
+      "value": "AL"
+    }
+  ],
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_sector.json"
+  },
+  "transform": [
+    {
+      "filter": "datum.state == area_select"
+    },
+    {
+      "filter": "datum.total_disrupted > 0"
+    },
+    {
+      "calculate": "datum.total_disrupted",
+      "as": "sort_key"
+    },
+    {
+      "calculate": "datum.total_disrupted >= 1000000000 ? '$' + format(datum.total_disrupted / 1000000000, '.2f') + 'B' : datum.total_disrupted >= 1000000 ? '$' + format(datum.total_disrupted / 1000000, '.1f') + 'M' : '$' + format(datum.total_disrupted / 1000, '.0f') + 'K'",
+      "as": "short_label"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "max",
+          "field": "total_disrupted",
+          "as": "row_max"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.row_max * 1.35",
+      "as": "padding_point"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "point",
+        "opacity": 0
+      },
+      "encoding": {
+        "x": {
+          "field": "padding_point",
+          "type": "quantitative",
+          "axis": {
+            "grid": false,
+            "labelExpr": "datum.value >= 1000000000 ? format(datum.value / 1000000000, '.1f') + 'B' : datum.value >= 1000000 ? format(datum.value / 1000000, '.0f') + 'M' : datum.value >= 1000 ? format(datum.value / 1000, '.0f') + 'K' : datum.value"
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "color": "#1F3A52",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "sector",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "sort_key",
+            "op": "max",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "total_disrupted",
+          "type": "quantitative",
+          "title": "Total disrupted ($)",
+          "axis": {
+            "grid": false,
+            "labelExpr": "datum.value >= 1000000000 ? format(datum.value / 1000000000, '.1f') + 'B' : datum.value >= 1000000 ? format(datum.value / 1000000, '.0f') + 'M' : datum.value >= 1000 ? format(datum.value / 1000, '.0f') + 'K' : datum.value"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "sector",
+            "type": "nominal",
+            "title": "Sector"
+          },
+          {
+            "field": "total_disrupted",
+            "type": "quantitative",
+            "title": "Disrupted",
+            "format": "$,.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 11,
+        "font": "Inter, sans-serif",
+        "color": "#1A1A1A"
+      },
+      "encoding": {
+        "y": {
+          "field": "sector",
+          "type": "nominal",
+          "sort": {
+            "field": "sort_key",
+            "op": "max",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "total_disrupted",
+          "type": "quantitative",
+          "axis": {
+            "grid": false,
+            "labelExpr": "datum.value >= 1000000000 ? format(datum.value / 1000000000, '.1f') + 'B' : datum.value >= 1000000 ? format(datum.value / 1000000, '.0f') + 'M' : datum.value >= 1000 ? format(datum.value / 1000, '.0f') + 'K' : datum.value"
+          }
+        },
+        "text": {
+          "field": "short_label",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {
+      "labelFont": "Inter, sans-serif",
+      "labelFontSize": 11,
+      "domainColor": "#E2E2E4",
+      "tickColor": "#E2E2E4",
+      "grid": false
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}

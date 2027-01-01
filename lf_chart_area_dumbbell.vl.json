@@ -1,0 +1,249 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Dumbbell chart: share of expected federal funding delivered vs. disrupted, for each U.S. state or territory. The page sets area_group to 'state' or 'territory' and highlighted_area to the selected place.",
+  "width": "container",
+  "height": {
+    "step": 13
+  },
+  "padding": {
+    "top": 30,
+    "bottom": 0,
+    "left": 0,
+    "right": 14
+  },
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_area_dumbbell.json"
+  },
+  "params": [
+    {
+      "name": "area_group",
+      "value": "state"
+    },
+    {
+      "name": "highlighted_area",
+      "value": "AL"
+    }
+  ],
+  "transform": [
+    {
+      "filter": "datum.group == area_group"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "area_name",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "disruption_rate_pct",
+            "order": "descending"
+          },
+          "axis": {
+            "labelLimit": 220
+          }
+        },
+        "x": {
+          "field": "expected_pct",
+          "type": "quantitative",
+          "title": "% of expected funding delivered",
+          "scale": {
+            "domain": [
+              0,
+              100
+            ]
+          },
+          "axis": {
+            "grid": false
+          }
+        },
+        "x2": {
+          "field": "delivered_pct"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.area == highlighted_area",
+            "value": 1
+          },
+          "value": 0.35
+        },
+        "color": {
+          "value": "#8E2D8E"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 60,
+        "color": "#E8A33D"
+      },
+      "encoding": {
+        "y": {
+          "field": "area_name",
+          "type": "nominal",
+          "sort": {
+            "field": "disruption_rate_pct",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "expected_pct",
+          "type": "quantitative"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.area == highlighted_area",
+            "value": 1
+          },
+          "value": 0.35
+        },
+        "tooltip": [
+          {
+            "field": "area_name",
+            "type": "nominal",
+            "title": "Place"
+          },
+          {
+            "field": "total_expected",
+            "type": "quantitative",
+            "title": "Expected",
+            "format": "$,.0f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 60,
+        "color": "#1F3A52"
+      },
+      "encoding": {
+        "y": {
+          "field": "area_name",
+          "type": "nominal",
+          "sort": {
+            "field": "disruption_rate_pct",
+            "order": "descending"
+          }
+        },
+        "x": {
+          "field": "delivered_pct",
+          "type": "quantitative"
+        },
+        "opacity": {
+          "condition": {
+            "test": "datum.area == highlighted_area",
+            "value": 1
+          },
+          "value": 0.35
+        },
+        "tooltip": [
+          {
+            "field": "area_name",
+            "type": "nominal",
+            "title": "Place"
+          },
+          {
+            "field": "delivered_pct",
+            "type": "quantitative",
+            "title": "% Delivered",
+            "format": ".1f"
+          },
+          {
+            "field": "total_disrupted",
+            "type": "quantitative",
+            "title": "Disrupted",
+            "format": "$,.0f"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "delivered_pct",
+              "as": "avg_delivered"
+            }
+          ]
+        }
+      ],
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          3
+        ],
+        "color": "#1A1A1A",
+        "strokeWidth": 1.5
+      },
+      "encoding": {
+        "x": {
+          "field": "avg_delivered",
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "aggregate": [
+            {
+              "op": "mean",
+              "field": "delivered_pct",
+              "as": "avg_delivered"
+            }
+          ]
+        },
+        {
+          "calculate": "'Average: ' + format(datum.avg_delivered, '.1f') + '% delivered (unweighted)'",
+          "as": "avg_label"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "fontSize": 13,
+        "fontWeight": "bold",
+        "color": "#1A1A1A"
+      },
+      "encoding": {
+        "x": {
+          "value": 0
+        },
+        "y": {
+          "value": -12
+        },
+        "text": {
+          "field": "avg_label",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {
+      "labelFont": "Inter, sans-serif",
+      "labelFontSize": 10,
+      "domainColor": "#E2E2E4",
+      "tickColor": "#E2E2E4",
+      "grid": false
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}
