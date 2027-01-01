@@ -379,6 +379,38 @@
             padding: 2px 6px;
         }
 
+        .toggle-group {
+            display: inline-flex;
+            border: 1px solid var(--navy);
+            border-radius: 6px;
+            overflow: hidden;
+            vertical-align: middle;
+        }
+
+        .toggle-group button {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            background: #FFFFFF;
+            color: var(--navy);
+            border: none;
+            padding: 6px 14px;
+            cursor: pointer;
+            border-right: 1px solid var(--navy);
+        }
+
+        .toggle-group button:last-child {
+            border-right: none;
+        }
+
+        .toggle-group button.active {
+            background: var(--navy);
+            color: #FFFFFF;
+        }
+
+        .toggle-group button:hover:not(.active) {
+            background: #EFEFF1;
+        }
+
         .section-layout {
             display: flex;
             gap: 40px;
@@ -674,11 +706,11 @@
         </div>
         <div class="chart-title">Disrupted Funding by Sector</div>
         <div class="zoom-to-row">
-            <label for="sectorViewSelect">View: </label>
-            <select id="sectorViewSelect">
-                <option value="total">Total disrupted</option>
-                <option value="expected">Expected vs. delivered</option>
-            </select>
+            View:
+            <div class="toggle-group" id="sectorViewToggle">
+                <button type="button" data-value="total" class="active">Total disrupted</button>
+                <button type="button" data-value="expected">Expected vs. delivered</button>
+            </div>
         </div>
         <div class="chart-block">
             <div id="sectorTotalView">
@@ -723,11 +755,11 @@
         </div>
 
         <div class="zoom-to-row">
-            <label for="zoomToSelect">Filter by: </label>
-            <select id="zoomToSelect">
-                <option value="states">All 50 states</option>
-                <option value="territories">U.S. territories only</option>
-            </select>
+            Filter by:
+            <div class="toggle-group" id="zoomToToggle">
+                <button type="button" data-value="states" class="active">All 50 states</button>
+                <button type="button" data-value="territories">U.S. territories only</button>
+            </div>
         </div>
         <div id="stateSelectContainer" class="zoom-to-row"></div>
         <div id="territorySelectContainer" class="zoom-to-row" style="display: none;"></div>
@@ -807,6 +839,14 @@
         </div>
         <div class="chart-title">Disruption Rate, by State Characteristic</div>
         <div class="chart-subtitle">Each dot is one state; the purple tick marks each group's average</div>
+        <div class="zoom-to-row">
+            Compare by:
+            <div class="toggle-group" id="compareByToggle">
+                <button type="button" data-value="population_bucket" class="active">Population size</button>
+                <button type="button" data-value="election_2024_label">2024 election</button>
+                <button type="button" data-value="region">Census region</button>
+            </div>
+        </div>
         <div class="chart-block">
             <figure id="chartLocation10"></figure>
             <div class="chart-downloads">
@@ -1138,83 +1178,105 @@
     }
 
     var sectorDumbbellEmbedded = false;
-    var sectorViewSelect = document.getElementById('sectorViewSelect');
-    if (sectorViewSelect) {
-        sectorViewSelect.addEventListener('change', function () {
-            var totalView = document.getElementById('sectorTotalView');
-            var dumbbellView = document.getElementById('sectorDumbbellView');
-            var subtitle = document.getElementById('sectorChartSubtitle');
-            if (sectorViewSelect.value === 'expected') {
-                totalView.style.display = 'none';
-                dumbbellView.style.display = 'block';
-                if (subtitle) subtitle.textContent = 'Share of expected funding delivered vs. disrupted, by sector';
-                if (!sectorDumbbellEmbedded) {
-                    sectorDumbbellEmbedded = true;
-                    embedChart('#chartLocation9', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json");
+    var sectorViewToggle = document.getElementById('sectorViewToggle');
+    if (sectorViewToggle) {
+        sectorViewToggle.querySelectorAll('button').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                sectorViewToggle.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                var totalView = document.getElementById('sectorTotalView');
+                var dumbbellView = document.getElementById('sectorDumbbellView');
+                var subtitle = document.getElementById('sectorChartSubtitle');
+                if (btn.dataset.value === 'expected') {
+                    totalView.style.display = 'none';
+                    dumbbellView.style.display = 'block';
+                    if (subtitle) subtitle.textContent = 'Share of expected funding delivered vs. disrupted, by sector';
+                    if (!sectorDumbbellEmbedded) {
+                        sectorDumbbellEmbedded = true;
+                        embedChart('#chartLocation9', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json");
+                    }
+                } else {
+                    totalView.style.display = 'block';
+                    dumbbellView.style.display = 'none';
+                    if (subtitle) subtitle.textContent = 'Total federal funding disrupted, by sector';
                 }
-            } else {
-                totalView.style.display = 'block';
-                dumbbellView.style.display = 'none';
-                if (subtitle) subtitle.textContent = 'Total federal funding disrupted, by sector';
-            }
+            });
         });
     }
 
     var territoriesEmbedded = false;
-    var zoomToSelect = document.getElementById('zoomToSelect');
-    if (zoomToSelect) {
-        zoomToSelect.addEventListener('change', function () {
-            var statesView = document.getElementById('statesView');
-            var territoriesView = document.getElementById('territoriesView');
-            var stateSectorView = document.getElementById('stateSectorView');
-            var territorySectorView = document.getElementById('territorySectorView');
-            var stateSelectContainer = document.getElementById('stateSelectContainer');
-            var territorySelectContainer = document.getElementById('territorySelectContainer');
-            if (zoomToSelect.value === 'territories') {
-                statesView.style.display = 'none';
-                territoriesView.style.display = 'block';
-                stateSectorView.style.display = 'none';
-                territorySectorView.style.display = 'block';
-                stateSelectContainer.style.display = 'none';
-                territorySelectContainer.style.display = 'block';
-                // The fade-in scroll animation's observer can never detect
-                // this element while it's hidden (display: none), so it
-                // never gets marked "revealed". Force it visible here.
-                territoriesView.querySelectorAll('.reveal').forEach(function (el) {
-                    el.classList.add('revealed');
-                });
-                territorySectorView.querySelectorAll('.reveal').forEach(function (el) {
-                    el.classList.add('revealed');
-                });
-                if (!territoriesEmbedded) {
-                    territoriesEmbedded = true;
-                    Promise.all([
-                        embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json"),
-                        embedChart('#chartLocation8', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json")
-                    ]).then(function (results) {
-                        var territoryMapResult = results[0];
-                        var territorySectorResult = results[1];
-                        if (!territoryMapResult || !territorySectorResult) return;
-                        var territoryMapView = territoryMapResult.view;
-                        var territorySectorView2 = territorySectorResult.view;
-                        territorySectorView2.addSignalListener('territory_select', function (name, value) {
-                            territoryMapView.signal('highlighted_state', value).runAsync();
-                        });
-                    }).catch(function (err) { console.error('Territory chart linking failed:', err); });
+    var zoomToToggle = document.getElementById('zoomToToggle');
+    if (zoomToToggle) {
+        zoomToToggle.querySelectorAll('button').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                zoomToToggle.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+                btn.classList.add('active');
+                var statesView = document.getElementById('statesView');
+                var territoriesView = document.getElementById('territoriesView');
+                var stateSectorView = document.getElementById('stateSectorView');
+                var territorySectorView = document.getElementById('territorySectorView');
+                var stateSelectContainer = document.getElementById('stateSelectContainer');
+                var territorySelectContainer = document.getElementById('territorySelectContainer');
+                if (btn.dataset.value === 'territories') {
+                    statesView.style.display = 'none';
+                    territoriesView.style.display = 'block';
+                    stateSectorView.style.display = 'none';
+                    territorySectorView.style.display = 'block';
+                    stateSelectContainer.style.display = 'none';
+                    territorySelectContainer.style.display = 'block';
+                    // The fade-in scroll animation's observer can never detect
+                    // this element while it's hidden (display: none), so it
+                    // never gets marked "revealed". Force it visible here.
+                    territoriesView.querySelectorAll('.reveal').forEach(function (el) {
+                        el.classList.add('revealed');
+                    });
+                    territorySectorView.querySelectorAll('.reveal').forEach(function (el) {
+                        el.classList.add('revealed');
+                    });
+                    if (!territoriesEmbedded) {
+                        territoriesEmbedded = true;
+                        Promise.all([
+                            embedChart('#chartLocation7', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territories_dumbbell.vl.json"),
+                            embedChart('#chartLocation8', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_territory_sector.vl.json")
+                        ]).then(function (results) {
+                            var territoryMapResult = results[0];
+                            var territorySectorResult = results[1];
+                            if (!territoryMapResult || !territorySectorResult) return;
+                            var territoryMapView = territoryMapResult.view;
+                            var territorySectorView2 = territorySectorResult.view;
+                            territorySectorView2.addSignalListener('territory_select', function (name, value) {
+                                territoryMapView.signal('highlighted_state', value).runAsync();
+                            });
+                        }).catch(function (err) { console.error('Territory chart linking failed:', err); });
+                    }
+                } else {
+                    statesView.style.display = 'block';
+                    territoriesView.style.display = 'none';
+                    stateSectorView.style.display = 'block';
+                    territorySectorView.style.display = 'none';
+                    stateSelectContainer.style.display = 'block';
+                    territorySelectContainer.style.display = 'none';
                 }
-            } else {
-                statesView.style.display = 'block';
-                territoriesView.style.display = 'none';
-                stateSectorView.style.display = 'block';
-                territorySectorView.style.display = 'none';
-                stateSelectContainer.style.display = 'block';
-                territorySelectContainer.style.display = 'none';
-            }
+            });
         });
     }
 
     embedChart('#chartLocation1', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector.vl.json");
-    embedChart('#chartLocation10', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json");
+    embedChart('#chartLocation10', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_state_compare.vl.json")
+        .then(function (result) {
+            if (!result) return;
+            var compareView = result.view;
+            var compareByToggle = document.getElementById('compareByToggle');
+            if (!compareByToggle) return;
+            compareByToggle.querySelectorAll('button').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    compareByToggle.querySelectorAll('button').forEach(function (b) { b.classList.remove('active'); });
+                    btn.classList.add('active');
+                    compareView.signal('compare_by', btn.dataset.value).runAsync();
+                });
+            });
+        })
+        .catch(function (err) { console.error('Compare-by chart button wiring failed:', err); });
     embedChart('#chartLocation3', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_waffle.vl.json?v=2");
     embedChart('#chartLocation5', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_litigation_treemap.vl.json");
 
