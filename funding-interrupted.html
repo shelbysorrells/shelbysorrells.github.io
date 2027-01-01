@@ -878,7 +878,8 @@
                 80 times more often than they confirmed it gone. Puerto
                 Rico and American Samoa bore the deepest
                 cuts relative to what they expected.
-
+            </p>
+            <p>
                 Because the underlying data refreshes automatically each week, this tracker will keep reflecting new disruptions and restorations as they happen.
             </p>
             <p class="limits">
@@ -1119,7 +1120,7 @@
             if (sectorViewSelect.value === 'expected') {
                 totalView.style.display = 'none';
                 dumbbellView.style.display = 'block';
-                subtitle.textContent = 'Share of expected funding delivered vs. disrupted, by sector';
+                if (subtitle) subtitle.textContent = 'Share of expected funding delivered vs. disrupted, by sector';
                 if (!sectorDumbbellEmbedded) {
                     sectorDumbbellEmbedded = true;
                     embedChart('#chartLocation9', "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_chart_sector_dumbbell.vl.json");
@@ -1127,7 +1128,7 @@
             } else {
                 totalView.style.display = 'block';
                 dumbbellView.style.display = 'none';
-                subtitle.textContent = 'Total federal funding disrupted, by sector';
+                if (subtitle) subtitle.textContent = 'Total federal funding disrupted, by sector';
             }
         });
     }
