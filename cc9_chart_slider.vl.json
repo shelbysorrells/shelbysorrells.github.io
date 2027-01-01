@@ -11,7 +11,7 @@
   "width": 700,
   "height": 400,
   "autosize": {"type": "pad", "contains": "padding"},
-  "padding": {"top": 15, "bottom": 5, "left": 15, "right": 5},
+  "padding": {"top": 15, "bottom": 5, "left": 30, "right": 5},
   "params": [
     {
       "name": "year_select",
