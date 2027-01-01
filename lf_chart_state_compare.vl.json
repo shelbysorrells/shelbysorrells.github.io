@@ -2,6 +2,7 @@
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "width": "container",
   "height": 420,
+  "padding": {"top": 10, "bottom": 10, "left": 50, "right": 50},
   "background": "transparent",
   "data": {
     "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_compare.json"
@@ -9,13 +10,7 @@
   "params": [
     {
       "name": "compare_by",
-      "value": "population_bucket",
-      "bind": {
-        "input": "select",
-        "options": ["population_bucket", "election_2024_label", "region"],
-        "labels": ["Population size", "2024 presidential election", "Census region"],
-        "name": "Compare by: "
-      }
+      "value": "population_bucket"
     }
   ],
   "transform": [
@@ -37,7 +32,7 @@
           "type": "nominal",
           "title": null,
           "sort": ["Under 1M", "1M-3M", "3M-7M", "7M-15M", "15M+", "Harris won (2024)", "Trump won (2024)", "Midwest", "Northeast", "South", "West"],
-          "axis": {"grid": false, "labelAngle": -20}
+          "axis": {"grid": false, "labelAngle": -20, "labelAlign": "right", "labelBaseline": "top"}
         },
         "y": {
           "field": "disruption_rate_pct",
