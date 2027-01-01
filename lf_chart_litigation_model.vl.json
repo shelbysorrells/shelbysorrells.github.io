@@ -1,0 +1,48 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "ROC curve for a logistic regression model predicting whether a funding disruption saw any litigation, based on sector, disruption type, and dollar amount. Includes the model's AUC score and a random-guess reference line.",
+  "width": "container",
+  "height": 380,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_litigation_model.json"
+  },
+  "layer": [
+    {
+      "mark": {"type": "line", "interpolate": "linear"},
+      "encoding": {
+        "x": {"field": "fpr", "type": "quantitative", "title": "False positive rate", "scale": {"domain": [0, 1]}, "axis": {"grid": false}},
+        "y": {"field": "tpr", "type": "quantitative", "title": "True positive rate", "scale": {"domain": [0, 1]}, "axis": {"grid": false}},
+        "color": {
+          "field": "series",
+          "type": "nominal",
+          "title": null,
+          "scale": {"domain": ["Model", "Random guess"], "range": ["#1F3A52", "#6B6B6B"]}
+        },
+        "strokeDash": {
+          "field": "series",
+          "type": "nominal",
+          "scale": {"domain": ["Model", "Random guess"], "range": [[0, 0], [4, 3]]}
+        }
+      }
+    },
+    {
+      "transform": [
+        {"aggregate": [{"op": "max", "field": "auc", "as": "auc_val"}]},
+        {"calculate": "'AUC = ' + format(datum.auc_val, '.2f')", "as": "auc_label"}
+      ],
+      "mark": {"type": "text", "align": "right", "baseline": "bottom", "fontSize": 13, "fontWeight": "bold", "color": "#1F3A52"},
+      "encoding": {
+        "x": {"value": "width"},
+        "y": {"value": 15},
+        "text": {"field": "auc_label", "type": "nominal"}
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "legend": {"labelFont": "Inter, sans-serif", "orient": "bottom"},
+    "view": {"stroke": null}
+  }
+}
