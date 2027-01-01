@@ -1,5 +1,6 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Horizontal bar chart showing total federal funding disrupted by sector, across all 50 states, DC, and 8 U.S. territories.",
   "width": "container",
   "height": 380,
   "background": "transparent",
@@ -8,28 +9,84 @@
   },
   "layer": [
     {
-      "mark": {"type": "bar", "color": "#1F3A52"},
+      "mark": {
+        "type": "bar",
+        "color": "#1F3A52"
+      },
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "title": null, "sort": "-x"},
-        "x": {"field": "total_disrupted", "type": "quantitative", "title": "Total disrupted ($)", "axis": {"grid": false}, "scale": {"domain": [0, 37000000000]}},
+        "y": {
+          "field": "sector",
+          "type": "nominal",
+          "title": null,
+          "sort": "-x"
+        },
+        "x": {
+          "field": "total_disrupted",
+          "type": "quantitative",
+          "title": "Total disrupted ($)",
+          "axis": {
+            "grid": false
+          },
+          "scale": {
+            "domain": [
+              0,
+              37000000000
+            ]
+          }
+        },
         "tooltip": [
-          {"field": "sector", "type": "nominal", "title": "Sector"},
-          {"field": "total_disrupted", "type": "quantitative", "title": "Disrupted", "format": "$,.0f"}
+          {
+            "field": "sector",
+            "type": "nominal",
+            "title": "Sector"
+          },
+          {
+            "field": "total_disrupted",
+            "type": "quantitative",
+            "title": "Disrupted",
+            "format": "$,.0f"
+          }
         ]
       }
     },
     {
-      "mark": {"type": "text", "align": "left", "dx": 6, "fontSize": 11, "font": "Inter, sans-serif", "color": "#1A1A1A"},
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 6,
+        "fontSize": 11,
+        "font": "Inter, sans-serif",
+        "color": "#1A1A1A"
+      },
       "encoding": {
-        "y": {"field": "sector", "type": "nominal", "sort": "-x"},
-        "x": {"field": "total_disrupted", "type": "quantitative"},
-        "text": {"field": "total_disrupted", "type": "quantitative", "format": "$,.0f"}
+        "y": {
+          "field": "sector",
+          "type": "nominal",
+          "sort": "-x"
+        },
+        "x": {
+          "field": "total_disrupted",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "total_disrupted",
+          "type": "quantitative",
+          "format": "$,.0f"
+        }
       }
     }
   ],
   "config": {
     "font": "Inter, sans-serif",
-    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
-    "view": {"stroke": null}
+    "axis": {
+      "labelFont": "Inter, sans-serif",
+      "labelFontSize": 11,
+      "domainColor": "#E2E2E4",
+      "tickColor": "#E2E2E4",
+      "grid": false
+    },
+    "view": {
+      "stroke": null
+    }
   }
 }
