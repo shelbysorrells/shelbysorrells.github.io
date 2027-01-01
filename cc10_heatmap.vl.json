@@ -1,0 +1,195 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Heat map of the share of expected federal funding that was disrupted, for each US state and sector.",
+  "width": "container",
+  "height": {
+    "step": 12
+  },
+  "background": "transparent",
+  "title": {
+    "text": "Share of expected funding disrupted, by state and sector",
+    "subtitle": "Blank cells: no documented disruption. Rates above 100% shown as 100%. States sorted by overall disruption rate; Employment and Labor excluded",
+    "anchor": "start",
+    "fontSize": 14,
+    "subtitleFontSize": 11,
+    "subtitleColor": "#5B6670"
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_searchable.json"
+  },
+  "transform": [
+    {
+      "filter": "indexof(['PR','AS','GU','VI','MP','PW','FM','MH'], datum.state) < 0 && datum.sector != 'Employment and Labor'"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "disrupted",
+          "as": "state_d"
+        },
+        {
+          "op": "sum",
+          "field": "expected",
+          "as": "state_e"
+        }
+      ],
+      "groupby": [
+        "state"
+      ]
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "disrupted",
+          "as": "sector_d"
+        },
+        {
+          "op": "sum",
+          "field": "expected",
+          "as": "sector_e"
+        }
+      ],
+      "groupby": [
+        "sector"
+      ]
+    },
+    {
+      "calculate": "100 * datum.state_d / datum.state_e",
+      "as": "state_rate"
+    },
+    {
+      "calculate": "100 * datum.sector_d / datum.sector_e",
+      "as": "sector_rate"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "sum",
+          "field": "disrupted",
+          "as": "d"
+        },
+        {
+          "op": "sum",
+          "field": "expected",
+          "as": "e"
+        }
+      ],
+      "groupby": [
+        "state",
+        "sector",
+        "state_rate",
+        "sector_rate"
+      ]
+    },
+    {
+      "filter": "datum.e > 0"
+    },
+    {
+      "calculate": "100 * datum.d / datum.e",
+      "as": "rate"
+    }
+  ],
+  "mark": {
+    "type": "rect",
+    "stroke": "#FFFFFF",
+    "strokeWidth": 0.5
+  },
+  "encoding": {
+    "x": {
+      "field": "sector",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "sector_rate",
+        "op": "max",
+        "order": "descending"
+      },
+      "axis": {
+        "labelAngle": -45,
+        "labelFontSize": 10,
+        "orient": "top"
+      }
+    },
+    "y": {
+      "field": "state",
+      "type": "nominal",
+      "title": null,
+      "sort": {
+        "field": "state_rate",
+        "op": "max",
+        "order": "descending"
+      },
+      "axis": {
+        "labelFontSize": 9
+      }
+    },
+    "color": {
+      "field": "rate",
+      "type": "quantitative",
+      "title": "% disrupted",
+      "scale": {
+        "domain": [
+          0,
+          100
+        ],
+        "range": [
+          "#ECF1EC",
+          "#3E7B5E",
+          "#1F4D3A"
+        ],
+        "clamp": true
+      },
+      "legend": {
+        "orient": "bottom",
+        "direction": "horizontal",
+        "gradientLength": 260,
+        "titleFontSize": 11,
+        "labelFontSize": 10
+      }
+    },
+    "tooltip": [
+      {
+        "field": "state",
+        "type": "nominal",
+        "title": "State"
+      },
+      {
+        "field": "sector",
+        "type": "nominal",
+        "title": "Sector"
+      },
+      {
+        "field": "rate",
+        "type": "quantitative",
+        "title": "% disrupted",
+        "format": ".1f"
+      },
+      {
+        "field": "d",
+        "type": "quantitative",
+        "title": "Disrupted",
+        "format": "$,.0f"
+      },
+      {
+        "field": "e",
+        "type": "quantitative",
+        "title": "Expected",
+        "format": "$,.0f"
+      }
+    ]
+  },
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {
+      "labelFont": "Inter, sans-serif",
+      "titleFont": "Inter, sans-serif",
+      "domain": false,
+      "ticks": false
+    },
+    "view": {
+      "stroke": null
+    }
+  }
+}
