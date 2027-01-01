@@ -32,7 +32,7 @@
           "type": "nominal",
           "title": null,
           "sort": ["Under 1M", "1M-3M", "3M-7M", "7M-15M", "15M+", "Harris won (2024)", "Trump won (2024)", "Midwest", "Northeast", "South", "West"],
-          "axis": {"grid": false, "labelAngle": -20, "labelAlign": "right", "labelBaseline": "top"}
+          "axis": {"grid": false, "labelAngle": 0}
         },
         "y": {
           "field": "disruption_rate_pct",
