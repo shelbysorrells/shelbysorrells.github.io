@@ -1,0 +1,76 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 420,
+  "background": "transparent",
+  "data": {
+    "url": "https://raw.githubusercontent.com/shelbysorrells/shelbysorrells.github.io/refs/heads/main/lf_state_compare.json"
+  },
+  "params": [
+    {
+      "name": "compare_by",
+      "value": "population_bucket",
+      "bind": {
+        "input": "select",
+        "options": ["population_bucket", "election_2024_label", "region"],
+        "labels": ["Population size", "2024 presidential election", "Census region"],
+        "name": "Compare by: "
+      }
+    }
+  ],
+  "transform": [
+    {
+      "calculate": "compare_by == 'election_2024_label' ? datum.election_2024_label : compare_by == 'region' ? datum.region : datum.population_bucket",
+      "as": "group_value"
+    },
+    {
+      "joinaggregate": [{"op": "mean", "field": "disruption_rate_pct", "as": "group_avg"}],
+      "groupby": ["group_value"]
+    }
+  ],
+  "layer": [
+    {
+      "mark": {"type": "point", "filled": true, "size": 70, "color": "#1F3A52", "opacity": 0.55},
+      "encoding": {
+        "x": {
+          "field": "group_value",
+          "type": "nominal",
+          "title": null,
+          "sort": ["Under 1M", "1M-3M", "3M-7M", "7M-15M", "15M+", "Harris won (2024)", "Trump won (2024)", "Midwest", "Northeast", "South", "West"],
+          "axis": {"grid": false, "labelAngle": -20}
+        },
+        "y": {
+          "field": "disruption_rate_pct",
+          "type": "quantitative",
+          "title": "% of expected funding disrupted",
+          "axis": {"grid": false}
+        },
+        "tooltip": [
+          {"field": "state", "type": "nominal", "title": "State"},
+          {"field": "disruption_rate_pct", "type": "quantitative", "title": "% Disrupted", "format": ".1f"},
+          {"field": "population_millions", "type": "quantitative", "title": "Population (M)", "format": ".1f"}
+        ]
+      }
+    },
+    {
+      "mark": {"type": "tick", "color": "#8E2D8E", "thickness": 3, "size": 34},
+      "encoding": {
+        "x": {
+          "field": "group_value",
+          "type": "nominal",
+          "sort": ["Under 1M", "1M-3M", "3M-7M", "7M-15M", "15M+", "Harris won (2024)", "Trump won (2024)", "Midwest", "Northeast", "South", "West"]
+        },
+        "y": {"field": "group_avg", "type": "quantitative"},
+        "tooltip": [
+          {"field": "group_value", "type": "nominal", "title": "Group"},
+          {"field": "group_avg", "type": "quantitative", "title": "Group average", "format": ".1f"}
+        ]
+      }
+    }
+  ],
+  "config": {
+    "font": "Inter, sans-serif",
+    "axis": {"labelFont": "Inter, sans-serif", "labelFontSize": 11, "domainColor": "#E2E2E4", "tickColor": "#E2E2E4", "grid": false},
+    "view": {"stroke": null}
+  }
+}
