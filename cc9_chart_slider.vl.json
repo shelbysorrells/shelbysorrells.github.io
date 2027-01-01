@@ -8,7 +8,7 @@
     "fontSize": 16,
     "subtitleFontSize": 12
   },
-  "width": 700,
+  "width": 665,
   "height": 400,
   "autosize": {"type": "pad", "contains": "padding"},
   "padding": {"top": 15, "bottom": 5, "left": 30, "right": 5},
